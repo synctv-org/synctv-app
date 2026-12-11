@@ -570,7 +570,7 @@ jobs:
           rust-targets: aarch64-apple-darwin,x86_64-apple-darwin
 
       - name: Set up Node.js for macOS packaging
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ env.NODE_VERSION }}
 
@@ -908,7 +908,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Ruby and Fastlane
-        uses: ruby/setup-ruby@de492cf36cbab201753d720ce4f4e336cd688c94 # v1.336.0
+        uses: ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7 # v1.348.0
         with:
           ruby-version: "3.4"
           bundler-cache: true
@@ -952,7 +952,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Ruby and Fastlane
-        uses: ruby/setup-ruby@de492cf36cbab201753d720ce4f4e336cd688c94 # v1.336.0
+        uses: ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7 # v1.348.0
         with:
           ruby-version: "3.4"
           bundler-cache: true
@@ -1067,7 +1067,7 @@ jobs:
             "dist/SyncTV-${{ needs.metadata.outputs.artifact-version }}-macos-app-store.pkg"
 
       - name: Set up Ruby and Fastlane
-        uses: ruby/setup-ruby@de492cf36cbab201753d720ce4f4e336cd688c94 # v1.336.0
+        uses: ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7 # v1.348.0
         with:
           ruby-version: "3.4"
           bundler-cache: true
