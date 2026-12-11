@@ -55,7 +55,7 @@ jobs:
           rust-version: ${{ env.RUST_VERSION }}
 
       - name: Set up Protobuf compiler
-        uses: taiki-e/install-action@b80e2bb2635f28eb98b9fce1e2f0887e1535c6b2 # v2.90.0
+        uses: taiki-e/install-action@ba5e746c23a7afe3397118297613968c6e2d46e6 # v2.90.16
         with:
           # install-action represents protoc 35.1 with its semver-compatible 3.35.1 alias.
           tool: protoc@3.${{ env.PROTOC_VERSION }}
@@ -74,7 +74,7 @@ jobs:
         run: dart format --output=none --set-exit-if-changed lib test tool packages
 
       - name: Set up Node.js for Web runtime tests
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ env.NODE_VERSION }}
 
@@ -100,7 +100,7 @@ jobs:
           find tool -type f -name '*.sh' -print0 | xargs -0 shellcheck
 
       - name: Check GitHub Actions workflows
-        uses: raven-actions/actionlint@3d39aea434753780c3b3d4a1a31c854b4dbf49d7 # v2.2.0
+        uses: raven-actions/actionlint@b2c081142d48083ced1b35912160cab58b91b816 # v2.3.0
         with:
           version: 1.7.12
 
@@ -309,7 +309,7 @@ jobs:
           rust-targets: aarch64-apple-darwin,x86_64-apple-darwin,aarch64-apple-ios
 
       - name: Set up Node.js for macOS packaging
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ env.NODE_VERSION }}
 
