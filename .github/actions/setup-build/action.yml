@@ -32,6 +32,34 @@ runs:
       with:
         xcode-version: latest-stable
 
+    - name: Make unzip available for the Flutter archive
+      if: runner.os == 'Windows'
+      shell: bash
+      run: |
+        if command -v unzip >/dev/null 2>&1; then
+          exit 0
+        fi
+        # Git for Windows no longer ships unzip, and flutter-action unpacks a
+        # Flutter version that is not cached yet with it. Windows' own tar
+        # reads zip archives.
+        mkdir -p "$RUNNER_TEMP/unzip"
+        printf '%s\n' \
+          '#!/usr/bin/env bash' \
+          'set -euo pipefail' \
+          'archive=""' \
+          'dest="."' \
+          'while [[ $# -gt 0 ]]; do' \
+          '  case "$1" in' \
+          '    -d) dest="$2"; shift 2 ;;' \
+          '    -*) shift ;;' \
+          '    *) archive="$1"; shift ;;' \
+          '  esac' \
+          'done' \
+          'exec "$(cygpath --sysdir)/tar.exe" -xf "$archive" -C "$dest"' \
+          > "$RUNNER_TEMP/unzip/unzip"
+        chmod +x "$RUNNER_TEMP/unzip/unzip"
+        echo "$RUNNER_TEMP/unzip" >> "$GITHUB_PATH"
+
     - name: Set up Flutter
       if: runner.os != 'Linux' || inputs.flutter-architecture != 'arm64'
       uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
