@@ -32,7 +32,7 @@ class GetTwitchResourceRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetTwitchResourceRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -49,16 +49,16 @@ class GetTwitchResourceRequest extends $pb.GeneratedMessage {
 
   factory GetTwitchResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetTwitchResourceRequest()..mergeFromBuffer(data, registry);
   factory GetTwitchResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetTwitchResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetTwitchResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.twitch'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetTwitchResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -82,12 +82,17 @@ class GetTwitchResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetTwitchResourceRequest() / GetTwitchResourceRequest.new instead')
   static GetTwitchResourceRequest create() => GetTwitchResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetTwitchResourceRequest._();
   @$core.override
-  GetTwitchResourceRequest createEmptyInstance() => create();
+  GetTwitchResourceRequest createEmptyInstance() =>
+      GetTwitchResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetTwitchResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetTwitchResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetTwitchResourceRequest>(
+          GetTwitchResourceRequest.$_createMessage);
   static GetTwitchResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -176,7 +181,7 @@ class TwitchResourceResponse extends $pb.GeneratedMessage {
   factory TwitchResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = TwitchResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -185,18 +190,18 @@ class TwitchResourceResponse extends $pb.GeneratedMessage {
 
   factory TwitchResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TwitchResourceResponse()..mergeFromBuffer(data, registry);
   factory TwitchResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TwitchResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TwitchResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.twitch'),
-      createEmptyInstance: create)
+      createEmptyInstance: TwitchResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -211,12 +216,16 @@ class TwitchResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TwitchResourceResponse() / TwitchResourceResponse.new instead')
   static TwitchResourceResponse create() => TwitchResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() => TwitchResourceResponse._();
   @$core.override
-  TwitchResourceResponse createEmptyInstance() => create();
+  TwitchResourceResponse createEmptyInstance() => TwitchResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static TwitchResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TwitchResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<TwitchResourceResponse>(
+          TwitchResourceResponse.$_createMessage);
   static TwitchResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -242,7 +251,7 @@ class GetTwitchSegmentRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetTwitchSegmentRequest._();
     if (version != null) result.version = version;
     if (targetUrl != null) result.targetUrl = targetUrl;
     if (sig != null) result.sig = sig;
@@ -258,16 +267,16 @@ class GetTwitchSegmentRequest extends $pb.GeneratedMessage {
 
   factory GetTwitchSegmentRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetTwitchSegmentRequest()..mergeFromBuffer(data, registry);
   factory GetTwitchSegmentRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetTwitchSegmentRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetTwitchSegmentRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.twitch'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetTwitchSegmentRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'targetUrl')
     ..aOS(3, _omitFieldNames ? '' : 'sig')
@@ -290,12 +299,16 @@ class GetTwitchSegmentRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetTwitchSegmentRequest() / GetTwitchSegmentRequest.new instead')
   static GetTwitchSegmentRequest create() => GetTwitchSegmentRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetTwitchSegmentRequest._();
   @$core.override
-  GetTwitchSegmentRequest createEmptyInstance() => create();
+  GetTwitchSegmentRequest createEmptyInstance() => GetTwitchSegmentRequest._();
   @$core.pragma('dart2js:noInline')
   static GetTwitchSegmentRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetTwitchSegmentRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetTwitchSegmentRequest>(
+          GetTwitchSegmentRequest.$_createMessage);
   static GetTwitchSegmentRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -375,7 +388,7 @@ class TwitchSegmentResponse extends $pb.GeneratedMessage {
   factory TwitchSegmentResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = TwitchSegmentResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -384,18 +397,18 @@ class TwitchSegmentResponse extends $pb.GeneratedMessage {
 
   factory TwitchSegmentResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TwitchSegmentResponse()..mergeFromBuffer(data, registry);
   factory TwitchSegmentResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TwitchSegmentResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TwitchSegmentResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.twitch'),
-      createEmptyInstance: create)
+      createEmptyInstance: TwitchSegmentResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -410,12 +423,16 @@ class TwitchSegmentResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TwitchSegmentResponse() / TwitchSegmentResponse.new instead')
   static TwitchSegmentResponse create() => TwitchSegmentResponse._();
+  static $pb.GeneratedMessage $_createMessage() => TwitchSegmentResponse._();
   @$core.override
-  TwitchSegmentResponse createEmptyInstance() => create();
+  TwitchSegmentResponse createEmptyInstance() => TwitchSegmentResponse._();
   @$core.pragma('dart2js:noInline')
   static TwitchSegmentResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TwitchSegmentResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<TwitchSegmentResponse>(
+          TwitchSegmentResponse.$_createMessage);
   static TwitchSegmentResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -440,7 +457,7 @@ class WatchTwitchChatRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = WatchTwitchChatRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -455,16 +472,16 @@ class WatchTwitchChatRequest extends $pb.GeneratedMessage {
 
   factory WatchTwitchChatRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      WatchTwitchChatRequest()..mergeFromBuffer(data, registry);
   factory WatchTwitchChatRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      WatchTwitchChatRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'WatchTwitchChatRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.twitch'),
-      createEmptyInstance: create)
+      createEmptyInstance: WatchTwitchChatRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -486,12 +503,16 @@ class WatchTwitchChatRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use WatchTwitchChatRequest() / WatchTwitchChatRequest.new instead')
   static WatchTwitchChatRequest create() => WatchTwitchChatRequest._();
+  static $pb.GeneratedMessage $_createMessage() => WatchTwitchChatRequest._();
   @$core.override
-  WatchTwitchChatRequest createEmptyInstance() => create();
+  WatchTwitchChatRequest createEmptyInstance() => WatchTwitchChatRequest._();
   @$core.pragma('dart2js:noInline')
   static WatchTwitchChatRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<WatchTwitchChatRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<WatchTwitchChatRequest>(
+          WatchTwitchChatRequest.$_createMessage);
   static WatchTwitchChatRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -567,7 +588,7 @@ class TwitchChatEvent extends $pb.GeneratedMessage {
     $core.Iterable<$core.String>? badges,
     $fixnum.Int64? sentAtMs,
   }) {
-    final result = create();
+    final result = TwitchChatEvent._();
     if (id != null) result.id = id;
     if (userName != null) result.userName = userName;
     if (text != null) result.text = text;
@@ -581,16 +602,16 @@ class TwitchChatEvent extends $pb.GeneratedMessage {
 
   factory TwitchChatEvent.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TwitchChatEvent()..mergeFromBuffer(data, registry);
   factory TwitchChatEvent.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TwitchChatEvent()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TwitchChatEvent',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.twitch'),
-      createEmptyInstance: create)
+      createEmptyInstance: TwitchChatEvent.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'id')
     ..aOS(2, _omitFieldNames ? '' : 'userName')
     ..aOS(3, _omitFieldNames ? '' : 'text')
@@ -612,12 +633,15 @@ class TwitchChatEvent extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use TwitchChatEvent() / TwitchChatEvent.new instead')
   static TwitchChatEvent create() => TwitchChatEvent._();
+  static $pb.GeneratedMessage $_createMessage() => TwitchChatEvent._();
   @$core.override
-  TwitchChatEvent createEmptyInstance() => create();
+  TwitchChatEvent createEmptyInstance() => TwitchChatEvent._();
   @$core.pragma('dart2js:noInline')
-  static TwitchChatEvent getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TwitchChatEvent>(create);
+  static TwitchChatEvent getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<TwitchChatEvent>(
+          TwitchChatEvent.$_createMessage);
   static TwitchChatEvent? _defaultInstance;
 
   @$pb.TagNumber(1)

@@ -10,6 +10,19 @@
 include: package:flutter_lints/flutter.yaml
 
 analyzer:
+  errors:
+    # Flutter 3.50 deprecates the SDK Material and Cupertino libraries in
+    # favour of package:material_ui and package:cupertino_ui. SyncTV stays on
+    # the SDK libraries until the packages that build Material widgets for it
+    # have moved (flutter_markdown_plus, responsive_framework, qr_flutter,
+    # canvas_danmaku, crop_your_image): an app on material_ui cannot hand its
+    # theme to a package that still reads the SDK one, and those widgets would
+    # render with the default light theme or without Material ancestors.
+    # Until then every import of package:flutter/material.dart is reported as
+    # deprecated, and following the hint one file at a time would mix two sets
+    # of widget types. Remove this entry together with the migration:
+    # dart fix --apply --code=migrate_design_widgets
+    deprecated_member_use: ignore
   exclude:
     - packages/**
     - lib/src/generated/**

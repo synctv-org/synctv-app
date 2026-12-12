@@ -29,7 +29,7 @@ class GetRtmpFlvStreamRequest extends $pb.GeneratedMessage {
     $fixnum.Int64? exp,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetRtmpFlvStreamRequest._();
     if (version != null) result.version = version;
     if (sig != null) result.sig = sig;
     if (uid != null) result.uid = uid;
@@ -43,16 +43,16 @@ class GetRtmpFlvStreamRequest extends $pb.GeneratedMessage {
 
   factory GetRtmpFlvStreamRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetRtmpFlvStreamRequest()..mergeFromBuffer(data, registry);
   factory GetRtmpFlvStreamRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetRtmpFlvStreamRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetRtmpFlvStreamRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.rtmp'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetRtmpFlvStreamRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'sig')
     ..aOS(3, _omitFieldNames ? '' : 'uid')
@@ -73,12 +73,16 @@ class GetRtmpFlvStreamRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetRtmpFlvStreamRequest() / GetRtmpFlvStreamRequest.new instead')
   static GetRtmpFlvStreamRequest create() => GetRtmpFlvStreamRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetRtmpFlvStreamRequest._();
   @$core.override
-  GetRtmpFlvStreamRequest createEmptyInstance() => create();
+  GetRtmpFlvStreamRequest createEmptyInstance() => GetRtmpFlvStreamRequest._();
   @$core.pragma('dart2js:noInline')
   static GetRtmpFlvStreamRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetRtmpFlvStreamRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetRtmpFlvStreamRequest>(
+          GetRtmpFlvStreamRequest.$_createMessage);
   static GetRtmpFlvStreamRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -140,7 +144,7 @@ class RtmpFlvStreamResponse extends $pb.GeneratedMessage {
   factory RtmpFlvStreamResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = RtmpFlvStreamResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -149,18 +153,18 @@ class RtmpFlvStreamResponse extends $pb.GeneratedMessage {
 
   factory RtmpFlvStreamResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      RtmpFlvStreamResponse()..mergeFromBuffer(data, registry);
   factory RtmpFlvStreamResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      RtmpFlvStreamResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'RtmpFlvStreamResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.rtmp'),
-      createEmptyInstance: create)
+      createEmptyInstance: RtmpFlvStreamResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -175,12 +179,16 @@ class RtmpFlvStreamResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use RtmpFlvStreamResponse() / RtmpFlvStreamResponse.new instead')
   static RtmpFlvStreamResponse create() => RtmpFlvStreamResponse._();
+  static $pb.GeneratedMessage $_createMessage() => RtmpFlvStreamResponse._();
   @$core.override
-  RtmpFlvStreamResponse createEmptyInstance() => create();
+  RtmpFlvStreamResponse createEmptyInstance() => RtmpFlvStreamResponse._();
   @$core.pragma('dart2js:noInline')
   static RtmpFlvStreamResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<RtmpFlvStreamResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<RtmpFlvStreamResponse>(
+          RtmpFlvStreamResponse.$_createMessage);
   static RtmpFlvStreamResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -203,7 +211,7 @@ class GetRtmpHlsMasterRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetRtmpHlsMasterRequest._();
     if (version != null) result.version = version;
     if (sig != null) result.sig = sig;
     if (uid != null) result.uid = uid;
@@ -216,16 +224,16 @@ class GetRtmpHlsMasterRequest extends $pb.GeneratedMessage {
 
   factory GetRtmpHlsMasterRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetRtmpHlsMasterRequest()..mergeFromBuffer(data, registry);
   factory GetRtmpHlsMasterRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetRtmpHlsMasterRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetRtmpHlsMasterRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.rtmp'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetRtmpHlsMasterRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'sig')
     ..aOS(3, _omitFieldNames ? '' : 'uid')
@@ -245,12 +253,16 @@ class GetRtmpHlsMasterRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetRtmpHlsMasterRequest() / GetRtmpHlsMasterRequest.new instead')
   static GetRtmpHlsMasterRequest create() => GetRtmpHlsMasterRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetRtmpHlsMasterRequest._();
   @$core.override
-  GetRtmpHlsMasterRequest createEmptyInstance() => create();
+  GetRtmpHlsMasterRequest createEmptyInstance() => GetRtmpHlsMasterRequest._();
   @$core.pragma('dart2js:noInline')
   static GetRtmpHlsMasterRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetRtmpHlsMasterRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetRtmpHlsMasterRequest>(
+          GetRtmpHlsMasterRequest.$_createMessage);
   static GetRtmpHlsMasterRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -303,7 +315,7 @@ class RtmpHlsMasterResponse extends $pb.GeneratedMessage {
   factory RtmpHlsMasterResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = RtmpHlsMasterResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -312,18 +324,18 @@ class RtmpHlsMasterResponse extends $pb.GeneratedMessage {
 
   factory RtmpHlsMasterResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      RtmpHlsMasterResponse()..mergeFromBuffer(data, registry);
   factory RtmpHlsMasterResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      RtmpHlsMasterResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'RtmpHlsMasterResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.rtmp'),
-      createEmptyInstance: create)
+      createEmptyInstance: RtmpHlsMasterResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -338,12 +350,16 @@ class RtmpHlsMasterResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use RtmpHlsMasterResponse() / RtmpHlsMasterResponse.new instead')
   static RtmpHlsMasterResponse create() => RtmpHlsMasterResponse._();
+  static $pb.GeneratedMessage $_createMessage() => RtmpHlsMasterResponse._();
   @$core.override
-  RtmpHlsMasterResponse createEmptyInstance() => create();
+  RtmpHlsMasterResponse createEmptyInstance() => RtmpHlsMasterResponse._();
   @$core.pragma('dart2js:noInline')
   static RtmpHlsMasterResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<RtmpHlsMasterResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<RtmpHlsMasterResponse>(
+          RtmpHlsMasterResponse.$_createMessage);
   static RtmpHlsMasterResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -367,7 +383,7 @@ class GetRtmpHlsPlaylistRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetRtmpHlsPlaylistRequest._();
     if (version != null) result.version = version;
     if (generationId != null) result.generationId = generationId;
     if (sig != null) result.sig = sig;
@@ -381,16 +397,16 @@ class GetRtmpHlsPlaylistRequest extends $pb.GeneratedMessage {
 
   factory GetRtmpHlsPlaylistRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetRtmpHlsPlaylistRequest()..mergeFromBuffer(data, registry);
   factory GetRtmpHlsPlaylistRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetRtmpHlsPlaylistRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetRtmpHlsPlaylistRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.rtmp'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetRtmpHlsPlaylistRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'generationId')
     ..aOS(3, _omitFieldNames ? '' : 'sig')
@@ -411,12 +427,18 @@ class GetRtmpHlsPlaylistRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetRtmpHlsPlaylistRequest() / GetRtmpHlsPlaylistRequest.new instead')
   static GetRtmpHlsPlaylistRequest create() => GetRtmpHlsPlaylistRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetRtmpHlsPlaylistRequest._();
   @$core.override
-  GetRtmpHlsPlaylistRequest createEmptyInstance() => create();
+  GetRtmpHlsPlaylistRequest createEmptyInstance() =>
+      GetRtmpHlsPlaylistRequest._();
   @$core.pragma('dart2js:noInline')
   static GetRtmpHlsPlaylistRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetRtmpHlsPlaylistRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetRtmpHlsPlaylistRequest>(
+          GetRtmpHlsPlaylistRequest.$_createMessage);
   static GetRtmpHlsPlaylistRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -478,7 +500,7 @@ class RtmpHlsPlaylistResponse extends $pb.GeneratedMessage {
   factory RtmpHlsPlaylistResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = RtmpHlsPlaylistResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -487,18 +509,18 @@ class RtmpHlsPlaylistResponse extends $pb.GeneratedMessage {
 
   factory RtmpHlsPlaylistResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      RtmpHlsPlaylistResponse()..mergeFromBuffer(data, registry);
   factory RtmpHlsPlaylistResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      RtmpHlsPlaylistResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'RtmpHlsPlaylistResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.rtmp'),
-      createEmptyInstance: create)
+      createEmptyInstance: RtmpHlsPlaylistResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -513,12 +535,16 @@ class RtmpHlsPlaylistResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use RtmpHlsPlaylistResponse() / RtmpHlsPlaylistResponse.new instead')
   static RtmpHlsPlaylistResponse create() => RtmpHlsPlaylistResponse._();
+  static $pb.GeneratedMessage $_createMessage() => RtmpHlsPlaylistResponse._();
   @$core.override
-  RtmpHlsPlaylistResponse createEmptyInstance() => create();
+  RtmpHlsPlaylistResponse createEmptyInstance() => RtmpHlsPlaylistResponse._();
   @$core.pragma('dart2js:noInline')
   static RtmpHlsPlaylistResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<RtmpHlsPlaylistResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<RtmpHlsPlaylistResponse>(
+          RtmpHlsPlaylistResponse.$_createMessage);
   static RtmpHlsPlaylistResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -545,7 +571,7 @@ class GetRtmpHlsSegmentRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetRtmpHlsSegmentRequest._();
     if (version != null) result.version = version;
     if (generationId != null) result.generationId = generationId;
     if (segmentName != null) result.segmentName = segmentName;
@@ -562,16 +588,16 @@ class GetRtmpHlsSegmentRequest extends $pb.GeneratedMessage {
 
   factory GetRtmpHlsSegmentRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetRtmpHlsSegmentRequest()..mergeFromBuffer(data, registry);
   factory GetRtmpHlsSegmentRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetRtmpHlsSegmentRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetRtmpHlsSegmentRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.rtmp'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetRtmpHlsSegmentRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'generationId')
     ..aOS(3, _omitFieldNames ? '' : 'segmentName')
@@ -595,12 +621,17 @@ class GetRtmpHlsSegmentRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetRtmpHlsSegmentRequest() / GetRtmpHlsSegmentRequest.new instead')
   static GetRtmpHlsSegmentRequest create() => GetRtmpHlsSegmentRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetRtmpHlsSegmentRequest._();
   @$core.override
-  GetRtmpHlsSegmentRequest createEmptyInstance() => create();
+  GetRtmpHlsSegmentRequest createEmptyInstance() =>
+      GetRtmpHlsSegmentRequest._();
   @$core.pragma('dart2js:noInline')
   static GetRtmpHlsSegmentRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetRtmpHlsSegmentRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetRtmpHlsSegmentRequest>(
+          GetRtmpHlsSegmentRequest.$_createMessage);
   static GetRtmpHlsSegmentRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -689,7 +720,7 @@ class RtmpHlsSegmentResponse extends $pb.GeneratedMessage {
   factory RtmpHlsSegmentResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = RtmpHlsSegmentResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -698,18 +729,18 @@ class RtmpHlsSegmentResponse extends $pb.GeneratedMessage {
 
   factory RtmpHlsSegmentResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      RtmpHlsSegmentResponse()..mergeFromBuffer(data, registry);
   factory RtmpHlsSegmentResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      RtmpHlsSegmentResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'RtmpHlsSegmentResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.rtmp'),
-      createEmptyInstance: create)
+      createEmptyInstance: RtmpHlsSegmentResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -724,12 +755,16 @@ class RtmpHlsSegmentResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use RtmpHlsSegmentResponse() / RtmpHlsSegmentResponse.new instead')
   static RtmpHlsSegmentResponse create() => RtmpHlsSegmentResponse._();
+  static $pb.GeneratedMessage $_createMessage() => RtmpHlsSegmentResponse._();
   @$core.override
-  RtmpHlsSegmentResponse createEmptyInstance() => create();
+  RtmpHlsSegmentResponse createEmptyInstance() => RtmpHlsSegmentResponse._();
   @$core.pragma('dart2js:noInline')
   static RtmpHlsSegmentResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<RtmpHlsSegmentResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<RtmpHlsSegmentResponse>(
+          RtmpHlsSegmentResponse.$_createMessage);
   static RtmpHlsSegmentResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

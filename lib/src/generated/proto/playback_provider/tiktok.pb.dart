@@ -35,7 +35,7 @@ class GetTikTokResourceRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetTikTokResourceRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -52,16 +52,16 @@ class GetTikTokResourceRequest extends $pb.GeneratedMessage {
 
   factory GetTikTokResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetTikTokResourceRequest()..mergeFromBuffer(data, registry);
   factory GetTikTokResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetTikTokResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetTikTokResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.tiktok'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetTikTokResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -85,12 +85,17 @@ class GetTikTokResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetTikTokResourceRequest() / GetTikTokResourceRequest.new instead')
   static GetTikTokResourceRequest create() => GetTikTokResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetTikTokResourceRequest._();
   @$core.override
-  GetTikTokResourceRequest createEmptyInstance() => create();
+  GetTikTokResourceRequest createEmptyInstance() =>
+      GetTikTokResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetTikTokResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetTikTokResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetTikTokResourceRequest>(
+          GetTikTokResourceRequest.$_createMessage);
   static GetTikTokResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -179,7 +184,7 @@ class TikTokResourceResponse extends $pb.GeneratedMessage {
   factory TikTokResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = TikTokResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -188,18 +193,18 @@ class TikTokResourceResponse extends $pb.GeneratedMessage {
 
   factory TikTokResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TikTokResourceResponse()..mergeFromBuffer(data, registry);
   factory TikTokResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TikTokResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TikTokResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.tiktok'),
-      createEmptyInstance: create)
+      createEmptyInstance: TikTokResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -214,12 +219,16 @@ class TikTokResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TikTokResourceResponse() / TikTokResourceResponse.new instead')
   static TikTokResourceResponse create() => TikTokResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() => TikTokResourceResponse._();
   @$core.override
-  TikTokResourceResponse createEmptyInstance() => create();
+  TikTokResourceResponse createEmptyInstance() => TikTokResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static TikTokResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TikTokResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<TikTokResourceResponse>(
+          TikTokResourceResponse.$_createMessage);
   static TikTokResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -248,7 +257,7 @@ class GetTikTokHlsResourceRequest extends $pb.GeneratedMessage {
     $core.int? mediaIndex,
     TikTokHlsResourceKind? resourceKind,
   }) {
-    final result = create();
+    final result = GetTikTokHlsResourceRequest._();
     if (version != null) result.version = version;
     if (targetUrl != null) result.targetUrl = targetUrl;
     if (sig != null) result.sig = sig;
@@ -267,16 +276,16 @@ class GetTikTokHlsResourceRequest extends $pb.GeneratedMessage {
 
   factory GetTikTokHlsResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetTikTokHlsResourceRequest()..mergeFromBuffer(data, registry);
   factory GetTikTokHlsResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetTikTokHlsResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetTikTokHlsResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.tiktok'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetTikTokHlsResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'targetUrl')
     ..aOS(3, _omitFieldNames ? '' : 'sig')
@@ -305,13 +314,19 @@ class GetTikTokHlsResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetTikTokHlsResourceRequest() / GetTikTokHlsResourceRequest.new instead')
   static GetTikTokHlsResourceRequest create() =>
       GetTikTokHlsResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetTikTokHlsResourceRequest._();
   @$core.override
-  GetTikTokHlsResourceRequest createEmptyInstance() => create();
+  GetTikTokHlsResourceRequest createEmptyInstance() =>
+      GetTikTokHlsResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetTikTokHlsResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetTikTokHlsResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetTikTokHlsResourceRequest>(
+          GetTikTokHlsResourceRequest.$_createMessage);
   static GetTikTokHlsResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -418,7 +433,7 @@ class TikTokHlsResourceResponse extends $pb.GeneratedMessage {
   factory TikTokHlsResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = TikTokHlsResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -427,18 +442,18 @@ class TikTokHlsResourceResponse extends $pb.GeneratedMessage {
 
   factory TikTokHlsResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TikTokHlsResourceResponse()..mergeFromBuffer(data, registry);
   factory TikTokHlsResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TikTokHlsResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TikTokHlsResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.tiktok'),
-      createEmptyInstance: create)
+      createEmptyInstance: TikTokHlsResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -453,12 +468,18 @@ class TikTokHlsResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TikTokHlsResourceResponse() / TikTokHlsResourceResponse.new instead')
   static TikTokHlsResourceResponse create() => TikTokHlsResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      TikTokHlsResourceResponse._();
   @$core.override
-  TikTokHlsResourceResponse createEmptyInstance() => create();
+  TikTokHlsResourceResponse createEmptyInstance() =>
+      TikTokHlsResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static TikTokHlsResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TikTokHlsResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<TikTokHlsResourceResponse>(
+          TikTokHlsResourceResponse.$_createMessage);
   static TikTokHlsResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -485,7 +506,7 @@ class GetTikTokSubtitleRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetTikTokSubtitleRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (subtitleIndex != null) result.subtitleIndex = subtitleIndex;
@@ -502,16 +523,16 @@ class GetTikTokSubtitleRequest extends $pb.GeneratedMessage {
 
   factory GetTikTokSubtitleRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetTikTokSubtitleRequest()..mergeFromBuffer(data, registry);
   factory GetTikTokSubtitleRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetTikTokSubtitleRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetTikTokSubtitleRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.tiktok'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetTikTokSubtitleRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'subtitleIndex',
@@ -536,12 +557,17 @@ class GetTikTokSubtitleRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetTikTokSubtitleRequest() / GetTikTokSubtitleRequest.new instead')
   static GetTikTokSubtitleRequest create() => GetTikTokSubtitleRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetTikTokSubtitleRequest._();
   @$core.override
-  GetTikTokSubtitleRequest createEmptyInstance() => create();
+  GetTikTokSubtitleRequest createEmptyInstance() =>
+      GetTikTokSubtitleRequest._();
   @$core.pragma('dart2js:noInline')
   static GetTikTokSubtitleRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetTikTokSubtitleRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetTikTokSubtitleRequest>(
+          GetTikTokSubtitleRequest.$_createMessage);
   static GetTikTokSubtitleRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -630,7 +656,7 @@ class TikTokSubtitleResponse extends $pb.GeneratedMessage {
   factory TikTokSubtitleResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = TikTokSubtitleResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -639,18 +665,18 @@ class TikTokSubtitleResponse extends $pb.GeneratedMessage {
 
   factory TikTokSubtitleResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TikTokSubtitleResponse()..mergeFromBuffer(data, registry);
   factory TikTokSubtitleResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TikTokSubtitleResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TikTokSubtitleResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.tiktok'),
-      createEmptyInstance: create)
+      createEmptyInstance: TikTokSubtitleResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -665,12 +691,16 @@ class TikTokSubtitleResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TikTokSubtitleResponse() / TikTokSubtitleResponse.new instead')
   static TikTokSubtitleResponse create() => TikTokSubtitleResponse._();
+  static $pb.GeneratedMessage $_createMessage() => TikTokSubtitleResponse._();
   @$core.override
-  TikTokSubtitleResponse createEmptyInstance() => create();
+  TikTokSubtitleResponse createEmptyInstance() => TikTokSubtitleResponse._();
   @$core.pragma('dart2js:noInline')
   static TikTokSubtitleResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TikTokSubtitleResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<TikTokSubtitleResponse>(
+          TikTokSubtitleResponse.$_createMessage);
   static TikTokSubtitleResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

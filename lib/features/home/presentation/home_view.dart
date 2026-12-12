@@ -8,6 +8,7 @@ import 'package:synctv_app/contracts/synctv_models.dart';
 import 'package:synctv_app/src/generated/proto/client.pbenum.dart'
     as client_enum;
 import 'package:synctv_app/theme/app_responsive.dart';
+import 'package:synctv_app/core/presentation/motion_preference.dart';
 import 'package:synctv_app/core/presentation/widgets/app_form_controls.dart';
 import 'package:synctv_app/features/home/presentation/widgets/cinema_room_card.dart';
 import 'package:synctv_app/core/presentation/widgets/synctv_brand_mark.dart';
@@ -1176,7 +1177,7 @@ class _HorizontalRoomRailState extends State<_HorizontalRoomRail> {
       position.minScrollExtent,
       position.maxScrollExtent,
     );
-    (animate && !MediaQuery.disableAnimationsOf(context))
+    (animate && !prefersReducedMotion(context))
         ? _controller.animateTo(
             target,
             duration: const Duration(milliseconds: 260),

@@ -27,7 +27,7 @@ class ResolveRequest extends $pb.GeneratedMessage {
     $core.String? resource,
     $core.String? instanceName,
   }) {
-    final result = create();
+    final result = ResolveRequest._();
     if (resource != null) result.resource = resource;
     if (instanceName != null) result.instanceName = instanceName;
     return result;
@@ -37,16 +37,16 @@ class ResolveRequest extends $pb.GeneratedMessage {
 
   factory ResolveRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ResolveRequest()..mergeFromBuffer(data, registry);
   factory ResolveRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ResolveRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ResolveRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.douyu'),
-      createEmptyInstance: create)
+      createEmptyInstance: ResolveRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'resource')
     ..aOS(2, _omitFieldNames ? '' : 'instanceName')
     ..hasRequiredFields = false;
@@ -62,12 +62,15 @@ class ResolveRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ResolveRequest() / ResolveRequest.new instead')
   static ResolveRequest create() => ResolveRequest._();
+  static $pb.GeneratedMessage $_createMessage() => ResolveRequest._();
   @$core.override
-  ResolveRequest createEmptyInstance() => create();
+  ResolveRequest createEmptyInstance() => ResolveRequest._();
   @$core.pragma('dart2js:noInline')
-  static ResolveRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ResolveRequest>(create);
+  static ResolveRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ResolveRequest>(
+          ResolveRequest.$_createMessage);
   static ResolveRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -103,7 +106,7 @@ class Metadata extends $pb.GeneratedMessage {
     $fixnum.Int64? viewerCount,
     $core.String? startedAt,
   }) {
-    final result = create();
+    final result = Metadata._();
     if (roomId != null) result.roomId = roomId;
     if (title != null) result.title = title;
     if (author != null) result.author = author;
@@ -122,16 +125,16 @@ class Metadata extends $pb.GeneratedMessage {
 
   factory Metadata.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Metadata()..mergeFromBuffer(data, registry);
   factory Metadata.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Metadata()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Metadata',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.douyu'),
-      createEmptyInstance: create)
+      createEmptyInstance: Metadata.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'roomId')
     ..aOS(2, _omitFieldNames ? '' : 'title')
     ..aOS(3, _omitFieldNames ? '' : 'author')
@@ -157,12 +160,14 @@ class Metadata extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Metadata() / Metadata.new instead')
   static Metadata create() => Metadata._();
+  static $pb.GeneratedMessage $_createMessage() => Metadata._();
   @$core.override
-  Metadata createEmptyInstance() => create();
+  Metadata createEmptyInstance() => Metadata._();
   @$core.pragma('dart2js:noInline')
-  static Metadata getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Metadata>(create);
+  static Metadata getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<Metadata>(Metadata.$_createMessage);
   static Metadata? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -275,7 +280,7 @@ class Quality extends $pb.GeneratedMessage {
     Codec? codec,
     StreamFormat? format,
   }) {
-    final result = create();
+    final result = Quality._();
     if (name != null) result.name = name;
     if (cdn != null) result.cdn = cdn;
     if (cdnName != null) result.cdnName = cdnName;
@@ -290,16 +295,16 @@ class Quality extends $pb.GeneratedMessage {
 
   factory Quality.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Quality()..mergeFromBuffer(data, registry);
   factory Quality.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Quality()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Quality',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.douyu'),
-      createEmptyInstance: create)
+      createEmptyInstance: Quality.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'cdn')
     ..aOS(3, _omitFieldNames ? '' : 'cdnName')
@@ -321,12 +326,14 @@ class Quality extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Quality() / Quality.new instead')
   static Quality create() => Quality._();
+  static $pb.GeneratedMessage $_createMessage() => Quality._();
   @$core.override
-  Quality createEmptyInstance() => create();
+  Quality createEmptyInstance() => Quality._();
   @$core.pragma('dart2js:noInline')
-  static Quality getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Quality>(create);
+  static Quality getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<Quality>(Quality.$_createMessage);
   static Quality? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -399,7 +406,7 @@ class ResolveResponse extends $pb.GeneratedMessage {
     $core.Iterable<Quality>? qualities,
     $0.DiscoveredSource? source,
   }) {
-    final result = create();
+    final result = ResolveResponse._();
     if (metadata != null) result.metadata = metadata;
     if (qualities != null) result.qualities.addAll(qualities);
     if (source != null) result.source = source;
@@ -410,22 +417,22 @@ class ResolveResponse extends $pb.GeneratedMessage {
 
   factory ResolveResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ResolveResponse()..mergeFromBuffer(data, registry);
   factory ResolveResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ResolveResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ResolveResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.douyu'),
-      createEmptyInstance: create)
+      createEmptyInstance: ResolveResponse.$_createMessage)
     ..aOM<Metadata>(1, _omitFieldNames ? '' : 'metadata',
-        subBuilder: Metadata.create)
+        subBuilder: Metadata.$_createMessage)
     ..pPM<Quality>(2, _omitFieldNames ? '' : 'qualities',
-        subBuilder: Quality.create)
+        subBuilder: Quality.$_createMessage)
     ..aOM<$0.DiscoveredSource>(3, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -439,12 +446,15 @@ class ResolveResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ResolveResponse() / ResolveResponse.new instead')
   static ResolveResponse create() => ResolveResponse._();
+  static $pb.GeneratedMessage $_createMessage() => ResolveResponse._();
   @$core.override
-  ResolveResponse createEmptyInstance() => create();
+  ResolveResponse createEmptyInstance() => ResolveResponse._();
   @$core.pragma('dart2js:noInline')
-  static ResolveResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ResolveResponse>(create);
+  static ResolveResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ResolveResponse>(
+          ResolveResponse.$_createMessage);
   static ResolveResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

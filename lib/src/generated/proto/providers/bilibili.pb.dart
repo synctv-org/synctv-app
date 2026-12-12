@@ -30,7 +30,7 @@ class ParseRequest extends $pb.GeneratedMessage {
     $core.String? instanceName,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = ParseRequest._();
     if (url != null) result.url = url;
     if (instanceName != null) result.instanceName = instanceName;
     if (shared != null) result.shared = shared;
@@ -41,16 +41,16 @@ class ParseRequest extends $pb.GeneratedMessage {
 
   factory ParseRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ParseRequest()..mergeFromBuffer(data, registry);
   factory ParseRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ParseRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ParseRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: ParseRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'url')
     ..aOS(2, _omitFieldNames ? '' : 'instanceName')
     ..aOB(3, _omitFieldNames ? '' : 'shared')
@@ -67,12 +67,15 @@ class ParseRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ParseRequest() / ParseRequest.new instead')
   static ParseRequest create() => ParseRequest._();
+  static $pb.GeneratedMessage $_createMessage() => ParseRequest._();
   @$core.override
-  ParseRequest createEmptyInstance() => create();
+  ParseRequest createEmptyInstance() => ParseRequest._();
   @$core.pragma('dart2js:noInline')
-  static ParseRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ParseRequest>(create);
+  static ParseRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ParseRequest>(
+          ParseRequest.$_createMessage);
   static ParseRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -110,7 +113,7 @@ class ParseResponse extends $pb.GeneratedMessage {
     $core.String? normalizedUrl,
     $core.Iterable<ParseCandidate>? candidates,
   }) {
-    final result = create();
+    final result = ParseResponse._();
     if (normalizedUrl != null) result.normalizedUrl = normalizedUrl;
     if (candidates != null) result.candidates.addAll(candidates);
     return result;
@@ -120,19 +123,19 @@ class ParseResponse extends $pb.GeneratedMessage {
 
   factory ParseResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ParseResponse()..mergeFromBuffer(data, registry);
   factory ParseResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ParseResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ParseResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: ParseResponse.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'normalizedUrl')
     ..pPM<ParseCandidate>(2, _omitFieldNames ? '' : 'candidates',
-        subBuilder: ParseCandidate.create)
+        subBuilder: ParseCandidate.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -146,12 +149,15 @@ class ParseResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ParseResponse() / ParseResponse.new instead')
   static ParseResponse create() => ParseResponse._();
+  static $pb.GeneratedMessage $_createMessage() => ParseResponse._();
   @$core.override
-  ParseResponse createEmptyInstance() => create();
+  ParseResponse createEmptyInstance() => ParseResponse._();
   @$core.pragma('dart2js:noInline')
-  static ParseResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ParseResponse>(create);
+  static ParseResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ParseResponse>(
+          ParseResponse.$_createMessage);
   static ParseResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -180,7 +186,7 @@ class ParseCandidate extends $pb.GeneratedMessage {
     $0.DiscoveredSource? source,
     PlaylistListIntent? browse,
   }) {
-    final result = create();
+    final result = ParseCandidate._();
     if (title != null) result.title = title;
     if (description != null) result.description = description;
     if (cover != null) result.cover = cover;
@@ -198,16 +204,16 @@ class ParseCandidate extends $pb.GeneratedMessage {
 
   factory ParseCandidate.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ParseCandidate()..mergeFromBuffer(data, registry);
   factory ParseCandidate.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ParseCandidate()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ParseCandidate',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: ParseCandidate.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'title')
     ..aOS(2, _omitFieldNames ? '' : 'description')
     ..aOS(3, _omitFieldNames ? '' : 'cover')
@@ -221,9 +227,9 @@ class ParseCandidate extends $pb.GeneratedMessage {
     ..a<$fixnum.Int64>(8, _omitFieldNames ? '' : 'height', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
     ..aOM<$0.DiscoveredSource>(9, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..aOM<PlaylistListIntent>(10, _omitFieldNames ? '' : 'browse',
-        subBuilder: PlaylistListIntent.create)
+        subBuilder: PlaylistListIntent.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -237,12 +243,15 @@ class ParseCandidate extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ParseCandidate() / ParseCandidate.new instead')
   static ParseCandidate create() => ParseCandidate._();
+  static $pb.GeneratedMessage $_createMessage() => ParseCandidate._();
   @$core.override
-  ParseCandidate createEmptyInstance() => create();
+  ParseCandidate createEmptyInstance() => ParseCandidate._();
   @$core.pragma('dart2js:noInline')
-  static ParseCandidate getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ParseCandidate>(create);
+  static ParseCandidate getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ParseCandidate>(
+          ParseCandidate.$_createMessage);
   static ParseCandidate? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -351,7 +360,7 @@ class PlaylistListIntent extends $pb.GeneratedMessage {
     $core.int? beforeDays,
     $core.int? afterDays,
   }) {
-    final result = create();
+    final result = PlaylistListIntent._();
     if (mode != null) result.mode = mode;
     if (bvid != null) result.bvid = bvid;
     if (aid != null) result.aid = aid;
@@ -373,16 +382,16 @@ class PlaylistListIntent extends $pb.GeneratedMessage {
 
   factory PlaylistListIntent.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PlaylistListIntent()..mergeFromBuffer(data, registry);
   factory PlaylistListIntent.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PlaylistListIntent()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PlaylistListIntent',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: PlaylistListIntent.$_createMessage)
     ..aE<PlaylistListMode>(1, _omitFieldNames ? '' : 'mode',
         enumValues: PlaylistListMode.values)
     ..aOS(2, _omitFieldNames ? '' : 'bvid')
@@ -424,12 +433,15 @@ class PlaylistListIntent extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use PlaylistListIntent() / PlaylistListIntent.new instead')
   static PlaylistListIntent create() => PlaylistListIntent._();
+  static $pb.GeneratedMessage $_createMessage() => PlaylistListIntent._();
   @$core.override
-  PlaylistListIntent createEmptyInstance() => create();
+  PlaylistListIntent createEmptyInstance() => PlaylistListIntent._();
   @$core.pragma('dart2js:noInline')
   static PlaylistListIntent getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<PlaylistListIntent>(create);
+      $pb.GeneratedMessage.$_defaultFor<PlaylistListIntent>(
+          PlaylistListIntent.$_createMessage);
   static PlaylistListIntent? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -569,7 +581,7 @@ class ListPlaylistRequest extends $pb.GeneratedMessage {
     $core.String? instanceName,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = ListPlaylistRequest._();
     if (intent != null) result.intent = intent;
     if (page != null) result.page = page;
     if (pageSize != null) result.pageSize = pageSize;
@@ -584,18 +596,18 @@ class ListPlaylistRequest extends $pb.GeneratedMessage {
 
   factory ListPlaylistRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListPlaylistRequest()..mergeFromBuffer(data, registry);
   factory ListPlaylistRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListPlaylistRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListPlaylistRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListPlaylistRequest.$_createMessage)
     ..aOM<PlaylistListIntent>(1, _omitFieldNames ? '' : 'intent',
-        subBuilder: PlaylistListIntent.create)
+        subBuilder: PlaylistListIntent.$_createMessage)
     ..a<$fixnum.Int64>(2, _omitFieldNames ? '' : 'page', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
     ..aI(3, _omitFieldNames ? '' : 'pageSize', fieldType: $pb.PbFieldType.OU3)
@@ -616,12 +628,16 @@ class ListPlaylistRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core
+      .Deprecated('Use ListPlaylistRequest() / ListPlaylistRequest.new instead')
   static ListPlaylistRequest create() => ListPlaylistRequest._();
+  static $pb.GeneratedMessage $_createMessage() => ListPlaylistRequest._();
   @$core.override
-  ListPlaylistRequest createEmptyInstance() => create();
+  ListPlaylistRequest createEmptyInstance() => ListPlaylistRequest._();
   @$core.pragma('dart2js:noInline')
   static ListPlaylistRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListPlaylistRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListPlaylistRequest>(
+          ListPlaylistRequest.$_createMessage);
   static ListPlaylistRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -700,7 +716,7 @@ class PlaylistListItem extends $pb.GeneratedMessage {
     $0.DiscoveredSource? source,
     PlaylistListIntent? browse,
   }) {
-    final result = create();
+    final result = PlaylistListItem._();
     if (id != null) result.id = id;
     if (title != null) result.title = title;
     if (description != null) result.description = description;
@@ -715,25 +731,25 @@ class PlaylistListItem extends $pb.GeneratedMessage {
 
   factory PlaylistListItem.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PlaylistListItem()..mergeFromBuffer(data, registry);
   factory PlaylistListItem.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PlaylistListItem()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PlaylistListItem',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: PlaylistListItem.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'id')
     ..aOS(2, _omitFieldNames ? '' : 'title')
     ..aOS(3, _omitFieldNames ? '' : 'description')
     ..aOS(4, _omitFieldNames ? '' : 'cover')
     ..aOB(5, _omitFieldNames ? '' : 'isContainer')
     ..aOM<$0.DiscoveredSource>(6, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..aOM<PlaylistListIntent>(7, _omitFieldNames ? '' : 'browse',
-        subBuilder: PlaylistListIntent.create)
+        subBuilder: PlaylistListIntent.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -747,12 +763,15 @@ class PlaylistListItem extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use PlaylistListItem() / PlaylistListItem.new instead')
   static PlaylistListItem create() => PlaylistListItem._();
+  static $pb.GeneratedMessage $_createMessage() => PlaylistListItem._();
   @$core.override
-  PlaylistListItem createEmptyInstance() => create();
+  PlaylistListItem createEmptyInstance() => PlaylistListItem._();
   @$core.pragma('dart2js:noInline')
-  static PlaylistListItem getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<PlaylistListItem>(create);
+  static PlaylistListItem getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<PlaylistListItem>(
+          PlaylistListItem.$_createMessage);
   static PlaylistListItem? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -831,7 +850,7 @@ class ListPlaylistResponse extends $pb.GeneratedMessage {
     $core.String? cursor,
     $0.DiscoveredSource? source,
   }) {
-    final result = create();
+    final result = ListPlaylistResponse._();
     if (items != null) result.items.addAll(items);
     if (hasMore != null) result.hasMore = hasMore;
     if (page != null) result.page = page;
@@ -844,24 +863,24 @@ class ListPlaylistResponse extends $pb.GeneratedMessage {
 
   factory ListPlaylistResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListPlaylistResponse()..mergeFromBuffer(data, registry);
   factory ListPlaylistResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListPlaylistResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListPlaylistResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListPlaylistResponse.$_createMessage)
     ..pPM<PlaylistListItem>(1, _omitFieldNames ? '' : 'items',
-        subBuilder: PlaylistListItem.create)
+        subBuilder: PlaylistListItem.$_createMessage)
     ..aOB(2, _omitFieldNames ? '' : 'hasMore')
     ..a<$fixnum.Int64>(3, _omitFieldNames ? '' : 'page', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
     ..aOS(4, _omitFieldNames ? '' : 'cursor')
     ..aOM<$0.DiscoveredSource>(5, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -875,12 +894,16 @@ class ListPlaylistResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListPlaylistResponse() / ListPlaylistResponse.new instead')
   static ListPlaylistResponse create() => ListPlaylistResponse._();
+  static $pb.GeneratedMessage $_createMessage() => ListPlaylistResponse._();
   @$core.override
-  ListPlaylistResponse createEmptyInstance() => create();
+  ListPlaylistResponse createEmptyInstance() => ListPlaylistResponse._();
   @$core.pragma('dart2js:noInline')
   static ListPlaylistResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListPlaylistResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListPlaylistResponse>(
+          ListPlaylistResponse.$_createMessage);
   static ListPlaylistResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -931,7 +954,7 @@ class ListLiveAreasRequest extends $pb.GeneratedMessage {
     $core.String? instanceName,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = ListLiveAreasRequest._();
     if (instanceName != null) result.instanceName = instanceName;
     if (shared != null) result.shared = shared;
     return result;
@@ -941,16 +964,16 @@ class ListLiveAreasRequest extends $pb.GeneratedMessage {
 
   factory ListLiveAreasRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListLiveAreasRequest()..mergeFromBuffer(data, registry);
   factory ListLiveAreasRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListLiveAreasRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListLiveAreasRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListLiveAreasRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'instanceName')
     ..aOB(2, _omitFieldNames ? '' : 'shared')
     ..hasRequiredFields = false;
@@ -966,12 +989,16 @@ class ListLiveAreasRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListLiveAreasRequest() / ListLiveAreasRequest.new instead')
   static ListLiveAreasRequest create() => ListLiveAreasRequest._();
+  static $pb.GeneratedMessage $_createMessage() => ListLiveAreasRequest._();
   @$core.override
-  ListLiveAreasRequest createEmptyInstance() => create();
+  ListLiveAreasRequest createEmptyInstance() => ListLiveAreasRequest._();
   @$core.pragma('dart2js:noInline')
   static ListLiveAreasRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListLiveAreasRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListLiveAreasRequest>(
+          ListLiveAreasRequest.$_createMessage);
   static ListLiveAreasRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1003,7 +1030,7 @@ class LiveArea extends $pb.GeneratedMessage {
     $core.bool? hot,
     $0.DiscoveredSource? source,
   }) {
-    final result = create();
+    final result = LiveArea._();
     if (id != null) result.id = id;
     if (parentId != null) result.parentId = parentId;
     if (name != null) result.name = name;
@@ -1018,16 +1045,16 @@ class LiveArea extends $pb.GeneratedMessage {
 
   factory LiveArea.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LiveArea()..mergeFromBuffer(data, registry);
   factory LiveArea.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LiveArea()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'LiveArea',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: LiveArea.$_createMessage)
     ..a<$fixnum.Int64>(1, _omitFieldNames ? '' : 'id', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
     ..a<$fixnum.Int64>(
@@ -1038,7 +1065,7 @@ class LiveArea extends $pb.GeneratedMessage {
     ..aOS(5, _omitFieldNames ? '' : 'picture')
     ..aOB(6, _omitFieldNames ? '' : 'hot')
     ..aOM<$0.DiscoveredSource>(7, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1051,12 +1078,14 @@ class LiveArea extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use LiveArea() / LiveArea.new instead')
   static LiveArea create() => LiveArea._();
+  static $pb.GeneratedMessage $_createMessage() => LiveArea._();
   @$core.override
-  LiveArea createEmptyInstance() => create();
+  LiveArea createEmptyInstance() => LiveArea._();
   @$core.pragma('dart2js:noInline')
-  static LiveArea getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<LiveArea>(create);
+  static LiveArea getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<LiveArea>(LiveArea.$_createMessage);
   static LiveArea? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1129,7 +1158,7 @@ class ListLiveAreasResponse extends $pb.GeneratedMessage {
   factory ListLiveAreasResponse({
     $core.Iterable<LiveArea>? areas,
   }) {
-    final result = create();
+    final result = ListLiveAreasResponse._();
     if (areas != null) result.areas.addAll(areas);
     return result;
   }
@@ -1138,18 +1167,18 @@ class ListLiveAreasResponse extends $pb.GeneratedMessage {
 
   factory ListLiveAreasResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListLiveAreasResponse()..mergeFromBuffer(data, registry);
   factory ListLiveAreasResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListLiveAreasResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListLiveAreasResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListLiveAreasResponse.$_createMessage)
     ..pPM<LiveArea>(1, _omitFieldNames ? '' : 'areas',
-        subBuilder: LiveArea.create)
+        subBuilder: LiveArea.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1164,12 +1193,16 @@ class ListLiveAreasResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListLiveAreasResponse() / ListLiveAreasResponse.new instead')
   static ListLiveAreasResponse create() => ListLiveAreasResponse._();
+  static $pb.GeneratedMessage $_createMessage() => ListLiveAreasResponse._();
   @$core.override
-  ListLiveAreasResponse createEmptyInstance() => create();
+  ListLiveAreasResponse createEmptyInstance() => ListLiveAreasResponse._();
   @$core.pragma('dart2js:noInline')
   static ListLiveAreasResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListLiveAreasResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListLiveAreasResponse>(
+          ListLiveAreasResponse.$_createMessage);
   static ListLiveAreasResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1181,7 +1214,7 @@ class ListFavoriteFoldersRequest extends $pb.GeneratedMessage {
     $core.String? instanceName,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = ListFavoriteFoldersRequest._();
     if (instanceName != null) result.instanceName = instanceName;
     if (shared != null) result.shared = shared;
     return result;
@@ -1191,16 +1224,16 @@ class ListFavoriteFoldersRequest extends $pb.GeneratedMessage {
 
   factory ListFavoriteFoldersRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListFavoriteFoldersRequest()..mergeFromBuffer(data, registry);
   factory ListFavoriteFoldersRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListFavoriteFoldersRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListFavoriteFoldersRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListFavoriteFoldersRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'instanceName')
     ..aOB(2, _omitFieldNames ? '' : 'shared')
     ..hasRequiredFields = false;
@@ -1218,12 +1251,18 @@ class ListFavoriteFoldersRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListFavoriteFoldersRequest() / ListFavoriteFoldersRequest.new instead')
   static ListFavoriteFoldersRequest create() => ListFavoriteFoldersRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      ListFavoriteFoldersRequest._();
   @$core.override
-  ListFavoriteFoldersRequest createEmptyInstance() => create();
+  ListFavoriteFoldersRequest createEmptyInstance() =>
+      ListFavoriteFoldersRequest._();
   @$core.pragma('dart2js:noInline')
   static ListFavoriteFoldersRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListFavoriteFoldersRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListFavoriteFoldersRequest>(
+          ListFavoriteFoldersRequest.$_createMessage);
   static ListFavoriteFoldersRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1254,7 +1293,7 @@ class FavoriteFolder extends $pb.GeneratedMessage {
     $core.bool? defaultFolder,
     $0.DiscoveredSource? source,
   }) {
-    final result = create();
+    final result = FavoriteFolder._();
     if (mediaId != null) result.mediaId = mediaId;
     if (title != null) result.title = title;
     if (mediaCount != null) result.mediaCount = mediaCount;
@@ -1268,16 +1307,16 @@ class FavoriteFolder extends $pb.GeneratedMessage {
 
   factory FavoriteFolder.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      FavoriteFolder()..mergeFromBuffer(data, registry);
   factory FavoriteFolder.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      FavoriteFolder()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'FavoriteFolder',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: FavoriteFolder.$_createMessage)
     ..a<$fixnum.Int64>(1, _omitFieldNames ? '' : 'mediaId', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
     ..aOS(2, _omitFieldNames ? '' : 'title')
@@ -1287,7 +1326,7 @@ class FavoriteFolder extends $pb.GeneratedMessage {
     ..aOB(4, _omitFieldNames ? '' : 'private')
     ..aOB(5, _omitFieldNames ? '' : 'defaultFolder')
     ..aOM<$0.DiscoveredSource>(6, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1301,12 +1340,15 @@ class FavoriteFolder extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use FavoriteFolder() / FavoriteFolder.new instead')
   static FavoriteFolder create() => FavoriteFolder._();
+  static $pb.GeneratedMessage $_createMessage() => FavoriteFolder._();
   @$core.override
-  FavoriteFolder createEmptyInstance() => create();
+  FavoriteFolder createEmptyInstance() => FavoriteFolder._();
   @$core.pragma('dart2js:noInline')
-  static FavoriteFolder getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<FavoriteFolder>(create);
+  static FavoriteFolder getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<FavoriteFolder>(
+          FavoriteFolder.$_createMessage);
   static FavoriteFolder? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1370,7 +1412,7 @@ class ListFavoriteFoldersResponse extends $pb.GeneratedMessage {
   factory ListFavoriteFoldersResponse({
     $core.Iterable<FavoriteFolder>? folders,
   }) {
-    final result = create();
+    final result = ListFavoriteFoldersResponse._();
     if (folders != null) result.folders.addAll(folders);
     return result;
   }
@@ -1379,18 +1421,18 @@ class ListFavoriteFoldersResponse extends $pb.GeneratedMessage {
 
   factory ListFavoriteFoldersResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListFavoriteFoldersResponse()..mergeFromBuffer(data, registry);
   factory ListFavoriteFoldersResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListFavoriteFoldersResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListFavoriteFoldersResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListFavoriteFoldersResponse.$_createMessage)
     ..pPM<FavoriteFolder>(1, _omitFieldNames ? '' : 'folders',
-        subBuilder: FavoriteFolder.create)
+        subBuilder: FavoriteFolder.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1406,13 +1448,19 @@ class ListFavoriteFoldersResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListFavoriteFoldersResponse() / ListFavoriteFoldersResponse.new instead')
   static ListFavoriteFoldersResponse create() =>
       ListFavoriteFoldersResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      ListFavoriteFoldersResponse._();
   @$core.override
-  ListFavoriteFoldersResponse createEmptyInstance() => create();
+  ListFavoriteFoldersResponse createEmptyInstance() =>
+      ListFavoriteFoldersResponse._();
   @$core.pragma('dart2js:noInline')
   static ListFavoriteFoldersResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListFavoriteFoldersResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListFavoriteFoldersResponse>(
+          ListFavoriteFoldersResponse.$_createMessage);
   static ListFavoriteFoldersResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1427,7 +1475,7 @@ class ListFollowedPgcRequest extends $pb.GeneratedMessage {
     $core.int? pageSize,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = ListFollowedPgcRequest._();
     if (instanceName != null) result.instanceName = instanceName;
     if (type != null) result.type = type;
     if (page != null) result.page = page;
@@ -1440,16 +1488,16 @@ class ListFollowedPgcRequest extends $pb.GeneratedMessage {
 
   factory ListFollowedPgcRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListFollowedPgcRequest()..mergeFromBuffer(data, registry);
   factory ListFollowedPgcRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListFollowedPgcRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListFollowedPgcRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListFollowedPgcRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'instanceName')
     ..aE<PgcFollowType>(2, _omitFieldNames ? '' : 'type',
         enumValues: PgcFollowType.values)
@@ -1471,12 +1519,16 @@ class ListFollowedPgcRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListFollowedPgcRequest() / ListFollowedPgcRequest.new instead')
   static ListFollowedPgcRequest create() => ListFollowedPgcRequest._();
+  static $pb.GeneratedMessage $_createMessage() => ListFollowedPgcRequest._();
   @$core.override
-  ListFollowedPgcRequest createEmptyInstance() => create();
+  ListFollowedPgcRequest createEmptyInstance() => ListFollowedPgcRequest._();
   @$core.pragma('dart2js:noInline')
   static ListFollowedPgcRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListFollowedPgcRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListFollowedPgcRequest>(
+          ListFollowedPgcRequest.$_createMessage);
   static ListFollowedPgcRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1534,7 +1586,7 @@ class FollowedPgcSeason extends $pb.GeneratedMessage {
     $core.String? latestEpisode,
     $0.DiscoveredSource? source,
   }) {
-    final result = create();
+    final result = FollowedPgcSeason._();
     if (seasonId != null) result.seasonId = seasonId;
     if (title != null) result.title = title;
     if (cover != null) result.cover = cover;
@@ -1548,16 +1600,16 @@ class FollowedPgcSeason extends $pb.GeneratedMessage {
 
   factory FollowedPgcSeason.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      FollowedPgcSeason()..mergeFromBuffer(data, registry);
   factory FollowedPgcSeason.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      FollowedPgcSeason()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'FollowedPgcSeason',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: FollowedPgcSeason.$_createMessage)
     ..a<$fixnum.Int64>(
         1, _omitFieldNames ? '' : 'seasonId', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
@@ -1566,7 +1618,7 @@ class FollowedPgcSeason extends $pb.GeneratedMessage {
     ..aOS(4, _omitFieldNames ? '' : 'description')
     ..aOS(5, _omitFieldNames ? '' : 'latestEpisode')
     ..aOM<$0.DiscoveredSource>(6, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1580,12 +1632,15 @@ class FollowedPgcSeason extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use FollowedPgcSeason() / FollowedPgcSeason.new instead')
   static FollowedPgcSeason create() => FollowedPgcSeason._();
+  static $pb.GeneratedMessage $_createMessage() => FollowedPgcSeason._();
   @$core.override
-  FollowedPgcSeason createEmptyInstance() => create();
+  FollowedPgcSeason createEmptyInstance() => FollowedPgcSeason._();
   @$core.pragma('dart2js:noInline')
-  static FollowedPgcSeason getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<FollowedPgcSeason>(create);
+  static FollowedPgcSeason getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<FollowedPgcSeason>(
+          FollowedPgcSeason.$_createMessage);
   static FollowedPgcSeason? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1651,7 +1706,7 @@ class ListFollowedPgcResponse extends $pb.GeneratedMessage {
     $fixnum.Int64? total,
     $core.bool? hasMore,
   }) {
-    final result = create();
+    final result = ListFollowedPgcResponse._();
     if (seasons != null) result.seasons.addAll(seasons);
     if (total != null) result.total = total;
     if (hasMore != null) result.hasMore = hasMore;
@@ -1662,18 +1717,18 @@ class ListFollowedPgcResponse extends $pb.GeneratedMessage {
 
   factory ListFollowedPgcResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListFollowedPgcResponse()..mergeFromBuffer(data, registry);
   factory ListFollowedPgcResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListFollowedPgcResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListFollowedPgcResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListFollowedPgcResponse.$_createMessage)
     ..pPM<FollowedPgcSeason>(1, _omitFieldNames ? '' : 'seasons',
-        subBuilder: FollowedPgcSeason.create)
+        subBuilder: FollowedPgcSeason.$_createMessage)
     ..a<$fixnum.Int64>(2, _omitFieldNames ? '' : 'total', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
     ..aOB(3, _omitFieldNames ? '' : 'hasMore')
@@ -1691,12 +1746,16 @@ class ListFollowedPgcResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListFollowedPgcResponse() / ListFollowedPgcResponse.new instead')
   static ListFollowedPgcResponse create() => ListFollowedPgcResponse._();
+  static $pb.GeneratedMessage $_createMessage() => ListFollowedPgcResponse._();
   @$core.override
-  ListFollowedPgcResponse createEmptyInstance() => create();
+  ListFollowedPgcResponse createEmptyInstance() => ListFollowedPgcResponse._();
   @$core.pragma('dart2js:noInline')
   static ListFollowedPgcResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListFollowedPgcResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListFollowedPgcResponse>(
+          ListFollowedPgcResponse.$_createMessage);
   static ListFollowedPgcResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1729,7 +1788,7 @@ class ListHistoryRequest extends $pb.GeneratedMessage {
     $core.String? instanceName,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = ListHistoryRequest._();
     if (type != null) result.type = type;
     if (cursor != null) result.cursor = cursor;
     if (pageSize != null) result.pageSize = pageSize;
@@ -1742,16 +1801,16 @@ class ListHistoryRequest extends $pb.GeneratedMessage {
 
   factory ListHistoryRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListHistoryRequest()..mergeFromBuffer(data, registry);
   factory ListHistoryRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListHistoryRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListHistoryRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListHistoryRequest.$_createMessage)
     ..aE<$1.BilibiliHistoryType>(1, _omitFieldNames ? '' : 'type',
         enumValues: $1.BilibiliHistoryType.values)
     ..aOS(2, _omitFieldNames ? '' : 'cursor')
@@ -1771,12 +1830,15 @@ class ListHistoryRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ListHistoryRequest() / ListHistoryRequest.new instead')
   static ListHistoryRequest create() => ListHistoryRequest._();
+  static $pb.GeneratedMessage $_createMessage() => ListHistoryRequest._();
   @$core.override
-  ListHistoryRequest createEmptyInstance() => create();
+  ListHistoryRequest createEmptyInstance() => ListHistoryRequest._();
   @$core.pragma('dart2js:noInline')
   static ListHistoryRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListHistoryRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListHistoryRequest>(
+          ListHistoryRequest.$_createMessage);
   static ListHistoryRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1836,7 +1898,7 @@ class HistoryItem extends $pb.GeneratedMessage {
     $fixnum.Int64? durationSeconds,
     $0.DiscoveredSource? source,
   }) {
-    final result = create();
+    final result = HistoryItem._();
     if (title != null) result.title = title;
     if (subtitle != null) result.subtitle = subtitle;
     if (cover != null) result.cover = cover;
@@ -1852,16 +1914,16 @@ class HistoryItem extends $pb.GeneratedMessage {
 
   factory HistoryItem.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      HistoryItem()..mergeFromBuffer(data, registry);
   factory HistoryItem.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      HistoryItem()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'HistoryItem',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: HistoryItem.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'title')
     ..aOS(2, _omitFieldNames ? '' : 'subtitle')
     ..aOS(3, _omitFieldNames ? '' : 'cover')
@@ -1872,7 +1934,7 @@ class HistoryItem extends $pb.GeneratedMessage {
         7, _omitFieldNames ? '' : 'durationSeconds', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
     ..aOM<$0.DiscoveredSource>(8, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1886,12 +1948,15 @@ class HistoryItem extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use HistoryItem() / HistoryItem.new instead')
   static HistoryItem create() => HistoryItem._();
+  static $pb.GeneratedMessage $_createMessage() => HistoryItem._();
   @$core.override
-  HistoryItem createEmptyInstance() => create();
+  HistoryItem createEmptyInstance() => HistoryItem._();
   @$core.pragma('dart2js:noInline')
-  static HistoryItem getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<HistoryItem>(create);
+  static HistoryItem getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<HistoryItem>(
+          HistoryItem.$_createMessage);
   static HistoryItem? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1976,7 +2041,7 @@ class ListHistoryResponse extends $pb.GeneratedMessage {
     $core.bool? hasMore,
     $0.DiscoveredSource? source,
   }) {
-    final result = create();
+    final result = ListHistoryResponse._();
     if (items != null) result.items.addAll(items);
     if (cursor != null) result.cursor = cursor;
     if (hasMore != null) result.hasMore = hasMore;
@@ -1988,22 +2053,22 @@ class ListHistoryResponse extends $pb.GeneratedMessage {
 
   factory ListHistoryResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListHistoryResponse()..mergeFromBuffer(data, registry);
   factory ListHistoryResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListHistoryResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListHistoryResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListHistoryResponse.$_createMessage)
     ..pPM<HistoryItem>(1, _omitFieldNames ? '' : 'items',
-        subBuilder: HistoryItem.create)
+        subBuilder: HistoryItem.$_createMessage)
     ..aOS(2, _omitFieldNames ? '' : 'cursor')
     ..aOB(3, _omitFieldNames ? '' : 'hasMore')
     ..aOM<$0.DiscoveredSource>(4, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -2017,12 +2082,16 @@ class ListHistoryResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core
+      .Deprecated('Use ListHistoryResponse() / ListHistoryResponse.new instead')
   static ListHistoryResponse create() => ListHistoryResponse._();
+  static $pb.GeneratedMessage $_createMessage() => ListHistoryResponse._();
   @$core.override
-  ListHistoryResponse createEmptyInstance() => create();
+  ListHistoryResponse createEmptyInstance() => ListHistoryResponse._();
   @$core.pragma('dart2js:noInline')
   static ListHistoryResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListHistoryResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListHistoryResponse>(
+          ListHistoryResponse.$_createMessage);
   static ListHistoryResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2066,7 +2135,7 @@ class ListPgcTimelineRequest extends $pb.GeneratedMessage {
     $core.String? instanceName,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = ListPgcTimelineRequest._();
     if (type != null) result.type = type;
     if (beforeDays != null) result.beforeDays = beforeDays;
     if (afterDays != null) result.afterDays = afterDays;
@@ -2079,16 +2148,16 @@ class ListPgcTimelineRequest extends $pb.GeneratedMessage {
 
   factory ListPgcTimelineRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListPgcTimelineRequest()..mergeFromBuffer(data, registry);
   factory ListPgcTimelineRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListPgcTimelineRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListPgcTimelineRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListPgcTimelineRequest.$_createMessage)
     ..aE<$1.BilibiliPgcTimelineType>(1, _omitFieldNames ? '' : 'type',
         enumValues: $1.BilibiliPgcTimelineType.values)
     ..aI(2, _omitFieldNames ? '' : 'beforeDays', fieldType: $pb.PbFieldType.OU3)
@@ -2109,12 +2178,16 @@ class ListPgcTimelineRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListPgcTimelineRequest() / ListPgcTimelineRequest.new instead')
   static ListPgcTimelineRequest create() => ListPgcTimelineRequest._();
+  static $pb.GeneratedMessage $_createMessage() => ListPgcTimelineRequest._();
   @$core.override
-  ListPgcTimelineRequest createEmptyInstance() => create();
+  ListPgcTimelineRequest createEmptyInstance() => ListPgcTimelineRequest._();
   @$core.pragma('dart2js:noInline')
   static ListPgcTimelineRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListPgcTimelineRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListPgcTimelineRequest>(
+          ListPgcTimelineRequest.$_createMessage);
   static ListPgcTimelineRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2179,7 +2252,7 @@ class PgcTimelineItem extends $pb.GeneratedMessage {
     $core.String? delayReason,
     $0.DiscoveredSource? source,
   }) {
-    final result = create();
+    final result = PgcTimelineItem._();
     if (episodeId != null) result.episodeId = episodeId;
     if (seasonId != null) result.seasonId = seasonId;
     if (title != null) result.title = title;
@@ -2200,16 +2273,16 @@ class PgcTimelineItem extends $pb.GeneratedMessage {
 
   factory PgcTimelineItem.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PgcTimelineItem()..mergeFromBuffer(data, registry);
   factory PgcTimelineItem.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PgcTimelineItem()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PgcTimelineItem',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: PgcTimelineItem.$_createMessage)
     ..a<$fixnum.Int64>(
         1, _omitFieldNames ? '' : 'episodeId', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
@@ -2227,7 +2300,7 @@ class PgcTimelineItem extends $pb.GeneratedMessage {
     ..aOB(11, _omitFieldNames ? '' : 'delayed')
     ..aOS(12, _omitFieldNames ? '' : 'delayReason')
     ..aOM<$0.DiscoveredSource>(13, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -2241,12 +2314,15 @@ class PgcTimelineItem extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use PgcTimelineItem() / PgcTimelineItem.new instead')
   static PgcTimelineItem create() => PgcTimelineItem._();
+  static $pb.GeneratedMessage $_createMessage() => PgcTimelineItem._();
   @$core.override
-  PgcTimelineItem createEmptyInstance() => create();
+  PgcTimelineItem createEmptyInstance() => PgcTimelineItem._();
   @$core.pragma('dart2js:noInline')
-  static PgcTimelineItem getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<PgcTimelineItem>(create);
+  static PgcTimelineItem getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<PgcTimelineItem>(
+          PgcTimelineItem.$_createMessage);
   static PgcTimelineItem? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2374,7 +2450,7 @@ class ListPgcTimelineResponse extends $pb.GeneratedMessage {
     $core.Iterable<PgcTimelineItem>? items,
     $0.DiscoveredSource? source,
   }) {
-    final result = create();
+    final result = ListPgcTimelineResponse._();
     if (items != null) result.items.addAll(items);
     if (source != null) result.source = source;
     return result;
@@ -2384,20 +2460,20 @@ class ListPgcTimelineResponse extends $pb.GeneratedMessage {
 
   factory ListPgcTimelineResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListPgcTimelineResponse()..mergeFromBuffer(data, registry);
   factory ListPgcTimelineResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListPgcTimelineResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListPgcTimelineResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListPgcTimelineResponse.$_createMessage)
     ..pPM<PgcTimelineItem>(1, _omitFieldNames ? '' : 'items',
-        subBuilder: PgcTimelineItem.create)
+        subBuilder: PgcTimelineItem.$_createMessage)
     ..aOM<$0.DiscoveredSource>(2, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -2412,12 +2488,16 @@ class ListPgcTimelineResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListPgcTimelineResponse() / ListPgcTimelineResponse.new instead')
   static ListPgcTimelineResponse create() => ListPgcTimelineResponse._();
+  static $pb.GeneratedMessage $_createMessage() => ListPgcTimelineResponse._();
   @$core.override
-  ListPgcTimelineResponse createEmptyInstance() => create();
+  ListPgcTimelineResponse createEmptyInstance() => ListPgcTimelineResponse._();
   @$core.pragma('dart2js:noInline')
   static ListPgcTimelineResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListPgcTimelineResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListPgcTimelineResponse>(
+          ListPgcTimelineResponse.$_createMessage);
   static ListPgcTimelineResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2449,7 +2529,7 @@ class ListPgcSeasonsRequest extends $pb.GeneratedMessage {
     $core.String? instanceName,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = ListPgcSeasonsRequest._();
     if (type != null) result.type = type;
     if (page != null) result.page = page;
     if (pageSize != null) result.pageSize = pageSize;
@@ -2468,16 +2548,16 @@ class ListPgcSeasonsRequest extends $pb.GeneratedMessage {
 
   factory ListPgcSeasonsRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListPgcSeasonsRequest()..mergeFromBuffer(data, registry);
   factory ListPgcSeasonsRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListPgcSeasonsRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListPgcSeasonsRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListPgcSeasonsRequest.$_createMessage)
     ..aE<PgcSeasonType>(1, _omitFieldNames ? '' : 'type',
         enumValues: PgcSeasonType.values)
     ..a<$fixnum.Int64>(2, _omitFieldNames ? '' : 'page', $pb.PbFieldType.OU6,
@@ -2507,12 +2587,16 @@ class ListPgcSeasonsRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListPgcSeasonsRequest() / ListPgcSeasonsRequest.new instead')
   static ListPgcSeasonsRequest create() => ListPgcSeasonsRequest._();
+  static $pb.GeneratedMessage $_createMessage() => ListPgcSeasonsRequest._();
   @$core.override
-  ListPgcSeasonsRequest createEmptyInstance() => create();
+  ListPgcSeasonsRequest createEmptyInstance() => ListPgcSeasonsRequest._();
   @$core.pragma('dart2js:noInline')
   static ListPgcSeasonsRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListPgcSeasonsRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListPgcSeasonsRequest>(
+          ListPgcSeasonsRequest.$_createMessage);
   static ListPgcSeasonsRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2631,7 +2715,7 @@ class PgcSeason extends $pb.GeneratedMessage {
     PgcSeasonType? type,
     $0.DiscoveredSource? source,
   }) {
-    final result = create();
+    final result = PgcSeason._();
     if (seasonId != null) result.seasonId = seasonId;
     if (mediaId != null) result.mediaId = mediaId;
     if (firstEpisodeId != null) result.firstEpisodeId = firstEpisodeId;
@@ -2652,16 +2736,16 @@ class PgcSeason extends $pb.GeneratedMessage {
 
   factory PgcSeason.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PgcSeason()..mergeFromBuffer(data, registry);
   factory PgcSeason.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PgcSeason()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PgcSeason',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: PgcSeason.$_createMessage)
     ..a<$fixnum.Int64>(
         1, _omitFieldNames ? '' : 'seasonId', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
@@ -2681,7 +2765,7 @@ class PgcSeason extends $pb.GeneratedMessage {
     ..aE<PgcSeasonType>(12, _omitFieldNames ? '' : 'type',
         enumValues: PgcSeasonType.values)
     ..aOM<$0.DiscoveredSource>(13, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -2694,12 +2778,14 @@ class PgcSeason extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use PgcSeason() / PgcSeason.new instead')
   static PgcSeason create() => PgcSeason._();
+  static $pb.GeneratedMessage $_createMessage() => PgcSeason._();
   @$core.override
-  PgcSeason createEmptyInstance() => create();
+  PgcSeason createEmptyInstance() => PgcSeason._();
   @$core.pragma('dart2js:noInline')
-  static PgcSeason getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<PgcSeason>(create);
+  static PgcSeason getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<PgcSeason>(PgcSeason.$_createMessage);
   static PgcSeason? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2828,7 +2914,7 @@ class ListPgcSeasonsResponse extends $pb.GeneratedMessage {
     $fixnum.Int64? total,
     $core.bool? hasMore,
   }) {
-    final result = create();
+    final result = ListPgcSeasonsResponse._();
     if (seasons != null) result.seasons.addAll(seasons);
     if (total != null) result.total = total;
     if (hasMore != null) result.hasMore = hasMore;
@@ -2839,18 +2925,18 @@ class ListPgcSeasonsResponse extends $pb.GeneratedMessage {
 
   factory ListPgcSeasonsResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListPgcSeasonsResponse()..mergeFromBuffer(data, registry);
   factory ListPgcSeasonsResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListPgcSeasonsResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListPgcSeasonsResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListPgcSeasonsResponse.$_createMessage)
     ..pPM<PgcSeason>(1, _omitFieldNames ? '' : 'seasons',
-        subBuilder: PgcSeason.create)
+        subBuilder: PgcSeason.$_createMessage)
     ..a<$fixnum.Int64>(2, _omitFieldNames ? '' : 'total', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
     ..aOB(3, _omitFieldNames ? '' : 'hasMore')
@@ -2868,12 +2954,16 @@ class ListPgcSeasonsResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListPgcSeasonsResponse() / ListPgcSeasonsResponse.new instead')
   static ListPgcSeasonsResponse create() => ListPgcSeasonsResponse._();
+  static $pb.GeneratedMessage $_createMessage() => ListPgcSeasonsResponse._();
   @$core.override
-  ListPgcSeasonsResponse createEmptyInstance() => create();
+  ListPgcSeasonsResponse createEmptyInstance() => ListPgcSeasonsResponse._();
   @$core.pragma('dart2js:noInline')
   static ListPgcSeasonsResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListPgcSeasonsResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListPgcSeasonsResponse>(
+          ListPgcSeasonsResponse.$_createMessage);
   static ListPgcSeasonsResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2903,7 +2993,7 @@ class LoginQRRequest extends $pb.GeneratedMessage {
   factory LoginQRRequest({
     $core.String? instanceName,
   }) {
-    final result = create();
+    final result = LoginQRRequest._();
     if (instanceName != null) result.instanceName = instanceName;
     return result;
   }
@@ -2912,16 +3002,16 @@ class LoginQRRequest extends $pb.GeneratedMessage {
 
   factory LoginQRRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LoginQRRequest()..mergeFromBuffer(data, registry);
   factory LoginQRRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LoginQRRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'LoginQRRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: LoginQRRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'instanceName')
     ..hasRequiredFields = false;
 
@@ -2936,12 +3026,15 @@ class LoginQRRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use LoginQRRequest() / LoginQRRequest.new instead')
   static LoginQRRequest create() => LoginQRRequest._();
+  static $pb.GeneratedMessage $_createMessage() => LoginQRRequest._();
   @$core.override
-  LoginQRRequest createEmptyInstance() => create();
+  LoginQRRequest createEmptyInstance() => LoginQRRequest._();
   @$core.pragma('dart2js:noInline')
-  static LoginQRRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<LoginQRRequest>(create);
+  static LoginQRRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<LoginQRRequest>(
+          LoginQRRequest.$_createMessage);
   static LoginQRRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2960,7 +3053,7 @@ class QRCodeResponse extends $pb.GeneratedMessage {
     $core.String? url,
     $core.String? key,
   }) {
-    final result = create();
+    final result = QRCodeResponse._();
     if (url != null) result.url = url;
     if (key != null) result.key = key;
     return result;
@@ -2970,16 +3063,16 @@ class QRCodeResponse extends $pb.GeneratedMessage {
 
   factory QRCodeResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      QRCodeResponse()..mergeFromBuffer(data, registry);
   factory QRCodeResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      QRCodeResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'QRCodeResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: QRCodeResponse.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'url')
     ..aOS(2, _omitFieldNames ? '' : 'key')
     ..hasRequiredFields = false;
@@ -2995,12 +3088,15 @@ class QRCodeResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use QRCodeResponse() / QRCodeResponse.new instead')
   static QRCodeResponse create() => QRCodeResponse._();
+  static $pb.GeneratedMessage $_createMessage() => QRCodeResponse._();
   @$core.override
-  QRCodeResponse createEmptyInstance() => create();
+  QRCodeResponse createEmptyInstance() => QRCodeResponse._();
   @$core.pragma('dart2js:noInline')
-  static QRCodeResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<QRCodeResponse>(create);
+  static QRCodeResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<QRCodeResponse>(
+          QRCodeResponse.$_createMessage);
   static QRCodeResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3028,7 +3124,7 @@ class CheckQRRequest extends $pb.GeneratedMessage {
     $core.String? key,
     $core.String? instanceName,
   }) {
-    final result = create();
+    final result = CheckQRRequest._();
     if (key != null) result.key = key;
     if (instanceName != null) result.instanceName = instanceName;
     return result;
@@ -3038,16 +3134,16 @@ class CheckQRRequest extends $pb.GeneratedMessage {
 
   factory CheckQRRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      CheckQRRequest()..mergeFromBuffer(data, registry);
   factory CheckQRRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      CheckQRRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'CheckQRRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: CheckQRRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'key')
     ..aOS(2, _omitFieldNames ? '' : 'instanceName')
     ..hasRequiredFields = false;
@@ -3063,12 +3159,15 @@ class CheckQRRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use CheckQRRequest() / CheckQRRequest.new instead')
   static CheckQRRequest create() => CheckQRRequest._();
+  static $pb.GeneratedMessage $_createMessage() => CheckQRRequest._();
   @$core.override
-  CheckQRRequest createEmptyInstance() => create();
+  CheckQRRequest createEmptyInstance() => CheckQRRequest._();
   @$core.pragma('dart2js:noInline')
-  static CheckQRRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<CheckQRRequest>(create);
+  static CheckQRRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<CheckQRRequest>(
+          CheckQRRequest.$_createMessage);
   static CheckQRRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3095,7 +3194,7 @@ class QRStatusResponse extends $pb.GeneratedMessage {
   factory QRStatusResponse({
     QRLoginStatus? status,
   }) {
-    final result = create();
+    final result = QRStatusResponse._();
     if (status != null) result.status = status;
     return result;
   }
@@ -3104,16 +3203,16 @@ class QRStatusResponse extends $pb.GeneratedMessage {
 
   factory QRStatusResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      QRStatusResponse()..mergeFromBuffer(data, registry);
   factory QRStatusResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      QRStatusResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'QRStatusResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: QRStatusResponse.$_createMessage)
     ..aE<QRLoginStatus>(1, _omitFieldNames ? '' : 'status',
         enumValues: QRLoginStatus.values)
     ..hasRequiredFields = false;
@@ -3129,12 +3228,15 @@ class QRStatusResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use QRStatusResponse() / QRStatusResponse.new instead')
   static QRStatusResponse create() => QRStatusResponse._();
+  static $pb.GeneratedMessage $_createMessage() => QRStatusResponse._();
   @$core.override
-  QRStatusResponse createEmptyInstance() => create();
+  QRStatusResponse createEmptyInstance() => QRStatusResponse._();
   @$core.pragma('dart2js:noInline')
-  static QRStatusResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<QRStatusResponse>(create);
+  static QRStatusResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<QRStatusResponse>(
+          QRStatusResponse.$_createMessage);
   static QRStatusResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3152,7 +3254,7 @@ class StartSMSLoginRequest extends $pb.GeneratedMessage {
   factory StartSMSLoginRequest({
     $core.String? instanceName,
   }) {
-    final result = create();
+    final result = StartSMSLoginRequest._();
     if (instanceName != null) result.instanceName = instanceName;
     return result;
   }
@@ -3161,16 +3263,16 @@ class StartSMSLoginRequest extends $pb.GeneratedMessage {
 
   factory StartSMSLoginRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      StartSMSLoginRequest()..mergeFromBuffer(data, registry);
   factory StartSMSLoginRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      StartSMSLoginRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'StartSMSLoginRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: StartSMSLoginRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'instanceName')
     ..hasRequiredFields = false;
 
@@ -3185,12 +3287,16 @@ class StartSMSLoginRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use StartSMSLoginRequest() / StartSMSLoginRequest.new instead')
   static StartSMSLoginRequest create() => StartSMSLoginRequest._();
+  static $pb.GeneratedMessage $_createMessage() => StartSMSLoginRequest._();
   @$core.override
-  StartSMSLoginRequest createEmptyInstance() => create();
+  StartSMSLoginRequest createEmptyInstance() => StartSMSLoginRequest._();
   @$core.pragma('dart2js:noInline')
   static StartSMSLoginRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<StartSMSLoginRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<StartSMSLoginRequest>(
+          StartSMSLoginRequest.$_createMessage);
   static StartSMSLoginRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3211,7 +3317,7 @@ class StartSMSLoginResponse extends $pb.GeneratedMessage {
     $core.String? challenge,
     $fixnum.Int64? expiresAt,
   }) {
-    final result = create();
+    final result = StartSMSLoginResponse._();
     if (sessionToken != null) result.sessionToken = sessionToken;
     if (gt != null) result.gt = gt;
     if (challenge != null) result.challenge = challenge;
@@ -3223,16 +3329,16 @@ class StartSMSLoginResponse extends $pb.GeneratedMessage {
 
   factory StartSMSLoginResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      StartSMSLoginResponse()..mergeFromBuffer(data, registry);
   factory StartSMSLoginResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      StartSMSLoginResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'StartSMSLoginResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: StartSMSLoginResponse.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'sessionToken')
     ..aOS(2, _omitFieldNames ? '' : 'gt')
     ..aOS(3, _omitFieldNames ? '' : 'challenge')
@@ -3251,12 +3357,16 @@ class StartSMSLoginResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use StartSMSLoginResponse() / StartSMSLoginResponse.new instead')
   static StartSMSLoginResponse create() => StartSMSLoginResponse._();
+  static $pb.GeneratedMessage $_createMessage() => StartSMSLoginResponse._();
   @$core.override
-  StartSMSLoginResponse createEmptyInstance() => create();
+  StartSMSLoginResponse createEmptyInstance() => StartSMSLoginResponse._();
   @$core.pragma('dart2js:noInline')
   static StartSMSLoginResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<StartSMSLoginResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<StartSMSLoginResponse>(
+          StartSMSLoginResponse.$_createMessage);
   static StartSMSLoginResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3303,7 +3413,7 @@ class SendSMSRequest extends $pb.GeneratedMessage {
     $core.String? phone,
     $core.String? validate,
   }) {
-    final result = create();
+    final result = SendSMSRequest._();
     if (sessionToken != null) result.sessionToken = sessionToken;
     if (phone != null) result.phone = phone;
     if (validate != null) result.validate = validate;
@@ -3314,16 +3424,16 @@ class SendSMSRequest extends $pb.GeneratedMessage {
 
   factory SendSMSRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SendSMSRequest()..mergeFromBuffer(data, registry);
   factory SendSMSRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SendSMSRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SendSMSRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: SendSMSRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'sessionToken')
     ..aOS(2, _omitFieldNames ? '' : 'phone')
     ..aOS(3, _omitFieldNames ? '' : 'validate')
@@ -3340,12 +3450,15 @@ class SendSMSRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use SendSMSRequest() / SendSMSRequest.new instead')
   static SendSMSRequest create() => SendSMSRequest._();
+  static $pb.GeneratedMessage $_createMessage() => SendSMSRequest._();
   @$core.override
-  SendSMSRequest createEmptyInstance() => create();
+  SendSMSRequest createEmptyInstance() => SendSMSRequest._();
   @$core.pragma('dart2js:noInline')
-  static SendSMSRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<SendSMSRequest>(create);
+  static SendSMSRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<SendSMSRequest>(
+          SendSMSRequest.$_createMessage);
   static SendSMSRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3382,7 +3495,7 @@ class SendSMSResponse extends $pb.GeneratedMessage {
     $core.String? sessionToken,
     $fixnum.Int64? expiresAt,
   }) {
-    final result = create();
+    final result = SendSMSResponse._();
     if (sessionToken != null) result.sessionToken = sessionToken;
     if (expiresAt != null) result.expiresAt = expiresAt;
     return result;
@@ -3392,16 +3505,16 @@ class SendSMSResponse extends $pb.GeneratedMessage {
 
   factory SendSMSResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SendSMSResponse()..mergeFromBuffer(data, registry);
   factory SendSMSResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SendSMSResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SendSMSResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: SendSMSResponse.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'sessionToken')
     ..aInt64(2, _omitFieldNames ? '' : 'expiresAt')
     ..hasRequiredFields = false;
@@ -3417,12 +3530,15 @@ class SendSMSResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use SendSMSResponse() / SendSMSResponse.new instead')
   static SendSMSResponse create() => SendSMSResponse._();
+  static $pb.GeneratedMessage $_createMessage() => SendSMSResponse._();
   @$core.override
-  SendSMSResponse createEmptyInstance() => create();
+  SendSMSResponse createEmptyInstance() => SendSMSResponse._();
   @$core.pragma('dart2js:noInline')
-  static SendSMSResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<SendSMSResponse>(create);
+  static SendSMSResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<SendSMSResponse>(
+          SendSMSResponse.$_createMessage);
   static SendSMSResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3450,7 +3566,7 @@ class LoginSMSRequest extends $pb.GeneratedMessage {
     $core.String? sessionToken,
     $core.String? code,
   }) {
-    final result = create();
+    final result = LoginSMSRequest._();
     if (sessionToken != null) result.sessionToken = sessionToken;
     if (code != null) result.code = code;
     return result;
@@ -3460,16 +3576,16 @@ class LoginSMSRequest extends $pb.GeneratedMessage {
 
   factory LoginSMSRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LoginSMSRequest()..mergeFromBuffer(data, registry);
   factory LoginSMSRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LoginSMSRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'LoginSMSRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: LoginSMSRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'sessionToken')
     ..aOS(2, _omitFieldNames ? '' : 'code')
     ..hasRequiredFields = false;
@@ -3485,12 +3601,15 @@ class LoginSMSRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use LoginSMSRequest() / LoginSMSRequest.new instead')
   static LoginSMSRequest create() => LoginSMSRequest._();
+  static $pb.GeneratedMessage $_createMessage() => LoginSMSRequest._();
   @$core.override
-  LoginSMSRequest createEmptyInstance() => create();
+  LoginSMSRequest createEmptyInstance() => LoginSMSRequest._();
   @$core.pragma('dart2js:noInline')
-  static LoginSMSRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<LoginSMSRequest>(create);
+  static LoginSMSRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<LoginSMSRequest>(
+          LoginSMSRequest.$_createMessage);
   static LoginSMSRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3514,22 +3633,22 @@ class LoginSMSRequest extends $pb.GeneratedMessage {
 
 /// Login with SMS response
 class LoginSMSResponse extends $pb.GeneratedMessage {
-  factory LoginSMSResponse() => create();
+  factory LoginSMSResponse() => LoginSMSResponse._();
 
   LoginSMSResponse._();
 
   factory LoginSMSResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LoginSMSResponse()..mergeFromBuffer(data, registry);
   factory LoginSMSResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LoginSMSResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'LoginSMSResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: LoginSMSResponse.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -3543,12 +3662,15 @@ class LoginSMSResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use LoginSMSResponse() / LoginSMSResponse.new instead')
   static LoginSMSResponse create() => LoginSMSResponse._();
+  static $pb.GeneratedMessage $_createMessage() => LoginSMSResponse._();
   @$core.override
-  LoginSMSResponse createEmptyInstance() => create();
+  LoginSMSResponse createEmptyInstance() => LoginSMSResponse._();
   @$core.pragma('dart2js:noInline')
-  static LoginSMSResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<LoginSMSResponse>(create);
+  static LoginSMSResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<LoginSMSResponse>(
+          LoginSMSResponse.$_createMessage);
   static LoginSMSResponse? _defaultInstance;
 }
 
@@ -3557,7 +3679,7 @@ class UserInfoRequest extends $pb.GeneratedMessage {
   factory UserInfoRequest({
     $core.String? instanceName,
   }) {
-    final result = create();
+    final result = UserInfoRequest._();
     if (instanceName != null) result.instanceName = instanceName;
     return result;
   }
@@ -3566,16 +3688,16 @@ class UserInfoRequest extends $pb.GeneratedMessage {
 
   factory UserInfoRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      UserInfoRequest()..mergeFromBuffer(data, registry);
   factory UserInfoRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      UserInfoRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'UserInfoRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: UserInfoRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'instanceName')
     ..hasRequiredFields = false;
 
@@ -3590,12 +3712,15 @@ class UserInfoRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use UserInfoRequest() / UserInfoRequest.new instead')
   static UserInfoRequest create() => UserInfoRequest._();
+  static $pb.GeneratedMessage $_createMessage() => UserInfoRequest._();
   @$core.override
-  UserInfoRequest createEmptyInstance() => create();
+  UserInfoRequest createEmptyInstance() => UserInfoRequest._();
   @$core.pragma('dart2js:noInline')
-  static UserInfoRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<UserInfoRequest>(create);
+  static UserInfoRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<UserInfoRequest>(
+          UserInfoRequest.$_createMessage);
   static UserInfoRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3617,7 +3742,7 @@ class UserInfoResponse extends $pb.GeneratedMessage {
     $core.String? face,
     $core.bool? isVip,
   }) {
-    final result = create();
+    final result = UserInfoResponse._();
     if (isLogin != null) result.isLogin = isLogin;
     if (userId != null) result.userId = userId;
     if (username != null) result.username = username;
@@ -3630,16 +3755,16 @@ class UserInfoResponse extends $pb.GeneratedMessage {
 
   factory UserInfoResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      UserInfoResponse()..mergeFromBuffer(data, registry);
   factory UserInfoResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      UserInfoResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'UserInfoResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: UserInfoResponse.$_createMessage)
     ..aOB(1, _omitFieldNames ? '' : 'isLogin')
     ..a<$fixnum.Int64>(2, _omitFieldNames ? '' : 'userId', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
@@ -3659,12 +3784,15 @@ class UserInfoResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use UserInfoResponse() / UserInfoResponse.new instead')
   static UserInfoResponse create() => UserInfoResponse._();
+  static $pb.GeneratedMessage $_createMessage() => UserInfoResponse._();
   @$core.override
-  UserInfoResponse createEmptyInstance() => create();
+  UserInfoResponse createEmptyInstance() => UserInfoResponse._();
   @$core.pragma('dart2js:noInline')
-  static UserInfoResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<UserInfoResponse>(create);
+  static UserInfoResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<UserInfoResponse>(
+          UserInfoResponse.$_createMessage);
   static UserInfoResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3715,22 +3843,22 @@ class UserInfoResponse extends $pb.GeneratedMessage {
 
 /// Logout request
 class LogoutRequest extends $pb.GeneratedMessage {
-  factory LogoutRequest() => create();
+  factory LogoutRequest() => LogoutRequest._();
 
   LogoutRequest._();
 
   factory LogoutRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LogoutRequest()..mergeFromBuffer(data, registry);
   factory LogoutRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LogoutRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'LogoutRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: LogoutRequest.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -3744,12 +3872,15 @@ class LogoutRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use LogoutRequest() / LogoutRequest.new instead')
   static LogoutRequest create() => LogoutRequest._();
+  static $pb.GeneratedMessage $_createMessage() => LogoutRequest._();
   @$core.override
-  LogoutRequest createEmptyInstance() => create();
+  LogoutRequest createEmptyInstance() => LogoutRequest._();
   @$core.pragma('dart2js:noInline')
-  static LogoutRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<LogoutRequest>(create);
+  static LogoutRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<LogoutRequest>(
+          LogoutRequest.$_createMessage);
   static LogoutRequest? _defaultInstance;
 }
 
@@ -3758,7 +3889,7 @@ class LogoutResponse extends $pb.GeneratedMessage {
   factory LogoutResponse({
     $core.String? message,
   }) {
-    final result = create();
+    final result = LogoutResponse._();
     if (message != null) result.message = message;
     return result;
   }
@@ -3767,16 +3898,16 @@ class LogoutResponse extends $pb.GeneratedMessage {
 
   factory LogoutResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LogoutResponse()..mergeFromBuffer(data, registry);
   factory LogoutResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LogoutResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'LogoutResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: LogoutResponse.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'message')
     ..hasRequiredFields = false;
 
@@ -3791,12 +3922,15 @@ class LogoutResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use LogoutResponse() / LogoutResponse.new instead')
   static LogoutResponse create() => LogoutResponse._();
+  static $pb.GeneratedMessage $_createMessage() => LogoutResponse._();
   @$core.override
-  LogoutResponse createEmptyInstance() => create();
+  LogoutResponse createEmptyInstance() => LogoutResponse._();
   @$core.pragma('dart2js:noInline')
-  static LogoutResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<LogoutResponse>(create);
+  static LogoutResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<LogoutResponse>(
+          LogoutResponse.$_createMessage);
   static LogoutResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3814,7 +3948,7 @@ class GetBindsRequest extends $pb.GeneratedMessage {
   factory GetBindsRequest({
     $core.String? instanceName,
   }) {
-    final result = create();
+    final result = GetBindsRequest._();
     if (instanceName != null) result.instanceName = instanceName;
     return result;
   }
@@ -3823,16 +3957,16 @@ class GetBindsRequest extends $pb.GeneratedMessage {
 
   factory GetBindsRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetBindsRequest()..mergeFromBuffer(data, registry);
   factory GetBindsRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetBindsRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetBindsRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetBindsRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'instanceName')
     ..hasRequiredFields = false;
 
@@ -3847,12 +3981,15 @@ class GetBindsRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use GetBindsRequest() / GetBindsRequest.new instead')
   static GetBindsRequest create() => GetBindsRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetBindsRequest._();
   @$core.override
-  GetBindsRequest createEmptyInstance() => create();
+  GetBindsRequest createEmptyInstance() => GetBindsRequest._();
   @$core.pragma('dart2js:noInline')
-  static GetBindsRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetBindsRequest>(create);
+  static GetBindsRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<GetBindsRequest>(
+          GetBindsRequest.$_createMessage);
   static GetBindsRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3870,7 +4007,7 @@ class GetBindsResponse extends $pb.GeneratedMessage {
   factory GetBindsResponse({
     $core.Iterable<BindInfo>? binds,
   }) {
-    final result = create();
+    final result = GetBindsResponse._();
     if (binds != null) result.binds.addAll(binds);
     return result;
   }
@@ -3879,18 +4016,18 @@ class GetBindsResponse extends $pb.GeneratedMessage {
 
   factory GetBindsResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetBindsResponse()..mergeFromBuffer(data, registry);
   factory GetBindsResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetBindsResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetBindsResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetBindsResponse.$_createMessage)
     ..pPM<BindInfo>(1, _omitFieldNames ? '' : 'binds',
-        subBuilder: BindInfo.create)
+        subBuilder: BindInfo.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -3904,12 +4041,15 @@ class GetBindsResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use GetBindsResponse() / GetBindsResponse.new instead')
   static GetBindsResponse create() => GetBindsResponse._();
+  static $pb.GeneratedMessage $_createMessage() => GetBindsResponse._();
   @$core.override
-  GetBindsResponse createEmptyInstance() => create();
+  GetBindsResponse createEmptyInstance() => GetBindsResponse._();
   @$core.pragma('dart2js:noInline')
-  static GetBindsResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetBindsResponse>(create);
+  static GetBindsResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<GetBindsResponse>(
+          GetBindsResponse.$_createMessage);
   static GetBindsResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3924,7 +4064,7 @@ class BindInfo extends $pb.GeneratedMessage {
     $fixnum.Int64? createdAt,
     $core.String? providerInstanceName,
   }) {
-    final result = create();
+    final result = BindInfo._();
     if (id != null) result.id = id;
     if (serverId != null) result.serverId = serverId;
     if (createdAt != null) result.createdAt = createdAt;
@@ -3937,16 +4077,16 @@ class BindInfo extends $pb.GeneratedMessage {
 
   factory BindInfo.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BindInfo()..mergeFromBuffer(data, registry);
   factory BindInfo.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BindInfo()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BindInfo',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: BindInfo.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'id')
     ..aOS(2, _omitFieldNames ? '' : 'serverId')
     ..aInt64(3, _omitFieldNames ? '' : 'createdAt')
@@ -3963,12 +4103,14 @@ class BindInfo extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use BindInfo() / BindInfo.new instead')
   static BindInfo create() => BindInfo._();
+  static $pb.GeneratedMessage $_createMessage() => BindInfo._();
   @$core.override
-  BindInfo createEmptyInstance() => create();
+  BindInfo createEmptyInstance() => BindInfo._();
   @$core.pragma('dart2js:noInline')
-  static BindInfo getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<BindInfo>(create);
+  static BindInfo getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<BindInfo>(BindInfo.$_createMessage);
   static BindInfo? _defaultInstance;
 
   @$pb.TagNumber(1)

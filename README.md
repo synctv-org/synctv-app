@@ -25,7 +25,7 @@
 
 <p align="center">
   <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/synctv-org/synctv-app?display_name=tag&sort=semver" alt="Latest release"></a>
-  <img src="https://img.shields.io/badge/Flutter-3.47.7-02569B?logo=flutter&logoColor=white" alt="Flutter 3.47.7">
+  <img src="https://img.shields.io/badge/Flutter-3.50.3-02569B?logo=flutter&logoColor=white" alt="Flutter 3.50.3">
   <img src="https://img.shields.io/badge/platforms-Web%20%7C%20Android%20%7C%20iOS%20%7C%20macOS%20%7C%20Windows%20%7C%20Linux-495057" alt="Supported platforms">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-2F855A" alt="Apache-2.0 license"></a>
 </p>
@@ -97,10 +97,10 @@ Every GitHub Release contains a quick-download matrix and `SHA256SUMS.txt`. Nati
 
 ### Prerequisites
 
-- [FVM](https://fvm.app/) with Flutter `3.47.7` and Dart `3.13.5`.
+- [FVM](https://fvm.app/) with Flutter `3.50.3` and Dart `3.14.3`.
 - Node.js `24` and npm for macOS DMG packaging.
-- Rust `1.98.0` for the OPAQUE native asset.
-- Protobuf compiler `36.0` and Dart `protoc_plugin 25.0.0` when regenerating API code.
+- Rust `1.100.1` for the OPAQUE native asset.
+- Protobuf compiler `35.1` and Dart `protoc_plugin 25.1.0` when regenerating API code.
 - librsvg and FFmpeg when regenerating app icons.
 - The native platform toolchain for the target: Java 17 and Android SDK, Xcode, Visual Studio, or the Linux GTK/WebKit/MPV development packages.
 
@@ -126,7 +126,7 @@ integration tests are documented in [Web Client](./docs/web.md).
 The app owns the protobuf snapshot in `proto/`; generation never reads from a sibling server checkout.
 
 ```bash
-dart pub global activate protoc_plugin 25.0.0
+dart pub global activate protoc_plugin 25.1.0
 bash tool/generate_proto.sh
 git diff --exit-code -- lib/src/generated
 ```

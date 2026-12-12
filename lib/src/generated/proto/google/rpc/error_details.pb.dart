@@ -49,7 +49,7 @@ class ErrorInfo extends $pb.GeneratedMessage {
     $core.String? domain,
     $core.Iterable<$core.MapEntry<$core.String, $core.String>>? metadata,
   }) {
-    final result = create();
+    final result = ErrorInfo._();
     if (reason != null) result.reason = reason;
     if (domain != null) result.domain = domain;
     if (metadata != null) result.metadata.addEntries(metadata);
@@ -60,15 +60,15 @@ class ErrorInfo extends $pb.GeneratedMessage {
 
   factory ErrorInfo.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ErrorInfo()..mergeFromBuffer(data, registry);
   factory ErrorInfo.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ErrorInfo()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ErrorInfo',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'google.rpc'),
-      createEmptyInstance: create)
+      createEmptyInstance: ErrorInfo.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'reason')
     ..aOS(2, _omitFieldNames ? '' : 'domain')
     ..m<$core.String, $core.String>(3, _omitFieldNames ? '' : 'metadata',
@@ -88,12 +88,14 @@ class ErrorInfo extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ErrorInfo() / ErrorInfo.new instead')
   static ErrorInfo create() => ErrorInfo._();
+  static $pb.GeneratedMessage $_createMessage() => ErrorInfo._();
   @$core.override
-  ErrorInfo createEmptyInstance() => create();
+  ErrorInfo createEmptyInstance() => ErrorInfo._();
   @$core.pragma('dart2js:noInline')
-  static ErrorInfo getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ErrorInfo>(create);
+  static ErrorInfo getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<ErrorInfo>(ErrorInfo.$_createMessage);
   static ErrorInfo? _defaultInstance;
 
   /// The reason of the error. This is a constant value that identifies the
@@ -155,7 +157,7 @@ class RetryInfo extends $pb.GeneratedMessage {
   factory RetryInfo({
     $0.Duration? retryDelay,
   }) {
-    final result = create();
+    final result = RetryInfo._();
     if (retryDelay != null) result.retryDelay = retryDelay;
     return result;
   }
@@ -164,17 +166,17 @@ class RetryInfo extends $pb.GeneratedMessage {
 
   factory RetryInfo.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      RetryInfo()..mergeFromBuffer(data, registry);
   factory RetryInfo.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      RetryInfo()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'RetryInfo',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'google.rpc'),
-      createEmptyInstance: create)
+      createEmptyInstance: RetryInfo.$_createMessage)
     ..aOM<$0.Duration>(1, _omitFieldNames ? '' : 'retryDelay',
-        subBuilder: $0.Duration.create)
+        subBuilder: $0.Duration.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -187,12 +189,14 @@ class RetryInfo extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use RetryInfo() / RetryInfo.new instead')
   static RetryInfo create() => RetryInfo._();
+  static $pb.GeneratedMessage $_createMessage() => RetryInfo._();
   @$core.override
-  RetryInfo createEmptyInstance() => create();
+  RetryInfo createEmptyInstance() => RetryInfo._();
   @$core.pragma('dart2js:noInline')
-  static RetryInfo getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<RetryInfo>(create);
+  static RetryInfo getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<RetryInfo>(RetryInfo.$_createMessage);
   static RetryInfo? _defaultInstance;
 
   /// Clients should wait at least this long between retrying the same request.
@@ -214,7 +218,7 @@ class DebugInfo extends $pb.GeneratedMessage {
     $core.Iterable<$core.String>? stackEntries,
     $core.String? detail,
   }) {
-    final result = create();
+    final result = DebugInfo._();
     if (stackEntries != null) result.stackEntries.addAll(stackEntries);
     if (detail != null) result.detail = detail;
     return result;
@@ -224,15 +228,15 @@ class DebugInfo extends $pb.GeneratedMessage {
 
   factory DebugInfo.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      DebugInfo()..mergeFromBuffer(data, registry);
   factory DebugInfo.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      DebugInfo()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'DebugInfo',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'google.rpc'),
-      createEmptyInstance: create)
+      createEmptyInstance: DebugInfo.$_createMessage)
     ..pPS(1, _omitFieldNames ? '' : 'stackEntries')
     ..aOS(2, _omitFieldNames ? '' : 'detail')
     ..hasRequiredFields = false;
@@ -247,12 +251,14 @@ class DebugInfo extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use DebugInfo() / DebugInfo.new instead')
   static DebugInfo create() => DebugInfo._();
+  static $pb.GeneratedMessage $_createMessage() => DebugInfo._();
   @$core.override
-  DebugInfo createEmptyInstance() => create();
+  DebugInfo createEmptyInstance() => DebugInfo._();
   @$core.pragma('dart2js:noInline')
-  static DebugInfo getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<DebugInfo>(create);
+  static DebugInfo getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<DebugInfo>(DebugInfo.$_createMessage);
   static DebugInfo? _defaultInstance;
 
   /// The stack trace entries indicating where the error occurred.
@@ -283,7 +289,7 @@ class QuotaFailure_Violation extends $pb.GeneratedMessage {
     $fixnum.Int64? quotaValue,
     $fixnum.Int64? futureQuotaValue,
   }) {
-    final result = create();
+    final result = QuotaFailure_Violation._();
     if (subject != null) result.subject = subject;
     if (description != null) result.description = description;
     if (apiService != null) result.apiService = apiService;
@@ -300,15 +306,15 @@ class QuotaFailure_Violation extends $pb.GeneratedMessage {
 
   factory QuotaFailure_Violation.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      QuotaFailure_Violation()..mergeFromBuffer(data, registry);
   factory QuotaFailure_Violation.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      QuotaFailure_Violation()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'QuotaFailure.Violation',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'google.rpc'),
-      createEmptyInstance: create)
+      createEmptyInstance: QuotaFailure_Violation.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'subject')
     ..aOS(2, _omitFieldNames ? '' : 'description')
     ..aOS(3, _omitFieldNames ? '' : 'apiService')
@@ -335,12 +341,16 @@ class QuotaFailure_Violation extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use QuotaFailure_Violation() / QuotaFailure_Violation.new instead')
   static QuotaFailure_Violation create() => QuotaFailure_Violation._();
+  static $pb.GeneratedMessage $_createMessage() => QuotaFailure_Violation._();
   @$core.override
-  QuotaFailure_Violation createEmptyInstance() => create();
+  QuotaFailure_Violation createEmptyInstance() => QuotaFailure_Violation._();
   @$core.pragma('dart2js:noInline')
   static QuotaFailure_Violation getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<QuotaFailure_Violation>(create);
+      $pb.GeneratedMessage.$_defaultFor<QuotaFailure_Violation>(
+          QuotaFailure_Violation.$_createMessage);
   static QuotaFailure_Violation? _defaultInstance;
 
   /// The subject on which the quota check failed.
@@ -488,7 +498,7 @@ class QuotaFailure extends $pb.GeneratedMessage {
   factory QuotaFailure({
     $core.Iterable<QuotaFailure_Violation>? violations,
   }) {
-    final result = create();
+    final result = QuotaFailure._();
     if (violations != null) result.violations.addAll(violations);
     return result;
   }
@@ -497,17 +507,17 @@ class QuotaFailure extends $pb.GeneratedMessage {
 
   factory QuotaFailure.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      QuotaFailure()..mergeFromBuffer(data, registry);
   factory QuotaFailure.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      QuotaFailure()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'QuotaFailure',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'google.rpc'),
-      createEmptyInstance: create)
+      createEmptyInstance: QuotaFailure.$_createMessage)
     ..pPM<QuotaFailure_Violation>(1, _omitFieldNames ? '' : 'violations',
-        subBuilder: QuotaFailure_Violation.create)
+        subBuilder: QuotaFailure_Violation.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -521,12 +531,15 @@ class QuotaFailure extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use QuotaFailure() / QuotaFailure.new instead')
   static QuotaFailure create() => QuotaFailure._();
+  static $pb.GeneratedMessage $_createMessage() => QuotaFailure._();
   @$core.override
-  QuotaFailure createEmptyInstance() => create();
+  QuotaFailure createEmptyInstance() => QuotaFailure._();
   @$core.pragma('dart2js:noInline')
-  static QuotaFailure getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<QuotaFailure>(create);
+  static QuotaFailure getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<QuotaFailure>(
+          QuotaFailure.$_createMessage);
   static QuotaFailure? _defaultInstance;
 
   /// Describes all quota violations.
@@ -541,7 +554,7 @@ class PreconditionFailure_Violation extends $pb.GeneratedMessage {
     $core.String? subject,
     $core.String? description,
   }) {
-    final result = create();
+    final result = PreconditionFailure_Violation._();
     if (type != null) result.type = type;
     if (subject != null) result.subject = subject;
     if (description != null) result.description = description;
@@ -552,15 +565,15 @@ class PreconditionFailure_Violation extends $pb.GeneratedMessage {
 
   factory PreconditionFailure_Violation.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PreconditionFailure_Violation()..mergeFromBuffer(data, registry);
   factory PreconditionFailure_Violation.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PreconditionFailure_Violation()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PreconditionFailure.Violation',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'google.rpc'),
-      createEmptyInstance: create)
+      createEmptyInstance: PreconditionFailure_Violation.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'type')
     ..aOS(2, _omitFieldNames ? '' : 'subject')
     ..aOS(3, _omitFieldNames ? '' : 'description')
@@ -579,13 +592,19 @@ class PreconditionFailure_Violation extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PreconditionFailure_Violation() / PreconditionFailure_Violation.new instead')
   static PreconditionFailure_Violation create() =>
       PreconditionFailure_Violation._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      PreconditionFailure_Violation._();
   @$core.override
-  PreconditionFailure_Violation createEmptyInstance() => create();
+  PreconditionFailure_Violation createEmptyInstance() =>
+      PreconditionFailure_Violation._();
   @$core.pragma('dart2js:noInline')
   static PreconditionFailure_Violation getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<PreconditionFailure_Violation>(create);
+      $pb.GeneratedMessage.$_defaultFor<PreconditionFailure_Violation>(
+          PreconditionFailure_Violation.$_createMessage);
   static PreconditionFailure_Violation? _defaultInstance;
 
   /// The type of PreconditionFailure. We recommend using a service-specific
@@ -635,7 +654,7 @@ class PreconditionFailure extends $pb.GeneratedMessage {
   factory PreconditionFailure({
     $core.Iterable<PreconditionFailure_Violation>? violations,
   }) {
-    final result = create();
+    final result = PreconditionFailure._();
     if (violations != null) result.violations.addAll(violations);
     return result;
   }
@@ -644,17 +663,17 @@ class PreconditionFailure extends $pb.GeneratedMessage {
 
   factory PreconditionFailure.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PreconditionFailure()..mergeFromBuffer(data, registry);
   factory PreconditionFailure.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PreconditionFailure()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PreconditionFailure',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'google.rpc'),
-      createEmptyInstance: create)
+      createEmptyInstance: PreconditionFailure.$_createMessage)
     ..pPM<PreconditionFailure_Violation>(1, _omitFieldNames ? '' : 'violations',
-        subBuilder: PreconditionFailure_Violation.create)
+        subBuilder: PreconditionFailure_Violation.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -668,12 +687,16 @@ class PreconditionFailure extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core
+      .Deprecated('Use PreconditionFailure() / PreconditionFailure.new instead')
   static PreconditionFailure create() => PreconditionFailure._();
+  static $pb.GeneratedMessage $_createMessage() => PreconditionFailure._();
   @$core.override
-  PreconditionFailure createEmptyInstance() => create();
+  PreconditionFailure createEmptyInstance() => PreconditionFailure._();
   @$core.pragma('dart2js:noInline')
   static PreconditionFailure getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<PreconditionFailure>(create);
+      $pb.GeneratedMessage.$_defaultFor<PreconditionFailure>(
+          PreconditionFailure.$_createMessage);
   static PreconditionFailure? _defaultInstance;
 
   /// Describes all precondition violations.
@@ -689,7 +712,7 @@ class BadRequest_FieldViolation extends $pb.GeneratedMessage {
     $core.String? reason,
     LocalizedMessage? localizedMessage,
   }) {
-    final result = create();
+    final result = BadRequest_FieldViolation._();
     if (field_1 != null) result.field_1 = field_1;
     if (description != null) result.description = description;
     if (reason != null) result.reason = reason;
@@ -701,20 +724,20 @@ class BadRequest_FieldViolation extends $pb.GeneratedMessage {
 
   factory BadRequest_FieldViolation.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BadRequest_FieldViolation()..mergeFromBuffer(data, registry);
   factory BadRequest_FieldViolation.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BadRequest_FieldViolation()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BadRequest.FieldViolation',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'google.rpc'),
-      createEmptyInstance: create)
+      createEmptyInstance: BadRequest_FieldViolation.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'field')
     ..aOS(2, _omitFieldNames ? '' : 'description')
     ..aOS(3, _omitFieldNames ? '' : 'reason')
     ..aOM<LocalizedMessage>(4, _omitFieldNames ? '' : 'localizedMessage',
-        subBuilder: LocalizedMessage.create)
+        subBuilder: LocalizedMessage.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -729,12 +752,18 @@ class BadRequest_FieldViolation extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BadRequest_FieldViolation() / BadRequest_FieldViolation.new instead')
   static BadRequest_FieldViolation create() => BadRequest_FieldViolation._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BadRequest_FieldViolation._();
   @$core.override
-  BadRequest_FieldViolation createEmptyInstance() => create();
+  BadRequest_FieldViolation createEmptyInstance() =>
+      BadRequest_FieldViolation._();
   @$core.pragma('dart2js:noInline')
   static BadRequest_FieldViolation getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BadRequest_FieldViolation>(create);
+      $pb.GeneratedMessage.$_defaultFor<BadRequest_FieldViolation>(
+          BadRequest_FieldViolation.$_createMessage);
   static BadRequest_FieldViolation? _defaultInstance;
 
   /// A path that leads to a field in the request body. The value will be a
@@ -828,7 +857,7 @@ class BadRequest extends $pb.GeneratedMessage {
   factory BadRequest({
     $core.Iterable<BadRequest_FieldViolation>? fieldViolations,
   }) {
-    final result = create();
+    final result = BadRequest._();
     if (fieldViolations != null) result.fieldViolations.addAll(fieldViolations);
     return result;
   }
@@ -837,18 +866,18 @@ class BadRequest extends $pb.GeneratedMessage {
 
   factory BadRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BadRequest()..mergeFromBuffer(data, registry);
   factory BadRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BadRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BadRequest',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'google.rpc'),
-      createEmptyInstance: create)
+      createEmptyInstance: BadRequest.$_createMessage)
     ..pPM<BadRequest_FieldViolation>(
         1, _omitFieldNames ? '' : 'fieldViolations',
-        subBuilder: BadRequest_FieldViolation.create)
+        subBuilder: BadRequest_FieldViolation.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -861,12 +890,14 @@ class BadRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use BadRequest() / BadRequest.new instead')
   static BadRequest create() => BadRequest._();
+  static $pb.GeneratedMessage $_createMessage() => BadRequest._();
   @$core.override
-  BadRequest createEmptyInstance() => create();
+  BadRequest createEmptyInstance() => BadRequest._();
   @$core.pragma('dart2js:noInline')
   static BadRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BadRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<BadRequest>(BadRequest.$_createMessage);
   static BadRequest? _defaultInstance;
 
   /// Describes all violations in a client request.
@@ -881,7 +912,7 @@ class RequestInfo extends $pb.GeneratedMessage {
     $core.String? requestId,
     $core.String? servingData,
   }) {
-    final result = create();
+    final result = RequestInfo._();
     if (requestId != null) result.requestId = requestId;
     if (servingData != null) result.servingData = servingData;
     return result;
@@ -891,15 +922,15 @@ class RequestInfo extends $pb.GeneratedMessage {
 
   factory RequestInfo.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      RequestInfo()..mergeFromBuffer(data, registry);
   factory RequestInfo.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      RequestInfo()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'RequestInfo',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'google.rpc'),
-      createEmptyInstance: create)
+      createEmptyInstance: RequestInfo.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'requestId')
     ..aOS(2, _omitFieldNames ? '' : 'servingData')
     ..hasRequiredFields = false;
@@ -915,12 +946,15 @@ class RequestInfo extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use RequestInfo() / RequestInfo.new instead')
   static RequestInfo create() => RequestInfo._();
+  static $pb.GeneratedMessage $_createMessage() => RequestInfo._();
   @$core.override
-  RequestInfo createEmptyInstance() => create();
+  RequestInfo createEmptyInstance() => RequestInfo._();
   @$core.pragma('dart2js:noInline')
-  static RequestInfo getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<RequestInfo>(create);
+  static RequestInfo getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<RequestInfo>(
+          RequestInfo.$_createMessage);
   static RequestInfo? _defaultInstance;
 
   /// An opaque string that should only be interpreted by the service generating
@@ -954,7 +988,7 @@ class ResourceInfo extends $pb.GeneratedMessage {
     $core.String? owner,
     $core.String? description,
   }) {
-    final result = create();
+    final result = ResourceInfo._();
     if (resourceType != null) result.resourceType = resourceType;
     if (resourceName != null) result.resourceName = resourceName;
     if (owner != null) result.owner = owner;
@@ -966,15 +1000,15 @@ class ResourceInfo extends $pb.GeneratedMessage {
 
   factory ResourceInfo.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ResourceInfo()..mergeFromBuffer(data, registry);
   factory ResourceInfo.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ResourceInfo()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ResourceInfo',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'google.rpc'),
-      createEmptyInstance: create)
+      createEmptyInstance: ResourceInfo.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'resourceType')
     ..aOS(2, _omitFieldNames ? '' : 'resourceName')
     ..aOS(3, _omitFieldNames ? '' : 'owner')
@@ -992,12 +1026,15 @@ class ResourceInfo extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ResourceInfo() / ResourceInfo.new instead')
   static ResourceInfo create() => ResourceInfo._();
+  static $pb.GeneratedMessage $_createMessage() => ResourceInfo._();
   @$core.override
-  ResourceInfo createEmptyInstance() => create();
+  ResourceInfo createEmptyInstance() => ResourceInfo._();
   @$core.pragma('dart2js:noInline')
-  static ResourceInfo getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ResourceInfo>(create);
+  static ResourceInfo getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ResourceInfo>(
+          ResourceInfo.$_createMessage);
   static ResourceInfo? _defaultInstance;
 
   /// A name for the type of resource being accessed, e.g. "sql table",
@@ -1056,7 +1093,7 @@ class Help_Link extends $pb.GeneratedMessage {
     $core.String? description,
     $core.String? url,
   }) {
-    final result = create();
+    final result = Help_Link._();
     if (description != null) result.description = description;
     if (url != null) result.url = url;
     return result;
@@ -1066,15 +1103,15 @@ class Help_Link extends $pb.GeneratedMessage {
 
   factory Help_Link.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Help_Link()..mergeFromBuffer(data, registry);
   factory Help_Link.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Help_Link()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Help.Link',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'google.rpc'),
-      createEmptyInstance: create)
+      createEmptyInstance: Help_Link.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'description')
     ..aOS(2, _omitFieldNames ? '' : 'url')
     ..hasRequiredFields = false;
@@ -1089,12 +1126,14 @@ class Help_Link extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Help_Link() / Help_Link.new instead')
   static Help_Link create() => Help_Link._();
+  static $pb.GeneratedMessage $_createMessage() => Help_Link._();
   @$core.override
-  Help_Link createEmptyInstance() => create();
+  Help_Link createEmptyInstance() => Help_Link._();
   @$core.pragma('dart2js:noInline')
-  static Help_Link getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Help_Link>(create);
+  static Help_Link getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<Help_Link>(Help_Link.$_createMessage);
   static Help_Link? _defaultInstance;
 
   /// Describes what the link offers.
@@ -1127,7 +1166,7 @@ class Help extends $pb.GeneratedMessage {
   factory Help({
     $core.Iterable<Help_Link>? links,
   }) {
-    final result = create();
+    final result = Help._();
     if (links != null) result.links.addAll(links);
     return result;
   }
@@ -1136,17 +1175,17 @@ class Help extends $pb.GeneratedMessage {
 
   factory Help.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Help()..mergeFromBuffer(data, registry);
   factory Help.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Help()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Help',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'google.rpc'),
-      createEmptyInstance: create)
+      createEmptyInstance: Help.$_createMessage)
     ..pPM<Help_Link>(1, _omitFieldNames ? '' : 'links',
-        subBuilder: Help_Link.create)
+        subBuilder: Help_Link.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1159,12 +1198,14 @@ class Help extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Help() / Help.new instead')
   static Help create() => Help._();
+  static $pb.GeneratedMessage $_createMessage() => Help._();
   @$core.override
-  Help createEmptyInstance() => create();
+  Help createEmptyInstance() => Help._();
   @$core.pragma('dart2js:noInline')
-  static Help getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Help>(create);
+  static Help getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<Help>(Help.$_createMessage);
   static Help? _defaultInstance;
 
   /// URL(s) pointing to additional information on handling the current error.
@@ -1179,7 +1220,7 @@ class LocalizedMessage extends $pb.GeneratedMessage {
     $core.String? locale,
     $core.String? message,
   }) {
-    final result = create();
+    final result = LocalizedMessage._();
     if (locale != null) result.locale = locale;
     if (message != null) result.message = message;
     return result;
@@ -1189,15 +1230,15 @@ class LocalizedMessage extends $pb.GeneratedMessage {
 
   factory LocalizedMessage.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LocalizedMessage()..mergeFromBuffer(data, registry);
   factory LocalizedMessage.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LocalizedMessage()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'LocalizedMessage',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'google.rpc'),
-      createEmptyInstance: create)
+      createEmptyInstance: LocalizedMessage.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'locale')
     ..aOS(2, _omitFieldNames ? '' : 'message')
     ..hasRequiredFields = false;
@@ -1213,12 +1254,15 @@ class LocalizedMessage extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use LocalizedMessage() / LocalizedMessage.new instead')
   static LocalizedMessage create() => LocalizedMessage._();
+  static $pb.GeneratedMessage $_createMessage() => LocalizedMessage._();
   @$core.override
-  LocalizedMessage createEmptyInstance() => create();
+  LocalizedMessage createEmptyInstance() => LocalizedMessage._();
   @$core.pragma('dart2js:noInline')
-  static LocalizedMessage getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<LocalizedMessage>(create);
+  static LocalizedMessage getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<LocalizedMessage>(
+          LocalizedMessage.$_createMessage);
   static LocalizedMessage? _defaultInstance;
 
   /// The locale used following the specification defined at

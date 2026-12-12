@@ -35,7 +35,7 @@ class GetEmbyMediaStreamRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetEmbyMediaStreamRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (urlIndex != null) result.urlIndex = urlIndex;
@@ -52,16 +52,16 @@ class GetEmbyMediaStreamRequest extends $pb.GeneratedMessage {
 
   factory GetEmbyMediaStreamRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetEmbyMediaStreamRequest()..mergeFromBuffer(data, registry);
   factory GetEmbyMediaStreamRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetEmbyMediaStreamRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetEmbyMediaStreamRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.emby'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetEmbyMediaStreamRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'urlIndex', fieldType: $pb.PbFieldType.OU3)
@@ -85,12 +85,18 @@ class GetEmbyMediaStreamRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetEmbyMediaStreamRequest() / GetEmbyMediaStreamRequest.new instead')
   static GetEmbyMediaStreamRequest create() => GetEmbyMediaStreamRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetEmbyMediaStreamRequest._();
   @$core.override
-  GetEmbyMediaStreamRequest createEmptyInstance() => create();
+  GetEmbyMediaStreamRequest createEmptyInstance() =>
+      GetEmbyMediaStreamRequest._();
   @$core.pragma('dart2js:noInline')
   static GetEmbyMediaStreamRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetEmbyMediaStreamRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetEmbyMediaStreamRequest>(
+          GetEmbyMediaStreamRequest.$_createMessage);
   static GetEmbyMediaStreamRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -179,7 +185,7 @@ class EmbyMediaStreamResponse extends $pb.GeneratedMessage {
   factory EmbyMediaStreamResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = EmbyMediaStreamResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -188,18 +194,18 @@ class EmbyMediaStreamResponse extends $pb.GeneratedMessage {
 
   factory EmbyMediaStreamResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      EmbyMediaStreamResponse()..mergeFromBuffer(data, registry);
   factory EmbyMediaStreamResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      EmbyMediaStreamResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'EmbyMediaStreamResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.emby'),
-      createEmptyInstance: create)
+      createEmptyInstance: EmbyMediaStreamResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -214,12 +220,16 @@ class EmbyMediaStreamResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use EmbyMediaStreamResponse() / EmbyMediaStreamResponse.new instead')
   static EmbyMediaStreamResponse create() => EmbyMediaStreamResponse._();
+  static $pb.GeneratedMessage $_createMessage() => EmbyMediaStreamResponse._();
   @$core.override
-  EmbyMediaStreamResponse createEmptyInstance() => create();
+  EmbyMediaStreamResponse createEmptyInstance() => EmbyMediaStreamResponse._();
   @$core.pragma('dart2js:noInline')
   static EmbyMediaStreamResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<EmbyMediaStreamResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<EmbyMediaStreamResponse>(
+          EmbyMediaStreamResponse.$_createMessage);
   static EmbyMediaStreamResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -244,7 +254,7 @@ class GetEmbyHlsManifestRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetEmbyHlsManifestRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (urlIndex != null) result.urlIndex = urlIndex;
@@ -259,16 +269,16 @@ class GetEmbyHlsManifestRequest extends $pb.GeneratedMessage {
 
   factory GetEmbyHlsManifestRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetEmbyHlsManifestRequest()..mergeFromBuffer(data, registry);
   factory GetEmbyHlsManifestRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetEmbyHlsManifestRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetEmbyHlsManifestRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.emby'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetEmbyHlsManifestRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'urlIndex', fieldType: $pb.PbFieldType.OU3)
@@ -290,12 +300,18 @@ class GetEmbyHlsManifestRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetEmbyHlsManifestRequest() / GetEmbyHlsManifestRequest.new instead')
   static GetEmbyHlsManifestRequest create() => GetEmbyHlsManifestRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetEmbyHlsManifestRequest._();
   @$core.override
-  GetEmbyHlsManifestRequest createEmptyInstance() => create();
+  GetEmbyHlsManifestRequest createEmptyInstance() =>
+      GetEmbyHlsManifestRequest._();
   @$core.pragma('dart2js:noInline')
   static GetEmbyHlsManifestRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetEmbyHlsManifestRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetEmbyHlsManifestRequest>(
+          GetEmbyHlsManifestRequest.$_createMessage);
   static GetEmbyHlsManifestRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -366,7 +382,7 @@ class EmbyHlsManifestResponse extends $pb.GeneratedMessage {
   factory EmbyHlsManifestResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = EmbyHlsManifestResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -375,18 +391,18 @@ class EmbyHlsManifestResponse extends $pb.GeneratedMessage {
 
   factory EmbyHlsManifestResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      EmbyHlsManifestResponse()..mergeFromBuffer(data, registry);
   factory EmbyHlsManifestResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      EmbyHlsManifestResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'EmbyHlsManifestResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.emby'),
-      createEmptyInstance: create)
+      createEmptyInstance: EmbyHlsManifestResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -401,12 +417,16 @@ class EmbyHlsManifestResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use EmbyHlsManifestResponse() / EmbyHlsManifestResponse.new instead')
   static EmbyHlsManifestResponse create() => EmbyHlsManifestResponse._();
+  static $pb.GeneratedMessage $_createMessage() => EmbyHlsManifestResponse._();
   @$core.override
-  EmbyHlsManifestResponse createEmptyInstance() => create();
+  EmbyHlsManifestResponse createEmptyInstance() => EmbyHlsManifestResponse._();
   @$core.pragma('dart2js:noInline')
   static EmbyHlsManifestResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<EmbyHlsManifestResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<EmbyHlsManifestResponse>(
+          EmbyHlsManifestResponse.$_createMessage);
   static EmbyHlsManifestResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -435,7 +455,7 @@ class GetEmbyHlsResourceRequest extends $pb.GeneratedMessage {
     $core.int? mediaIndex,
     EmbyHlsResourceKind? resourceKind,
   }) {
-    final result = create();
+    final result = GetEmbyHlsResourceRequest._();
     if (version != null) result.version = version;
     if (targetUrl != null) result.targetUrl = targetUrl;
     if (sig != null) result.sig = sig;
@@ -454,16 +474,16 @@ class GetEmbyHlsResourceRequest extends $pb.GeneratedMessage {
 
   factory GetEmbyHlsResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetEmbyHlsResourceRequest()..mergeFromBuffer(data, registry);
   factory GetEmbyHlsResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetEmbyHlsResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetEmbyHlsResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.emby'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetEmbyHlsResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'targetUrl')
     ..aOS(3, _omitFieldNames ? '' : 'sig')
@@ -491,12 +511,18 @@ class GetEmbyHlsResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetEmbyHlsResourceRequest() / GetEmbyHlsResourceRequest.new instead')
   static GetEmbyHlsResourceRequest create() => GetEmbyHlsResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetEmbyHlsResourceRequest._();
   @$core.override
-  GetEmbyHlsResourceRequest createEmptyInstance() => create();
+  GetEmbyHlsResourceRequest createEmptyInstance() =>
+      GetEmbyHlsResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetEmbyHlsResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetEmbyHlsResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetEmbyHlsResourceRequest>(
+          GetEmbyHlsResourceRequest.$_createMessage);
   static GetEmbyHlsResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -603,7 +629,7 @@ class EmbyHlsResourceResponse extends $pb.GeneratedMessage {
   factory EmbyHlsResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = EmbyHlsResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -612,18 +638,18 @@ class EmbyHlsResourceResponse extends $pb.GeneratedMessage {
 
   factory EmbyHlsResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      EmbyHlsResourceResponse()..mergeFromBuffer(data, registry);
   factory EmbyHlsResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      EmbyHlsResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'EmbyHlsResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.emby'),
-      createEmptyInstance: create)
+      createEmptyInstance: EmbyHlsResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -638,12 +664,16 @@ class EmbyHlsResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use EmbyHlsResourceResponse() / EmbyHlsResourceResponse.new instead')
   static EmbyHlsResourceResponse create() => EmbyHlsResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() => EmbyHlsResourceResponse._();
   @$core.override
-  EmbyHlsResourceResponse createEmptyInstance() => create();
+  EmbyHlsResourceResponse createEmptyInstance() => EmbyHlsResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static EmbyHlsResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<EmbyHlsResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<EmbyHlsResourceResponse>(
+          EmbyHlsResourceResponse.$_createMessage);
   static EmbyHlsResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -668,7 +698,7 @@ class GetEmbySubtitleRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetEmbySubtitleRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (subtitleIndex != null) result.subtitleIndex = subtitleIndex;
@@ -683,16 +713,16 @@ class GetEmbySubtitleRequest extends $pb.GeneratedMessage {
 
   factory GetEmbySubtitleRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetEmbySubtitleRequest()..mergeFromBuffer(data, registry);
   factory GetEmbySubtitleRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetEmbySubtitleRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetEmbySubtitleRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.emby'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetEmbySubtitleRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'subtitleIndex',
@@ -715,12 +745,16 @@ class GetEmbySubtitleRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetEmbySubtitleRequest() / GetEmbySubtitleRequest.new instead')
   static GetEmbySubtitleRequest create() => GetEmbySubtitleRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetEmbySubtitleRequest._();
   @$core.override
-  GetEmbySubtitleRequest createEmptyInstance() => create();
+  GetEmbySubtitleRequest createEmptyInstance() => GetEmbySubtitleRequest._();
   @$core.pragma('dart2js:noInline')
   static GetEmbySubtitleRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetEmbySubtitleRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetEmbySubtitleRequest>(
+          GetEmbySubtitleRequest.$_createMessage);
   static GetEmbySubtitleRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -791,7 +825,7 @@ class EmbySubtitleResponse extends $pb.GeneratedMessage {
   factory EmbySubtitleResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = EmbySubtitleResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -800,18 +834,18 @@ class EmbySubtitleResponse extends $pb.GeneratedMessage {
 
   factory EmbySubtitleResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      EmbySubtitleResponse()..mergeFromBuffer(data, registry);
   factory EmbySubtitleResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      EmbySubtitleResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'EmbySubtitleResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.emby'),
-      createEmptyInstance: create)
+      createEmptyInstance: EmbySubtitleResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -825,12 +859,16 @@ class EmbySubtitleResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use EmbySubtitleResponse() / EmbySubtitleResponse.new instead')
   static EmbySubtitleResponse create() => EmbySubtitleResponse._();
+  static $pb.GeneratedMessage $_createMessage() => EmbySubtitleResponse._();
   @$core.override
-  EmbySubtitleResponse createEmptyInstance() => create();
+  EmbySubtitleResponse createEmptyInstance() => EmbySubtitleResponse._();
   @$core.pragma('dart2js:noInline')
   static EmbySubtitleResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<EmbySubtitleResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<EmbySubtitleResponse>(
+          EmbySubtitleResponse.$_createMessage);
   static EmbySubtitleResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

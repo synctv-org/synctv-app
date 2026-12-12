@@ -29,7 +29,7 @@ class GetLiveProxyFlvStreamRequest extends $pb.GeneratedMessage {
     $fixnum.Int64? exp,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetLiveProxyFlvStreamRequest._();
     if (version != null) result.version = version;
     if (sig != null) result.sig = sig;
     if (uid != null) result.uid = uid;
@@ -43,16 +43,16 @@ class GetLiveProxyFlvStreamRequest extends $pb.GeneratedMessage {
 
   factory GetLiveProxyFlvStreamRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetLiveProxyFlvStreamRequest()..mergeFromBuffer(data, registry);
   factory GetLiveProxyFlvStreamRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetLiveProxyFlvStreamRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetLiveProxyFlvStreamRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.live_proxy'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetLiveProxyFlvStreamRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'sig')
     ..aOS(3, _omitFieldNames ? '' : 'uid')
@@ -74,13 +74,19 @@ class GetLiveProxyFlvStreamRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetLiveProxyFlvStreamRequest() / GetLiveProxyFlvStreamRequest.new instead')
   static GetLiveProxyFlvStreamRequest create() =>
       GetLiveProxyFlvStreamRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetLiveProxyFlvStreamRequest._();
   @$core.override
-  GetLiveProxyFlvStreamRequest createEmptyInstance() => create();
+  GetLiveProxyFlvStreamRequest createEmptyInstance() =>
+      GetLiveProxyFlvStreamRequest._();
   @$core.pragma('dart2js:noInline')
   static GetLiveProxyFlvStreamRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetLiveProxyFlvStreamRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetLiveProxyFlvStreamRequest>(
+          GetLiveProxyFlvStreamRequest.$_createMessage);
   static GetLiveProxyFlvStreamRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -142,7 +148,7 @@ class LiveProxyFlvStreamResponse extends $pb.GeneratedMessage {
   factory LiveProxyFlvStreamResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = LiveProxyFlvStreamResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -151,18 +157,18 @@ class LiveProxyFlvStreamResponse extends $pb.GeneratedMessage {
 
   factory LiveProxyFlvStreamResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LiveProxyFlvStreamResponse()..mergeFromBuffer(data, registry);
   factory LiveProxyFlvStreamResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LiveProxyFlvStreamResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'LiveProxyFlvStreamResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.live_proxy'),
-      createEmptyInstance: create)
+      createEmptyInstance: LiveProxyFlvStreamResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -178,12 +184,18 @@ class LiveProxyFlvStreamResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use LiveProxyFlvStreamResponse() / LiveProxyFlvStreamResponse.new instead')
   static LiveProxyFlvStreamResponse create() => LiveProxyFlvStreamResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      LiveProxyFlvStreamResponse._();
   @$core.override
-  LiveProxyFlvStreamResponse createEmptyInstance() => create();
+  LiveProxyFlvStreamResponse createEmptyInstance() =>
+      LiveProxyFlvStreamResponse._();
   @$core.pragma('dart2js:noInline')
   static LiveProxyFlvStreamResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<LiveProxyFlvStreamResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<LiveProxyFlvStreamResponse>(
+          LiveProxyFlvStreamResponse.$_createMessage);
   static LiveProxyFlvStreamResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -206,7 +218,7 @@ class GetLiveProxyHlsMasterRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetLiveProxyHlsMasterRequest._();
     if (version != null) result.version = version;
     if (sig != null) result.sig = sig;
     if (uid != null) result.uid = uid;
@@ -219,16 +231,16 @@ class GetLiveProxyHlsMasterRequest extends $pb.GeneratedMessage {
 
   factory GetLiveProxyHlsMasterRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetLiveProxyHlsMasterRequest()..mergeFromBuffer(data, registry);
   factory GetLiveProxyHlsMasterRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetLiveProxyHlsMasterRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetLiveProxyHlsMasterRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.live_proxy'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetLiveProxyHlsMasterRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'sig')
     ..aOS(3, _omitFieldNames ? '' : 'uid')
@@ -249,13 +261,19 @@ class GetLiveProxyHlsMasterRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetLiveProxyHlsMasterRequest() / GetLiveProxyHlsMasterRequest.new instead')
   static GetLiveProxyHlsMasterRequest create() =>
       GetLiveProxyHlsMasterRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetLiveProxyHlsMasterRequest._();
   @$core.override
-  GetLiveProxyHlsMasterRequest createEmptyInstance() => create();
+  GetLiveProxyHlsMasterRequest createEmptyInstance() =>
+      GetLiveProxyHlsMasterRequest._();
   @$core.pragma('dart2js:noInline')
   static GetLiveProxyHlsMasterRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetLiveProxyHlsMasterRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetLiveProxyHlsMasterRequest>(
+          GetLiveProxyHlsMasterRequest.$_createMessage);
   static GetLiveProxyHlsMasterRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -308,7 +326,7 @@ class LiveProxyHlsMasterResponse extends $pb.GeneratedMessage {
   factory LiveProxyHlsMasterResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = LiveProxyHlsMasterResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -317,18 +335,18 @@ class LiveProxyHlsMasterResponse extends $pb.GeneratedMessage {
 
   factory LiveProxyHlsMasterResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LiveProxyHlsMasterResponse()..mergeFromBuffer(data, registry);
   factory LiveProxyHlsMasterResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LiveProxyHlsMasterResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'LiveProxyHlsMasterResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.live_proxy'),
-      createEmptyInstance: create)
+      createEmptyInstance: LiveProxyHlsMasterResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -344,12 +362,18 @@ class LiveProxyHlsMasterResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use LiveProxyHlsMasterResponse() / LiveProxyHlsMasterResponse.new instead')
   static LiveProxyHlsMasterResponse create() => LiveProxyHlsMasterResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      LiveProxyHlsMasterResponse._();
   @$core.override
-  LiveProxyHlsMasterResponse createEmptyInstance() => create();
+  LiveProxyHlsMasterResponse createEmptyInstance() =>
+      LiveProxyHlsMasterResponse._();
   @$core.pragma('dart2js:noInline')
   static LiveProxyHlsMasterResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<LiveProxyHlsMasterResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<LiveProxyHlsMasterResponse>(
+          LiveProxyHlsMasterResponse.$_createMessage);
   static LiveProxyHlsMasterResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -373,7 +397,7 @@ class GetLiveProxyHlsPlaylistRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetLiveProxyHlsPlaylistRequest._();
     if (version != null) result.version = version;
     if (generationId != null) result.generationId = generationId;
     if (sig != null) result.sig = sig;
@@ -387,16 +411,16 @@ class GetLiveProxyHlsPlaylistRequest extends $pb.GeneratedMessage {
 
   factory GetLiveProxyHlsPlaylistRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetLiveProxyHlsPlaylistRequest()..mergeFromBuffer(data, registry);
   factory GetLiveProxyHlsPlaylistRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetLiveProxyHlsPlaylistRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetLiveProxyHlsPlaylistRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.live_proxy'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetLiveProxyHlsPlaylistRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'generationId')
     ..aOS(3, _omitFieldNames ? '' : 'sig')
@@ -418,13 +442,19 @@ class GetLiveProxyHlsPlaylistRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetLiveProxyHlsPlaylistRequest() / GetLiveProxyHlsPlaylistRequest.new instead')
   static GetLiveProxyHlsPlaylistRequest create() =>
       GetLiveProxyHlsPlaylistRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetLiveProxyHlsPlaylistRequest._();
   @$core.override
-  GetLiveProxyHlsPlaylistRequest createEmptyInstance() => create();
+  GetLiveProxyHlsPlaylistRequest createEmptyInstance() =>
+      GetLiveProxyHlsPlaylistRequest._();
   @$core.pragma('dart2js:noInline')
   static GetLiveProxyHlsPlaylistRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetLiveProxyHlsPlaylistRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetLiveProxyHlsPlaylistRequest>(
+          GetLiveProxyHlsPlaylistRequest.$_createMessage);
   static GetLiveProxyHlsPlaylistRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -486,7 +516,7 @@ class LiveProxyHlsPlaylistResponse extends $pb.GeneratedMessage {
   factory LiveProxyHlsPlaylistResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = LiveProxyHlsPlaylistResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -495,18 +525,18 @@ class LiveProxyHlsPlaylistResponse extends $pb.GeneratedMessage {
 
   factory LiveProxyHlsPlaylistResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LiveProxyHlsPlaylistResponse()..mergeFromBuffer(data, registry);
   factory LiveProxyHlsPlaylistResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LiveProxyHlsPlaylistResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'LiveProxyHlsPlaylistResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.live_proxy'),
-      createEmptyInstance: create)
+      createEmptyInstance: LiveProxyHlsPlaylistResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -522,13 +552,19 @@ class LiveProxyHlsPlaylistResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use LiveProxyHlsPlaylistResponse() / LiveProxyHlsPlaylistResponse.new instead')
   static LiveProxyHlsPlaylistResponse create() =>
       LiveProxyHlsPlaylistResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      LiveProxyHlsPlaylistResponse._();
   @$core.override
-  LiveProxyHlsPlaylistResponse createEmptyInstance() => create();
+  LiveProxyHlsPlaylistResponse createEmptyInstance() =>
+      LiveProxyHlsPlaylistResponse._();
   @$core.pragma('dart2js:noInline')
   static LiveProxyHlsPlaylistResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<LiveProxyHlsPlaylistResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<LiveProxyHlsPlaylistResponse>(
+          LiveProxyHlsPlaylistResponse.$_createMessage);
   static LiveProxyHlsPlaylistResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -555,7 +591,7 @@ class GetLiveProxyHlsSegmentRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetLiveProxyHlsSegmentRequest._();
     if (version != null) result.version = version;
     if (generationId != null) result.generationId = generationId;
     if (segmentName != null) result.segmentName = segmentName;
@@ -572,16 +608,16 @@ class GetLiveProxyHlsSegmentRequest extends $pb.GeneratedMessage {
 
   factory GetLiveProxyHlsSegmentRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetLiveProxyHlsSegmentRequest()..mergeFromBuffer(data, registry);
   factory GetLiveProxyHlsSegmentRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetLiveProxyHlsSegmentRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetLiveProxyHlsSegmentRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.live_proxy'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetLiveProxyHlsSegmentRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'generationId')
     ..aOS(3, _omitFieldNames ? '' : 'segmentName')
@@ -606,13 +642,19 @@ class GetLiveProxyHlsSegmentRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetLiveProxyHlsSegmentRequest() / GetLiveProxyHlsSegmentRequest.new instead')
   static GetLiveProxyHlsSegmentRequest create() =>
       GetLiveProxyHlsSegmentRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetLiveProxyHlsSegmentRequest._();
   @$core.override
-  GetLiveProxyHlsSegmentRequest createEmptyInstance() => create();
+  GetLiveProxyHlsSegmentRequest createEmptyInstance() =>
+      GetLiveProxyHlsSegmentRequest._();
   @$core.pragma('dart2js:noInline')
   static GetLiveProxyHlsSegmentRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetLiveProxyHlsSegmentRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetLiveProxyHlsSegmentRequest>(
+          GetLiveProxyHlsSegmentRequest.$_createMessage);
   static GetLiveProxyHlsSegmentRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -701,7 +743,7 @@ class LiveProxyHlsSegmentResponse extends $pb.GeneratedMessage {
   factory LiveProxyHlsSegmentResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = LiveProxyHlsSegmentResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -710,18 +752,18 @@ class LiveProxyHlsSegmentResponse extends $pb.GeneratedMessage {
 
   factory LiveProxyHlsSegmentResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LiveProxyHlsSegmentResponse()..mergeFromBuffer(data, registry);
   factory LiveProxyHlsSegmentResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LiveProxyHlsSegmentResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'LiveProxyHlsSegmentResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.live_proxy'),
-      createEmptyInstance: create)
+      createEmptyInstance: LiveProxyHlsSegmentResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -737,13 +779,19 @@ class LiveProxyHlsSegmentResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use LiveProxyHlsSegmentResponse() / LiveProxyHlsSegmentResponse.new instead')
   static LiveProxyHlsSegmentResponse create() =>
       LiveProxyHlsSegmentResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      LiveProxyHlsSegmentResponse._();
   @$core.override
-  LiveProxyHlsSegmentResponse createEmptyInstance() => create();
+  LiveProxyHlsSegmentResponse createEmptyInstance() =>
+      LiveProxyHlsSegmentResponse._();
   @$core.pragma('dart2js:noInline')
   static LiveProxyHlsSegmentResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<LiveProxyHlsSegmentResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<LiveProxyHlsSegmentResponse>(
+          LiveProxyHlsSegmentResponse.$_createMessage);
   static LiveProxyHlsSegmentResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

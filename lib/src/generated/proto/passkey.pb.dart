@@ -26,7 +26,7 @@ class PasskeyRelyingParty extends $pb.GeneratedMessage {
     $core.String? name,
     $core.String? id,
   }) {
-    final result = create();
+    final result = PasskeyRelyingParty._();
     if (name != null) result.name = name;
     if (id != null) result.id = id;
     return result;
@@ -36,15 +36,15 @@ class PasskeyRelyingParty extends $pb.GeneratedMessage {
 
   factory PasskeyRelyingParty.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyRelyingParty()..mergeFromBuffer(data, registry);
   factory PasskeyRelyingParty.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyRelyingParty()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyRelyingParty',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance: PasskeyRelyingParty.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'id')
     ..hasRequiredFields = false;
@@ -60,12 +60,16 @@ class PasskeyRelyingParty extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core
+      .Deprecated('Use PasskeyRelyingParty() / PasskeyRelyingParty.new instead')
   static PasskeyRelyingParty create() => PasskeyRelyingParty._();
+  static $pb.GeneratedMessage $_createMessage() => PasskeyRelyingParty._();
   @$core.override
-  PasskeyRelyingParty createEmptyInstance() => create();
+  PasskeyRelyingParty createEmptyInstance() => PasskeyRelyingParty._();
   @$core.pragma('dart2js:noInline')
   static PasskeyRelyingParty getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<PasskeyRelyingParty>(create);
+      $pb.GeneratedMessage.$_defaultFor<PasskeyRelyingParty>(
+          PasskeyRelyingParty.$_createMessage);
   static PasskeyRelyingParty? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -93,7 +97,7 @@ class PasskeyUserEntity extends $pb.GeneratedMessage {
     $core.String? name,
     $core.String? displayName,
   }) {
-    final result = create();
+    final result = PasskeyUserEntity._();
     if (id != null) result.id = id;
     if (name != null) result.name = name;
     if (displayName != null) result.displayName = displayName;
@@ -104,15 +108,15 @@ class PasskeyUserEntity extends $pb.GeneratedMessage {
 
   factory PasskeyUserEntity.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyUserEntity()..mergeFromBuffer(data, registry);
   factory PasskeyUserEntity.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyUserEntity()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyUserEntity',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance: PasskeyUserEntity.$_createMessage)
     ..a<$core.List<$core.int>>(
         1, _omitFieldNames ? '' : 'id', $pb.PbFieldType.OY)
     ..aOS(2, _omitFieldNames ? '' : 'name')
@@ -130,12 +134,15 @@ class PasskeyUserEntity extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use PasskeyUserEntity() / PasskeyUserEntity.new instead')
   static PasskeyUserEntity create() => PasskeyUserEntity._();
+  static $pb.GeneratedMessage $_createMessage() => PasskeyUserEntity._();
   @$core.override
-  PasskeyUserEntity createEmptyInstance() => create();
+  PasskeyUserEntity createEmptyInstance() => PasskeyUserEntity._();
   @$core.pragma('dart2js:noInline')
-  static PasskeyUserEntity getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<PasskeyUserEntity>(create);
+  static PasskeyUserEntity getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<PasskeyUserEntity>(
+          PasskeyUserEntity.$_createMessage);
   static PasskeyUserEntity? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -171,7 +178,7 @@ class PasskeyPubKeyCredentialParam extends $pb.GeneratedMessage {
     PasskeyPublicKeyCredentialType? type,
     $fixnum.Int64? alg,
   }) {
-    final result = create();
+    final result = PasskeyPubKeyCredentialParam._();
     if (type != null) result.type = type;
     if (alg != null) result.alg = alg;
     return result;
@@ -181,15 +188,15 @@ class PasskeyPubKeyCredentialParam extends $pb.GeneratedMessage {
 
   factory PasskeyPubKeyCredentialParam.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyPubKeyCredentialParam()..mergeFromBuffer(data, registry);
   factory PasskeyPubKeyCredentialParam.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyPubKeyCredentialParam()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyPubKeyCredentialParam',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance: PasskeyPubKeyCredentialParam.$_createMessage)
     ..aE<PasskeyPublicKeyCredentialType>(1, _omitFieldNames ? '' : 'type',
         enumValues: PasskeyPublicKeyCredentialType.values)
     ..aInt64(2, _omitFieldNames ? '' : 'alg')
@@ -208,13 +215,19 @@ class PasskeyPubKeyCredentialParam extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PasskeyPubKeyCredentialParam() / PasskeyPubKeyCredentialParam.new instead')
   static PasskeyPubKeyCredentialParam create() =>
       PasskeyPubKeyCredentialParam._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      PasskeyPubKeyCredentialParam._();
   @$core.override
-  PasskeyPubKeyCredentialParam createEmptyInstance() => create();
+  PasskeyPubKeyCredentialParam createEmptyInstance() =>
+      PasskeyPubKeyCredentialParam._();
   @$core.pragma('dart2js:noInline')
   static PasskeyPubKeyCredentialParam getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<PasskeyPubKeyCredentialParam>(create);
+      $pb.GeneratedMessage.$_defaultFor<PasskeyPubKeyCredentialParam>(
+          PasskeyPubKeyCredentialParam.$_createMessage);
   static PasskeyPubKeyCredentialParam? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -242,7 +255,7 @@ class PasskeyCredentialDescriptor extends $pb.GeneratedMessage {
     $core.List<$core.int>? id,
     $core.Iterable<PasskeyAuthenticatorTransport>? transports,
   }) {
-    final result = create();
+    final result = PasskeyCredentialDescriptor._();
     if (type != null) result.type = type;
     if (id != null) result.id = id;
     if (transports != null) result.transports.addAll(transports);
@@ -253,15 +266,15 @@ class PasskeyCredentialDescriptor extends $pb.GeneratedMessage {
 
   factory PasskeyCredentialDescriptor.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyCredentialDescriptor()..mergeFromBuffer(data, registry);
   factory PasskeyCredentialDescriptor.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyCredentialDescriptor()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyCredentialDescriptor',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance: PasskeyCredentialDescriptor.$_createMessage)
     ..aE<PasskeyPublicKeyCredentialType>(1, _omitFieldNames ? '' : 'type',
         enumValues: PasskeyPublicKeyCredentialType.values)
     ..a<$core.List<$core.int>>(
@@ -287,13 +300,19 @@ class PasskeyCredentialDescriptor extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PasskeyCredentialDescriptor() / PasskeyCredentialDescriptor.new instead')
   static PasskeyCredentialDescriptor create() =>
       PasskeyCredentialDescriptor._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      PasskeyCredentialDescriptor._();
   @$core.override
-  PasskeyCredentialDescriptor createEmptyInstance() => create();
+  PasskeyCredentialDescriptor createEmptyInstance() =>
+      PasskeyCredentialDescriptor._();
   @$core.pragma('dart2js:noInline')
   static PasskeyCredentialDescriptor getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<PasskeyCredentialDescriptor>(create);
+      $pb.GeneratedMessage.$_defaultFor<PasskeyCredentialDescriptor>(
+          PasskeyCredentialDescriptor.$_createMessage);
   static PasskeyCredentialDescriptor? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -325,7 +344,7 @@ class PasskeyAuthenticatorSelectionCriteria extends $pb.GeneratedMessage {
     $core.bool? requireResidentKey,
     PasskeyUserVerificationRequirement? userVerification,
   }) {
-    final result = create();
+    final result = PasskeyAuthenticatorSelectionCriteria._();
     if (authenticatorAttachment != null)
       result.authenticatorAttachment = authenticatorAttachment;
     if (residentKey != null) result.residentKey = residentKey;
@@ -340,15 +359,16 @@ class PasskeyAuthenticatorSelectionCriteria extends $pb.GeneratedMessage {
   factory PasskeyAuthenticatorSelectionCriteria.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyAuthenticatorSelectionCriteria()..mergeFromBuffer(data, registry);
   factory PasskeyAuthenticatorSelectionCriteria.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyAuthenticatorSelectionCriteria()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyAuthenticatorSelectionCriteria',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance:
+          PasskeyAuthenticatorSelectionCriteria.$_createMessage)
     ..aE<PasskeyAuthenticatorAttachment>(
         1, _omitFieldNames ? '' : 'authenticatorAttachment',
         enumValues: PasskeyAuthenticatorAttachment.values)
@@ -373,14 +393,20 @@ class PasskeyAuthenticatorSelectionCriteria extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PasskeyAuthenticatorSelectionCriteria() / PasskeyAuthenticatorSelectionCriteria.new instead')
   static PasskeyAuthenticatorSelectionCriteria create() =>
       PasskeyAuthenticatorSelectionCriteria._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      PasskeyAuthenticatorSelectionCriteria._();
   @$core.override
-  PasskeyAuthenticatorSelectionCriteria createEmptyInstance() => create();
+  PasskeyAuthenticatorSelectionCriteria createEmptyInstance() =>
+      PasskeyAuthenticatorSelectionCriteria._();
   @$core.pragma('dart2js:noInline')
   static PasskeyAuthenticatorSelectionCriteria getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          PasskeyAuthenticatorSelectionCriteria>(create);
+              PasskeyAuthenticatorSelectionCriteria>(
+          PasskeyAuthenticatorSelectionCriteria.$_createMessage);
   static PasskeyAuthenticatorSelectionCriteria? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -427,7 +453,7 @@ class PasskeyCredProtectInput extends $pb.GeneratedMessage {
     PasskeyCredentialProtectionPolicy? credentialProtectionPolicy,
     $core.bool? enforceCredentialProtectionPolicy,
   }) {
-    final result = create();
+    final result = PasskeyCredProtectInput._();
     if (credentialProtectionPolicy != null)
       result.credentialProtectionPolicy = credentialProtectionPolicy;
     if (enforceCredentialProtectionPolicy != null)
@@ -440,15 +466,15 @@ class PasskeyCredProtectInput extends $pb.GeneratedMessage {
 
   factory PasskeyCredProtectInput.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyCredProtectInput()..mergeFromBuffer(data, registry);
   factory PasskeyCredProtectInput.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyCredProtectInput()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyCredProtectInput',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance: PasskeyCredProtectInput.$_createMessage)
     ..aE<PasskeyCredentialProtectionPolicy>(
         1, _omitFieldNames ? '' : 'credentialProtectionPolicy',
         enumValues: PasskeyCredentialProtectionPolicy.values)
@@ -467,12 +493,16 @@ class PasskeyCredProtectInput extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PasskeyCredProtectInput() / PasskeyCredProtectInput.new instead')
   static PasskeyCredProtectInput create() => PasskeyCredProtectInput._();
+  static $pb.GeneratedMessage $_createMessage() => PasskeyCredProtectInput._();
   @$core.override
-  PasskeyCredProtectInput createEmptyInstance() => create();
+  PasskeyCredProtectInput createEmptyInstance() => PasskeyCredProtectInput._();
   @$core.pragma('dart2js:noInline')
   static PasskeyCredProtectInput getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<PasskeyCredProtectInput>(create);
+      $pb.GeneratedMessage.$_defaultFor<PasskeyCredProtectInput>(
+          PasskeyCredProtectInput.$_createMessage);
   static PasskeyCredProtectInput? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -504,7 +534,7 @@ class PasskeyRegistrationExtensionsInput extends $pb.GeneratedMessage {
     $core.bool? minPinLength,
     $core.bool? hmacCreateSecret,
   }) {
-    final result = create();
+    final result = PasskeyRegistrationExtensionsInput._();
     if (credProtect != null) result.credProtect = credProtect;
     if (uvm != null) result.uvm = uvm;
     if (credProps != null) result.credProps = credProps;
@@ -518,17 +548,17 @@ class PasskeyRegistrationExtensionsInput extends $pb.GeneratedMessage {
   factory PasskeyRegistrationExtensionsInput.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyRegistrationExtensionsInput()..mergeFromBuffer(data, registry);
   factory PasskeyRegistrationExtensionsInput.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyRegistrationExtensionsInput()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyRegistrationExtensionsInput',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance: PasskeyRegistrationExtensionsInput.$_createMessage)
     ..aOM<PasskeyCredProtectInput>(1, _omitFieldNames ? '' : 'credProtect',
-        subBuilder: PasskeyCredProtectInput.create)
+        subBuilder: PasskeyCredProtectInput.$_createMessage)
     ..aOB(2, _omitFieldNames ? '' : 'uvm')
     ..aOB(3, _omitFieldNames ? '' : 'credProps')
     ..aOB(4, _omitFieldNames ? '' : 'minPinLength')
@@ -548,14 +578,19 @@ class PasskeyRegistrationExtensionsInput extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PasskeyRegistrationExtensionsInput() / PasskeyRegistrationExtensionsInput.new instead')
   static PasskeyRegistrationExtensionsInput create() =>
       PasskeyRegistrationExtensionsInput._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      PasskeyRegistrationExtensionsInput._();
   @$core.override
-  PasskeyRegistrationExtensionsInput createEmptyInstance() => create();
+  PasskeyRegistrationExtensionsInput createEmptyInstance() =>
+      PasskeyRegistrationExtensionsInput._();
   @$core.pragma('dart2js:noInline')
   static PasskeyRegistrationExtensionsInput getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<PasskeyRegistrationExtensionsInput>(
-          create);
+          PasskeyRegistrationExtensionsInput.$_createMessage);
   static PasskeyRegistrationExtensionsInput? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -611,7 +646,7 @@ class PasskeyHmacGetSecretInput extends $pb.GeneratedMessage {
     $core.List<$core.int>? output1,
     $core.List<$core.int>? output2,
   }) {
-    final result = create();
+    final result = PasskeyHmacGetSecretInput._();
     if (output1 != null) result.output1 = output1;
     if (output2 != null) result.output2 = output2;
     return result;
@@ -621,15 +656,15 @@ class PasskeyHmacGetSecretInput extends $pb.GeneratedMessage {
 
   factory PasskeyHmacGetSecretInput.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyHmacGetSecretInput()..mergeFromBuffer(data, registry);
   factory PasskeyHmacGetSecretInput.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyHmacGetSecretInput()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyHmacGetSecretInput',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance: PasskeyHmacGetSecretInput.$_createMessage)
     ..a<$core.List<$core.int>>(
         1, _omitFieldNames ? '' : 'output1', $pb.PbFieldType.OY)
     ..a<$core.List<$core.int>>(
@@ -648,12 +683,18 @@ class PasskeyHmacGetSecretInput extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PasskeyHmacGetSecretInput() / PasskeyHmacGetSecretInput.new instead')
   static PasskeyHmacGetSecretInput create() => PasskeyHmacGetSecretInput._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      PasskeyHmacGetSecretInput._();
   @$core.override
-  PasskeyHmacGetSecretInput createEmptyInstance() => create();
+  PasskeyHmacGetSecretInput createEmptyInstance() =>
+      PasskeyHmacGetSecretInput._();
   @$core.pragma('dart2js:noInline')
   static PasskeyHmacGetSecretInput getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<PasskeyHmacGetSecretInput>(create);
+      $pb.GeneratedMessage.$_defaultFor<PasskeyHmacGetSecretInput>(
+          PasskeyHmacGetSecretInput.$_createMessage);
   static PasskeyHmacGetSecretInput? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -681,7 +722,7 @@ class PasskeyAuthenticationExtensionsInput extends $pb.GeneratedMessage {
     $core.bool? uvm,
     PasskeyHmacGetSecretInput? hmacGetSecret,
   }) {
-    final result = create();
+    final result = PasskeyAuthenticationExtensionsInput._();
     if (appid != null) result.appid = appid;
     if (uvm != null) result.uvm = uvm;
     if (hmacGetSecret != null) result.hmacGetSecret = hmacGetSecret;
@@ -693,19 +734,19 @@ class PasskeyAuthenticationExtensionsInput extends $pb.GeneratedMessage {
   factory PasskeyAuthenticationExtensionsInput.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyAuthenticationExtensionsInput()..mergeFromBuffer(data, registry);
   factory PasskeyAuthenticationExtensionsInput.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyAuthenticationExtensionsInput()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyAuthenticationExtensionsInput',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance: PasskeyAuthenticationExtensionsInput.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'appid')
     ..aOB(2, _omitFieldNames ? '' : 'uvm')
     ..aOM<PasskeyHmacGetSecretInput>(3, _omitFieldNames ? '' : 'hmacGetSecret',
-        subBuilder: PasskeyHmacGetSecretInput.create)
+        subBuilder: PasskeyHmacGetSecretInput.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -721,14 +762,20 @@ class PasskeyAuthenticationExtensionsInput extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PasskeyAuthenticationExtensionsInput() / PasskeyAuthenticationExtensionsInput.new instead')
   static PasskeyAuthenticationExtensionsInput create() =>
       PasskeyAuthenticationExtensionsInput._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      PasskeyAuthenticationExtensionsInput._();
   @$core.override
-  PasskeyAuthenticationExtensionsInput createEmptyInstance() => create();
+  PasskeyAuthenticationExtensionsInput createEmptyInstance() =>
+      PasskeyAuthenticationExtensionsInput._();
   @$core.pragma('dart2js:noInline')
   static PasskeyAuthenticationExtensionsInput getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          PasskeyAuthenticationExtensionsInput>(create);
+              PasskeyAuthenticationExtensionsInput>(
+          PasskeyAuthenticationExtensionsInput.$_createMessage);
   static PasskeyAuthenticationExtensionsInput? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -775,7 +822,7 @@ class PasskeyPublicKeyCredentialCreationOptions extends $pb.GeneratedMessage {
     $core.Iterable<PasskeyAttestationFormat>? attestationFormats,
     PasskeyRegistrationExtensionsInput? extensions,
   }) {
-    final result = create();
+    final result = PasskeyPublicKeyCredentialCreationOptions._();
     if (rp != null) result.rp = rp;
     if (user != null) result.user = user;
     if (challenge != null) result.challenge = challenge;
@@ -799,31 +846,34 @@ class PasskeyPublicKeyCredentialCreationOptions extends $pb.GeneratedMessage {
   factory PasskeyPublicKeyCredentialCreationOptions.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyPublicKeyCredentialCreationOptions()
+        ..mergeFromBuffer(data, registry);
   factory PasskeyPublicKeyCredentialCreationOptions.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyPublicKeyCredentialCreationOptions()
+        ..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyPublicKeyCredentialCreationOptions',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance:
+          PasskeyPublicKeyCredentialCreationOptions.$_createMessage)
     ..aOM<PasskeyRelyingParty>(1, _omitFieldNames ? '' : 'rp',
-        subBuilder: PasskeyRelyingParty.create)
+        subBuilder: PasskeyRelyingParty.$_createMessage)
     ..aOM<PasskeyUserEntity>(2, _omitFieldNames ? '' : 'user',
-        subBuilder: PasskeyUserEntity.create)
+        subBuilder: PasskeyUserEntity.$_createMessage)
     ..a<$core.List<$core.int>>(
         3, _omitFieldNames ? '' : 'challenge', $pb.PbFieldType.OY)
     ..pPM<PasskeyPubKeyCredentialParam>(
         4, _omitFieldNames ? '' : 'pubKeyCredParams',
-        subBuilder: PasskeyPubKeyCredentialParam.create)
+        subBuilder: PasskeyPubKeyCredentialParam.$_createMessage)
     ..aI(5, _omitFieldNames ? '' : 'timeout', fieldType: $pb.PbFieldType.OU3)
     ..pPM<PasskeyCredentialDescriptor>(
         6, _omitFieldNames ? '' : 'excludeCredentials',
-        subBuilder: PasskeyCredentialDescriptor.create)
+        subBuilder: PasskeyCredentialDescriptor.$_createMessage)
     ..aOM<PasskeyAuthenticatorSelectionCriteria>(
         7, _omitFieldNames ? '' : 'authenticatorSelection',
-        subBuilder: PasskeyAuthenticatorSelectionCriteria.create)
+        subBuilder: PasskeyAuthenticatorSelectionCriteria.$_createMessage)
     ..pc<PasskeyPublicKeyCredentialHint>(
         8, _omitFieldNames ? '' : 'hints', $pb.PbFieldType.KE,
         valueOf: PasskeyPublicKeyCredentialHint.valueOf,
@@ -841,7 +891,7 @@ class PasskeyPublicKeyCredentialCreationOptions extends $pb.GeneratedMessage {
             PasskeyAttestationFormat.PASSKEY_ATTESTATION_FORMAT_UNSPECIFIED)
     ..aOM<PasskeyRegistrationExtensionsInput>(
         11, _omitFieldNames ? '' : 'extensions',
-        subBuilder: PasskeyRegistrationExtensionsInput.create)
+        subBuilder: PasskeyRegistrationExtensionsInput.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -857,14 +907,20 @@ class PasskeyPublicKeyCredentialCreationOptions extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PasskeyPublicKeyCredentialCreationOptions() / PasskeyPublicKeyCredentialCreationOptions.new instead')
   static PasskeyPublicKeyCredentialCreationOptions create() =>
       PasskeyPublicKeyCredentialCreationOptions._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      PasskeyPublicKeyCredentialCreationOptions._();
   @$core.override
-  PasskeyPublicKeyCredentialCreationOptions createEmptyInstance() => create();
+  PasskeyPublicKeyCredentialCreationOptions createEmptyInstance() =>
+      PasskeyPublicKeyCredentialCreationOptions._();
   @$core.pragma('dart2js:noInline')
   static PasskeyPublicKeyCredentialCreationOptions getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          PasskeyPublicKeyCredentialCreationOptions>(create);
+              PasskeyPublicKeyCredentialCreationOptions>(
+          PasskeyPublicKeyCredentialCreationOptions.$_createMessage);
   static PasskeyPublicKeyCredentialCreationOptions? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -960,7 +1016,7 @@ class PasskeyCreationChallenge extends $pb.GeneratedMessage {
   factory PasskeyCreationChallenge({
     PasskeyPublicKeyCredentialCreationOptions? publicKey,
   }) {
-    final result = create();
+    final result = PasskeyCreationChallenge._();
     if (publicKey != null) result.publicKey = publicKey;
     return result;
   }
@@ -969,18 +1025,18 @@ class PasskeyCreationChallenge extends $pb.GeneratedMessage {
 
   factory PasskeyCreationChallenge.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyCreationChallenge()..mergeFromBuffer(data, registry);
   factory PasskeyCreationChallenge.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyCreationChallenge()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyCreationChallenge',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance: PasskeyCreationChallenge.$_createMessage)
     ..aOM<PasskeyPublicKeyCredentialCreationOptions>(
         1, _omitFieldNames ? '' : 'publicKey',
-        subBuilder: PasskeyPublicKeyCredentialCreationOptions.create)
+        subBuilder: PasskeyPublicKeyCredentialCreationOptions.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -995,12 +1051,17 @@ class PasskeyCreationChallenge extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PasskeyCreationChallenge() / PasskeyCreationChallenge.new instead')
   static PasskeyCreationChallenge create() => PasskeyCreationChallenge._();
+  static $pb.GeneratedMessage $_createMessage() => PasskeyCreationChallenge._();
   @$core.override
-  PasskeyCreationChallenge createEmptyInstance() => create();
+  PasskeyCreationChallenge createEmptyInstance() =>
+      PasskeyCreationChallenge._();
   @$core.pragma('dart2js:noInline')
   static PasskeyCreationChallenge getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<PasskeyCreationChallenge>(create);
+      $pb.GeneratedMessage.$_defaultFor<PasskeyCreationChallenge>(
+          PasskeyCreationChallenge.$_createMessage);
   static PasskeyCreationChallenge? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1026,7 +1087,7 @@ class PasskeyPublicKeyCredentialRequestOptions extends $pb.GeneratedMessage {
     $core.Iterable<PasskeyPublicKeyCredentialHint>? hints,
     PasskeyAuthenticationExtensionsInput? extensions,
   }) {
-    final result = create();
+    final result = PasskeyPublicKeyCredentialRequestOptions._();
     if (challenge != null) result.challenge = challenge;
     if (timeout != null) result.timeout = timeout;
     if (rpId != null) result.rpId = rpId;
@@ -1043,22 +1104,24 @@ class PasskeyPublicKeyCredentialRequestOptions extends $pb.GeneratedMessage {
   factory PasskeyPublicKeyCredentialRequestOptions.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyPublicKeyCredentialRequestOptions()
+        ..mergeFromBuffer(data, registry);
   factory PasskeyPublicKeyCredentialRequestOptions.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyPublicKeyCredentialRequestOptions()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyPublicKeyCredentialRequestOptions',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance:
+          PasskeyPublicKeyCredentialRequestOptions.$_createMessage)
     ..a<$core.List<$core.int>>(
         1, _omitFieldNames ? '' : 'challenge', $pb.PbFieldType.OY)
     ..aI(2, _omitFieldNames ? '' : 'timeout', fieldType: $pb.PbFieldType.OU3)
     ..aOS(3, _omitFieldNames ? '' : 'rpId')
     ..pPM<PasskeyCredentialDescriptor>(
         4, _omitFieldNames ? '' : 'allowCredentials',
-        subBuilder: PasskeyCredentialDescriptor.create)
+        subBuilder: PasskeyCredentialDescriptor.$_createMessage)
     ..aE<PasskeyUserVerificationRequirement>(
         5, _omitFieldNames ? '' : 'userVerification',
         enumValues: PasskeyUserVerificationRequirement.values)
@@ -1070,7 +1133,7 @@ class PasskeyPublicKeyCredentialRequestOptions extends $pb.GeneratedMessage {
             .PASSKEY_PUBLIC_KEY_CREDENTIAL_HINT_UNSPECIFIED)
     ..aOM<PasskeyAuthenticationExtensionsInput>(
         7, _omitFieldNames ? '' : 'extensions',
-        subBuilder: PasskeyAuthenticationExtensionsInput.create)
+        subBuilder: PasskeyAuthenticationExtensionsInput.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1086,14 +1149,20 @@ class PasskeyPublicKeyCredentialRequestOptions extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PasskeyPublicKeyCredentialRequestOptions() / PasskeyPublicKeyCredentialRequestOptions.new instead')
   static PasskeyPublicKeyCredentialRequestOptions create() =>
       PasskeyPublicKeyCredentialRequestOptions._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      PasskeyPublicKeyCredentialRequestOptions._();
   @$core.override
-  PasskeyPublicKeyCredentialRequestOptions createEmptyInstance() => create();
+  PasskeyPublicKeyCredentialRequestOptions createEmptyInstance() =>
+      PasskeyPublicKeyCredentialRequestOptions._();
   @$core.pragma('dart2js:noInline')
   static PasskeyPublicKeyCredentialRequestOptions getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          PasskeyPublicKeyCredentialRequestOptions>(create);
+              PasskeyPublicKeyCredentialRequestOptions>(
+          PasskeyPublicKeyCredentialRequestOptions.$_createMessage);
   static PasskeyPublicKeyCredentialRequestOptions? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1157,7 +1226,7 @@ class PasskeyRequestChallenge extends $pb.GeneratedMessage {
     PasskeyPublicKeyCredentialRequestOptions? publicKey,
     PasskeyMediationRequirement? mediation,
   }) {
-    final result = create();
+    final result = PasskeyRequestChallenge._();
     if (publicKey != null) result.publicKey = publicKey;
     if (mediation != null) result.mediation = mediation;
     return result;
@@ -1167,18 +1236,18 @@ class PasskeyRequestChallenge extends $pb.GeneratedMessage {
 
   factory PasskeyRequestChallenge.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyRequestChallenge()..mergeFromBuffer(data, registry);
   factory PasskeyRequestChallenge.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyRequestChallenge()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyRequestChallenge',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance: PasskeyRequestChallenge.$_createMessage)
     ..aOM<PasskeyPublicKeyCredentialRequestOptions>(
         1, _omitFieldNames ? '' : 'publicKey',
-        subBuilder: PasskeyPublicKeyCredentialRequestOptions.create)
+        subBuilder: PasskeyPublicKeyCredentialRequestOptions.$_createMessage)
     ..aE<PasskeyMediationRequirement>(2, _omitFieldNames ? '' : 'mediation',
         enumValues: PasskeyMediationRequirement.values)
     ..hasRequiredFields = false;
@@ -1195,12 +1264,16 @@ class PasskeyRequestChallenge extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PasskeyRequestChallenge() / PasskeyRequestChallenge.new instead')
   static PasskeyRequestChallenge create() => PasskeyRequestChallenge._();
+  static $pb.GeneratedMessage $_createMessage() => PasskeyRequestChallenge._();
   @$core.override
-  PasskeyRequestChallenge createEmptyInstance() => create();
+  PasskeyRequestChallenge createEmptyInstance() => PasskeyRequestChallenge._();
   @$core.pragma('dart2js:noInline')
   static PasskeyRequestChallenge getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<PasskeyRequestChallenge>(create);
+      $pb.GeneratedMessage.$_defaultFor<PasskeyRequestChallenge>(
+          PasskeyRequestChallenge.$_createMessage);
   static PasskeyRequestChallenge? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1231,7 +1304,7 @@ class PasskeyAuthenticationExtensionsClientOutputs
     $core.bool? appid,
     PasskeyHmacGetSecretInput? hmacGetSecret,
   }) {
-    final result = create();
+    final result = PasskeyAuthenticationExtensionsClientOutputs._();
     if (appid != null) result.appid = appid;
     if (hmacGetSecret != null) result.hmacGetSecret = hmacGetSecret;
     return result;
@@ -1242,19 +1315,22 @@ class PasskeyAuthenticationExtensionsClientOutputs
   factory PasskeyAuthenticationExtensionsClientOutputs.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyAuthenticationExtensionsClientOutputs()
+        ..mergeFromBuffer(data, registry);
   factory PasskeyAuthenticationExtensionsClientOutputs.fromJson(
           $core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyAuthenticationExtensionsClientOutputs()
+        ..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyAuthenticationExtensionsClientOutputs',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance:
+          PasskeyAuthenticationExtensionsClientOutputs.$_createMessage)
     ..aOB(1, _omitFieldNames ? '' : 'appid')
     ..aOM<PasskeyHmacGetSecretInput>(2, _omitFieldNames ? '' : 'hmacGetSecret',
-        subBuilder: PasskeyHmacGetSecretInput.create)
+        subBuilder: PasskeyHmacGetSecretInput.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1271,15 +1347,20 @@ class PasskeyAuthenticationExtensionsClientOutputs
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PasskeyAuthenticationExtensionsClientOutputs() / PasskeyAuthenticationExtensionsClientOutputs.new instead')
   static PasskeyAuthenticationExtensionsClientOutputs create() =>
+      PasskeyAuthenticationExtensionsClientOutputs._();
+  static $pb.GeneratedMessage $_createMessage() =>
       PasskeyAuthenticationExtensionsClientOutputs._();
   @$core.override
   PasskeyAuthenticationExtensionsClientOutputs createEmptyInstance() =>
-      create();
+      PasskeyAuthenticationExtensionsClientOutputs._();
   @$core.pragma('dart2js:noInline')
   static PasskeyAuthenticationExtensionsClientOutputs getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          PasskeyAuthenticationExtensionsClientOutputs>(create);
+              PasskeyAuthenticationExtensionsClientOutputs>(
+          PasskeyAuthenticationExtensionsClientOutputs.$_createMessage);
   static PasskeyAuthenticationExtensionsClientOutputs? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1307,7 +1388,7 @@ class PasskeyRegistrationCredProps extends $pb.GeneratedMessage {
   factory PasskeyRegistrationCredProps({
     $core.bool? rk,
   }) {
-    final result = create();
+    final result = PasskeyRegistrationCredProps._();
     if (rk != null) result.rk = rk;
     return result;
   }
@@ -1316,15 +1397,15 @@ class PasskeyRegistrationCredProps extends $pb.GeneratedMessage {
 
   factory PasskeyRegistrationCredProps.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyRegistrationCredProps()..mergeFromBuffer(data, registry);
   factory PasskeyRegistrationCredProps.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyRegistrationCredProps()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyRegistrationCredProps',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance: PasskeyRegistrationCredProps.$_createMessage)
     ..aOB(1, _omitFieldNames ? '' : 'rk')
     ..hasRequiredFields = false;
 
@@ -1341,13 +1422,19 @@ class PasskeyRegistrationCredProps extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PasskeyRegistrationCredProps() / PasskeyRegistrationCredProps.new instead')
   static PasskeyRegistrationCredProps create() =>
       PasskeyRegistrationCredProps._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      PasskeyRegistrationCredProps._();
   @$core.override
-  PasskeyRegistrationCredProps createEmptyInstance() => create();
+  PasskeyRegistrationCredProps createEmptyInstance() =>
+      PasskeyRegistrationCredProps._();
   @$core.pragma('dart2js:noInline')
   static PasskeyRegistrationCredProps getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<PasskeyRegistrationCredProps>(create);
+      $pb.GeneratedMessage.$_defaultFor<PasskeyRegistrationCredProps>(
+          PasskeyRegistrationCredProps.$_createMessage);
   static PasskeyRegistrationCredProps? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1368,7 +1455,7 @@ class PasskeyRegistrationExtensionsClientOutputs extends $pb.GeneratedMessage {
     PasskeyCredentialProtectionPolicy? credProtect,
     $core.int? minPinLength,
   }) {
-    final result = create();
+    final result = PasskeyRegistrationExtensionsClientOutputs._();
     if (appid != null) result.appid = appid;
     if (credProps != null) result.credProps = credProps;
     if (hmacSecret != null) result.hmacSecret = hmacSecret;
@@ -1382,18 +1469,21 @@ class PasskeyRegistrationExtensionsClientOutputs extends $pb.GeneratedMessage {
   factory PasskeyRegistrationExtensionsClientOutputs.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyRegistrationExtensionsClientOutputs()
+        ..mergeFromBuffer(data, registry);
   factory PasskeyRegistrationExtensionsClientOutputs.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyRegistrationExtensionsClientOutputs()
+        ..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyRegistrationExtensionsClientOutputs',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance:
+          PasskeyRegistrationExtensionsClientOutputs.$_createMessage)
     ..aOB(1, _omitFieldNames ? '' : 'appid')
     ..aOM<PasskeyRegistrationCredProps>(2, _omitFieldNames ? '' : 'credProps',
-        subBuilder: PasskeyRegistrationCredProps.create)
+        subBuilder: PasskeyRegistrationCredProps.$_createMessage)
     ..aOB(3, _omitFieldNames ? '' : 'hmacSecret')
     ..aE<PasskeyCredentialProtectionPolicy>(
         4, _omitFieldNames ? '' : 'credProtect',
@@ -1415,14 +1505,20 @@ class PasskeyRegistrationExtensionsClientOutputs extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PasskeyRegistrationExtensionsClientOutputs() / PasskeyRegistrationExtensionsClientOutputs.new instead')
   static PasskeyRegistrationExtensionsClientOutputs create() =>
       PasskeyRegistrationExtensionsClientOutputs._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      PasskeyRegistrationExtensionsClientOutputs._();
   @$core.override
-  PasskeyRegistrationExtensionsClientOutputs createEmptyInstance() => create();
+  PasskeyRegistrationExtensionsClientOutputs createEmptyInstance() =>
+      PasskeyRegistrationExtensionsClientOutputs._();
   @$core.pragma('dart2js:noInline')
   static PasskeyRegistrationExtensionsClientOutputs getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          PasskeyRegistrationExtensionsClientOutputs>(create);
+              PasskeyRegistrationExtensionsClientOutputs>(
+          PasskeyRegistrationExtensionsClientOutputs.$_createMessage);
   static PasskeyRegistrationExtensionsClientOutputs? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1481,7 +1577,7 @@ class PasskeyAuthenticatorAssertionResponse extends $pb.GeneratedMessage {
     $core.List<$core.int>? signature,
     $core.List<$core.int>? userHandle,
   }) {
-    final result = create();
+    final result = PasskeyAuthenticatorAssertionResponse._();
     if (authenticatorData != null) result.authenticatorData = authenticatorData;
     if (clientDataJson != null) result.clientDataJson = clientDataJson;
     if (signature != null) result.signature = signature;
@@ -1494,15 +1590,16 @@ class PasskeyAuthenticatorAssertionResponse extends $pb.GeneratedMessage {
   factory PasskeyAuthenticatorAssertionResponse.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyAuthenticatorAssertionResponse()..mergeFromBuffer(data, registry);
   factory PasskeyAuthenticatorAssertionResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyAuthenticatorAssertionResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyAuthenticatorAssertionResponse',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance:
+          PasskeyAuthenticatorAssertionResponse.$_createMessage)
     ..a<$core.List<$core.int>>(
         1, _omitFieldNames ? '' : 'authenticatorData', $pb.PbFieldType.OY)
     ..a<$core.List<$core.int>>(
@@ -1527,14 +1624,20 @@ class PasskeyAuthenticatorAssertionResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PasskeyAuthenticatorAssertionResponse() / PasskeyAuthenticatorAssertionResponse.new instead')
   static PasskeyAuthenticatorAssertionResponse create() =>
       PasskeyAuthenticatorAssertionResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      PasskeyAuthenticatorAssertionResponse._();
   @$core.override
-  PasskeyAuthenticatorAssertionResponse createEmptyInstance() => create();
+  PasskeyAuthenticatorAssertionResponse createEmptyInstance() =>
+      PasskeyAuthenticatorAssertionResponse._();
   @$core.pragma('dart2js:noInline')
   static PasskeyAuthenticatorAssertionResponse getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          PasskeyAuthenticatorAssertionResponse>(create);
+              PasskeyAuthenticatorAssertionResponse>(
+          PasskeyAuthenticatorAssertionResponse.$_createMessage);
   static PasskeyAuthenticatorAssertionResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1580,7 +1683,7 @@ class PasskeyAuthenticatorAttestationResponse extends $pb.GeneratedMessage {
     $core.List<$core.int>? clientDataJson,
     $core.Iterable<PasskeyAuthenticatorTransport>? transports,
   }) {
-    final result = create();
+    final result = PasskeyAuthenticatorAttestationResponse._();
     if (attestationObject != null) result.attestationObject = attestationObject;
     if (clientDataJson != null) result.clientDataJson = clientDataJson;
     if (transports != null) result.transports.addAll(transports);
@@ -1592,15 +1695,17 @@ class PasskeyAuthenticatorAttestationResponse extends $pb.GeneratedMessage {
   factory PasskeyAuthenticatorAttestationResponse.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyAuthenticatorAttestationResponse()
+        ..mergeFromBuffer(data, registry);
   factory PasskeyAuthenticatorAttestationResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyAuthenticatorAttestationResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyAuthenticatorAttestationResponse',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance:
+          PasskeyAuthenticatorAttestationResponse.$_createMessage)
     ..a<$core.List<$core.int>>(
         1, _omitFieldNames ? '' : 'attestationObject', $pb.PbFieldType.OY)
     ..a<$core.List<$core.int>>(
@@ -1627,14 +1732,20 @@ class PasskeyAuthenticatorAttestationResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PasskeyAuthenticatorAttestationResponse() / PasskeyAuthenticatorAttestationResponse.new instead')
   static PasskeyAuthenticatorAttestationResponse create() =>
       PasskeyAuthenticatorAttestationResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      PasskeyAuthenticatorAttestationResponse._();
   @$core.override
-  PasskeyAuthenticatorAttestationResponse createEmptyInstance() => create();
+  PasskeyAuthenticatorAttestationResponse createEmptyInstance() =>
+      PasskeyAuthenticatorAttestationResponse._();
   @$core.pragma('dart2js:noInline')
   static PasskeyAuthenticatorAttestationResponse getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          PasskeyAuthenticatorAttestationResponse>(create);
+              PasskeyAuthenticatorAttestationResponse>(
+          PasskeyAuthenticatorAttestationResponse.$_createMessage);
   static PasskeyAuthenticatorAttestationResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1667,7 +1778,7 @@ class PasskeyAuthenticationCredential extends $pb.GeneratedMessage {
     PasskeyAuthenticationExtensionsClientOutputs? extensions,
     PasskeyPublicKeyCredentialType? type,
   }) {
-    final result = create();
+    final result = PasskeyAuthenticationCredential._();
     if (id != null) result.id = id;
     if (rawId != null) result.rawId = rawId;
     if (response != null) result.response = response;
@@ -1680,24 +1791,25 @@ class PasskeyAuthenticationCredential extends $pb.GeneratedMessage {
 
   factory PasskeyAuthenticationCredential.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyAuthenticationCredential()..mergeFromBuffer(data, registry);
   factory PasskeyAuthenticationCredential.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyAuthenticationCredential()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyAuthenticationCredential',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance: PasskeyAuthenticationCredential.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'id')
     ..a<$core.List<$core.int>>(
         2, _omitFieldNames ? '' : 'rawId', $pb.PbFieldType.OY)
     ..aOM<PasskeyAuthenticatorAssertionResponse>(
         3, _omitFieldNames ? '' : 'response',
-        subBuilder: PasskeyAuthenticatorAssertionResponse.create)
+        subBuilder: PasskeyAuthenticatorAssertionResponse.$_createMessage)
     ..aOM<PasskeyAuthenticationExtensionsClientOutputs>(
         4, _omitFieldNames ? '' : 'extensions',
-        subBuilder: PasskeyAuthenticationExtensionsClientOutputs.create)
+        subBuilder:
+            PasskeyAuthenticationExtensionsClientOutputs.$_createMessage)
     ..aE<PasskeyPublicKeyCredentialType>(5, _omitFieldNames ? '' : 'type',
         enumValues: PasskeyPublicKeyCredentialType.values)
     ..hasRequiredFields = false;
@@ -1715,14 +1827,19 @@ class PasskeyAuthenticationCredential extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PasskeyAuthenticationCredential() / PasskeyAuthenticationCredential.new instead')
   static PasskeyAuthenticationCredential create() =>
       PasskeyAuthenticationCredential._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      PasskeyAuthenticationCredential._();
   @$core.override
-  PasskeyAuthenticationCredential createEmptyInstance() => create();
+  PasskeyAuthenticationCredential createEmptyInstance() =>
+      PasskeyAuthenticationCredential._();
   @$core.pragma('dart2js:noInline')
   static PasskeyAuthenticationCredential getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<PasskeyAuthenticationCredential>(
-          create);
+          PasskeyAuthenticationCredential.$_createMessage);
   static PasskeyAuthenticationCredential? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1786,7 +1903,7 @@ class PasskeyRegistrationCredential extends $pb.GeneratedMessage {
     PasskeyPublicKeyCredentialType? type,
     PasskeyRegistrationExtensionsClientOutputs? extensions,
   }) {
-    final result = create();
+    final result = PasskeyRegistrationCredential._();
     if (id != null) result.id = id;
     if (rawId != null) result.rawId = rawId;
     if (response != null) result.response = response;
@@ -1799,26 +1916,26 @@ class PasskeyRegistrationCredential extends $pb.GeneratedMessage {
 
   factory PasskeyRegistrationCredential.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PasskeyRegistrationCredential()..mergeFromBuffer(data, registry);
   factory PasskeyRegistrationCredential.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PasskeyRegistrationCredential()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PasskeyRegistrationCredential',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.client'),
-      createEmptyInstance: create)
+      createEmptyInstance: PasskeyRegistrationCredential.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'id')
     ..a<$core.List<$core.int>>(
         2, _omitFieldNames ? '' : 'rawId', $pb.PbFieldType.OY)
     ..aOM<PasskeyAuthenticatorAttestationResponse>(
         3, _omitFieldNames ? '' : 'response',
-        subBuilder: PasskeyAuthenticatorAttestationResponse.create)
+        subBuilder: PasskeyAuthenticatorAttestationResponse.$_createMessage)
     ..aE<PasskeyPublicKeyCredentialType>(4, _omitFieldNames ? '' : 'type',
         enumValues: PasskeyPublicKeyCredentialType.values)
     ..aOM<PasskeyRegistrationExtensionsClientOutputs>(
         5, _omitFieldNames ? '' : 'extensions',
-        subBuilder: PasskeyRegistrationExtensionsClientOutputs.create)
+        subBuilder: PasskeyRegistrationExtensionsClientOutputs.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1834,13 +1951,19 @@ class PasskeyRegistrationCredential extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PasskeyRegistrationCredential() / PasskeyRegistrationCredential.new instead')
   static PasskeyRegistrationCredential create() =>
       PasskeyRegistrationCredential._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      PasskeyRegistrationCredential._();
   @$core.override
-  PasskeyRegistrationCredential createEmptyInstance() => create();
+  PasskeyRegistrationCredential createEmptyInstance() =>
+      PasskeyRegistrationCredential._();
   @$core.pragma('dart2js:noInline')
   static PasskeyRegistrationCredential getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<PasskeyRegistrationCredential>(create);
+      $pb.GeneratedMessage.$_defaultFor<PasskeyRegistrationCredential>(
+          PasskeyRegistrationCredential.$_createMessage);
   static PasskeyRegistrationCredential? _defaultInstance;
 
   @$pb.TagNumber(1)

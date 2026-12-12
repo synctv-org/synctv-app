@@ -29,7 +29,7 @@ class DirectUrlMediaResourceConfig extends $pb.GeneratedMessage {
     $core.String? format,
     $fixnum.Int64? expiresAt,
   }) {
-    final result = create();
+    final result = DirectUrlMediaResourceConfig._();
     if (name != null) result.name = name;
     if (url != null) result.url = url;
     if (headers != null) result.headers.addEntries(headers);
@@ -42,16 +42,16 @@ class DirectUrlMediaResourceConfig extends $pb.GeneratedMessage {
 
   factory DirectUrlMediaResourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      DirectUrlMediaResourceConfig()..mergeFromBuffer(data, registry);
   factory DirectUrlMediaResourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      DirectUrlMediaResourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'DirectUrlMediaResourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: DirectUrlMediaResourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'url')
     ..m<$core.String, $core.String>(3, _omitFieldNames ? '' : 'headers',
@@ -76,13 +76,19 @@ class DirectUrlMediaResourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use DirectUrlMediaResourceConfig() / DirectUrlMediaResourceConfig.new instead')
   static DirectUrlMediaResourceConfig create() =>
       DirectUrlMediaResourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      DirectUrlMediaResourceConfig._();
   @$core.override
-  DirectUrlMediaResourceConfig createEmptyInstance() => create();
+  DirectUrlMediaResourceConfig createEmptyInstance() =>
+      DirectUrlMediaResourceConfig._();
   @$core.pragma('dart2js:noInline')
   static DirectUrlMediaResourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<DirectUrlMediaResourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<DirectUrlMediaResourceConfig>(
+          DirectUrlMediaResourceConfig.$_createMessage);
   static DirectUrlMediaResourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -134,7 +140,7 @@ class DirectUrlSubtitleSourceConfig extends $pb.GeneratedMessage {
     $core.String? format,
     $fixnum.Int64? expiresAt,
   }) {
-    final result = create();
+    final result = DirectUrlSubtitleSourceConfig._();
     if (name != null) result.name = name;
     if (language != null) result.language = language;
     if (url != null) result.url = url;
@@ -148,16 +154,16 @@ class DirectUrlSubtitleSourceConfig extends $pb.GeneratedMessage {
 
   factory DirectUrlSubtitleSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      DirectUrlSubtitleSourceConfig()..mergeFromBuffer(data, registry);
   factory DirectUrlSubtitleSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      DirectUrlSubtitleSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'DirectUrlSubtitleSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: DirectUrlSubtitleSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'language')
     ..aOS(3, _omitFieldNames ? '' : 'url')
@@ -183,13 +189,19 @@ class DirectUrlSubtitleSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use DirectUrlSubtitleSourceConfig() / DirectUrlSubtitleSourceConfig.new instead')
   static DirectUrlSubtitleSourceConfig create() =>
       DirectUrlSubtitleSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      DirectUrlSubtitleSourceConfig._();
   @$core.override
-  DirectUrlSubtitleSourceConfig createEmptyInstance() => create();
+  DirectUrlSubtitleSourceConfig createEmptyInstance() =>
+      DirectUrlSubtitleSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static DirectUrlSubtitleSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<DirectUrlSubtitleSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<DirectUrlSubtitleSourceConfig>(
+          DirectUrlSubtitleSourceConfig.$_createMessage);
   static DirectUrlSubtitleSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -249,7 +261,7 @@ class DirectUrlDanmakuSourceConfig extends $pb.GeneratedMessage {
     $core.String? format,
     $fixnum.Int64? expiresAt,
   }) {
-    final result = create();
+    final result = DirectUrlDanmakuSourceConfig._();
     if (name != null) result.name = name;
     if (url != null) result.url = url;
     if (headers != null) result.headers.addEntries(headers);
@@ -262,16 +274,16 @@ class DirectUrlDanmakuSourceConfig extends $pb.GeneratedMessage {
 
   factory DirectUrlDanmakuSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      DirectUrlDanmakuSourceConfig()..mergeFromBuffer(data, registry);
   factory DirectUrlDanmakuSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      DirectUrlDanmakuSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'DirectUrlDanmakuSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: DirectUrlDanmakuSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'url')
     ..m<$core.String, $core.String>(3, _omitFieldNames ? '' : 'headers',
@@ -296,13 +308,19 @@ class DirectUrlDanmakuSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use DirectUrlDanmakuSourceConfig() / DirectUrlDanmakuSourceConfig.new instead')
   static DirectUrlDanmakuSourceConfig create() =>
       DirectUrlDanmakuSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      DirectUrlDanmakuSourceConfig._();
   @$core.override
-  DirectUrlDanmakuSourceConfig createEmptyInstance() => create();
+  DirectUrlDanmakuSourceConfig createEmptyInstance() =>
+      DirectUrlDanmakuSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static DirectUrlDanmakuSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<DirectUrlDanmakuSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<DirectUrlDanmakuSourceConfig>(
+          DirectUrlDanmakuSourceConfig.$_createMessage);
   static DirectUrlDanmakuSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -357,7 +375,7 @@ class DirectUrlMediaSourceConfig extends $pb.GeneratedMessage {
     $core.double? durationSeconds,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = DirectUrlMediaSourceConfig._();
     if (medias != null) result.medias.addAll(medias);
     if (defaultMediaIndex != null) result.defaultMediaIndex = defaultMediaIndex;
     if (subtitles != null) result.subtitles.addAll(subtitles);
@@ -376,26 +394,26 @@ class DirectUrlMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory DirectUrlMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      DirectUrlMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory DirectUrlMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      DirectUrlMediaSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'DirectUrlMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: DirectUrlMediaSourceConfig.$_createMessage)
     ..pPM<DirectUrlMediaResourceConfig>(1, _omitFieldNames ? '' : 'medias',
-        subBuilder: DirectUrlMediaResourceConfig.create)
+        subBuilder: DirectUrlMediaResourceConfig.$_createMessage)
     ..aI(2, _omitFieldNames ? '' : 'defaultMediaIndex',
         fieldType: $pb.PbFieldType.OU3)
     ..pPM<DirectUrlSubtitleSourceConfig>(3, _omitFieldNames ? '' : 'subtitles',
-        subBuilder: DirectUrlSubtitleSourceConfig.create)
+        subBuilder: DirectUrlSubtitleSourceConfig.$_createMessage)
     ..aI(4, _omitFieldNames ? '' : 'defaultSubtitleIndex',
         fieldType: $pb.PbFieldType.OU3)
     ..pPM<DirectUrlDanmakuSourceConfig>(5, _omitFieldNames ? '' : 'danmakus',
-        subBuilder: DirectUrlDanmakuSourceConfig.create)
+        subBuilder: DirectUrlDanmakuSourceConfig.$_createMessage)
     ..aI(6, _omitFieldNames ? '' : 'defaultDanmakuIndex',
         fieldType: $pb.PbFieldType.OU3)
     ..aE<PlaybackKind>(7, _omitFieldNames ? '' : 'playbackKind',
@@ -418,12 +436,18 @@ class DirectUrlMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use DirectUrlMediaSourceConfig() / DirectUrlMediaSourceConfig.new instead')
   static DirectUrlMediaSourceConfig create() => DirectUrlMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      DirectUrlMediaSourceConfig._();
   @$core.override
-  DirectUrlMediaSourceConfig createEmptyInstance() => create();
+  DirectUrlMediaSourceConfig createEmptyInstance() =>
+      DirectUrlMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static DirectUrlMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<DirectUrlMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<DirectUrlMediaSourceConfig>(
+          DirectUrlMediaSourceConfig.$_createMessage);
   static DirectUrlMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -497,7 +521,7 @@ class AlistMediaSourceConfig extends $pb.GeneratedMessage {
     $core.String? password,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = AlistMediaSourceConfig._();
     if (serverId != null) result.serverId = serverId;
     if (path != null) result.path = path;
     if (password != null) result.password = password;
@@ -509,16 +533,16 @@ class AlistMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory AlistMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AlistMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory AlistMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AlistMediaSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'AlistMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: AlistMediaSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOS(2, _omitFieldNames ? '' : 'path')
     ..aOS(3, _omitFieldNames ? '' : 'password')
@@ -538,12 +562,16 @@ class AlistMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use AlistMediaSourceConfig() / AlistMediaSourceConfig.new instead')
   static AlistMediaSourceConfig create() => AlistMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => AlistMediaSourceConfig._();
   @$core.override
-  AlistMediaSourceConfig createEmptyInstance() => create();
+  AlistMediaSourceConfig createEmptyInstance() => AlistMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static AlistMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<AlistMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<AlistMediaSourceConfig>(
+          AlistMediaSourceConfig.$_createMessage);
   static AlistMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -590,7 +618,7 @@ class AlistPlaylistSourceConfig extends $pb.GeneratedMessage {
     $core.String? password,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = AlistPlaylistSourceConfig._();
     if (serverId != null) result.serverId = serverId;
     if (path != null) result.path = path;
     if (password != null) result.password = password;
@@ -602,16 +630,16 @@ class AlistPlaylistSourceConfig extends $pb.GeneratedMessage {
 
   factory AlistPlaylistSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AlistPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory AlistPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AlistPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'AlistPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: AlistPlaylistSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOS(2, _omitFieldNames ? '' : 'path')
     ..aOS(3, _omitFieldNames ? '' : 'password')
@@ -631,12 +659,18 @@ class AlistPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use AlistPlaylistSourceConfig() / AlistPlaylistSourceConfig.new instead')
   static AlistPlaylistSourceConfig create() => AlistPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      AlistPlaylistSourceConfig._();
   @$core.override
-  AlistPlaylistSourceConfig createEmptyInstance() => create();
+  AlistPlaylistSourceConfig createEmptyInstance() =>
+      AlistPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static AlistPlaylistSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<AlistPlaylistSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<AlistPlaylistSourceConfig>(
+          AlistPlaylistSourceConfig.$_createMessage);
   static AlistPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -682,7 +716,7 @@ class CloudreveMediaSourceConfig extends $pb.GeneratedMessage {
     $core.String? path,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = CloudreveMediaSourceConfig._();
     if (serverId != null) result.serverId = serverId;
     if (path != null) result.path = path;
     if (proxyMode != null) result.proxyMode = proxyMode;
@@ -693,16 +727,16 @@ class CloudreveMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory CloudreveMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      CloudreveMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory CloudreveMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      CloudreveMediaSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'CloudreveMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: CloudreveMediaSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOS(2, _omitFieldNames ? '' : 'path')
     ..aE<PlaybackProxyMode>(3, _omitFieldNames ? '' : 'proxyMode',
@@ -722,12 +756,18 @@ class CloudreveMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use CloudreveMediaSourceConfig() / CloudreveMediaSourceConfig.new instead')
   static CloudreveMediaSourceConfig create() => CloudreveMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      CloudreveMediaSourceConfig._();
   @$core.override
-  CloudreveMediaSourceConfig createEmptyInstance() => create();
+  CloudreveMediaSourceConfig createEmptyInstance() =>
+      CloudreveMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static CloudreveMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<CloudreveMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<CloudreveMediaSourceConfig>(
+          CloudreveMediaSourceConfig.$_createMessage);
   static CloudreveMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -764,7 +804,7 @@ class CloudrevePlaylistSourceConfig extends $pb.GeneratedMessage {
     $core.String? path,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = CloudrevePlaylistSourceConfig._();
     if (serverId != null) result.serverId = serverId;
     if (path != null) result.path = path;
     if (proxyMode != null) result.proxyMode = proxyMode;
@@ -775,16 +815,16 @@ class CloudrevePlaylistSourceConfig extends $pb.GeneratedMessage {
 
   factory CloudrevePlaylistSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      CloudrevePlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory CloudrevePlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      CloudrevePlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'CloudrevePlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: CloudrevePlaylistSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOS(2, _omitFieldNames ? '' : 'path')
     ..aE<PlaybackProxyMode>(3, _omitFieldNames ? '' : 'proxyMode',
@@ -804,13 +844,19 @@ class CloudrevePlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use CloudrevePlaylistSourceConfig() / CloudrevePlaylistSourceConfig.new instead')
   static CloudrevePlaylistSourceConfig create() =>
       CloudrevePlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      CloudrevePlaylistSourceConfig._();
   @$core.override
-  CloudrevePlaylistSourceConfig createEmptyInstance() => create();
+  CloudrevePlaylistSourceConfig createEmptyInstance() =>
+      CloudrevePlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static CloudrevePlaylistSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<CloudrevePlaylistSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<CloudrevePlaylistSourceConfig>(
+          CloudrevePlaylistSourceConfig.$_createMessage);
   static CloudrevePlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -847,7 +893,7 @@ class EmbyMediaSourceConfig extends $pb.GeneratedMessage {
     $core.String? itemId,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = EmbyMediaSourceConfig._();
     if (serverId != null) result.serverId = serverId;
     if (itemId != null) result.itemId = itemId;
     if (proxyMode != null) result.proxyMode = proxyMode;
@@ -858,16 +904,16 @@ class EmbyMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory EmbyMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      EmbyMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory EmbyMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      EmbyMediaSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'EmbyMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: EmbyMediaSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOS(2, _omitFieldNames ? '' : 'itemId')
     ..aE<PlaybackProxyMode>(3, _omitFieldNames ? '' : 'proxyMode',
@@ -886,12 +932,16 @@ class EmbyMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use EmbyMediaSourceConfig() / EmbyMediaSourceConfig.new instead')
   static EmbyMediaSourceConfig create() => EmbyMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => EmbyMediaSourceConfig._();
   @$core.override
-  EmbyMediaSourceConfig createEmptyInstance() => create();
+  EmbyMediaSourceConfig createEmptyInstance() => EmbyMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static EmbyMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<EmbyMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<EmbyMediaSourceConfig>(
+          EmbyMediaSourceConfig.$_createMessage);
   static EmbyMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -953,7 +1003,7 @@ class EmbyPlaylistSourceConfig extends $pb.GeneratedMessage {
     EmbyGenreItemsPlaylistSource? genreItems,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = EmbyPlaylistSourceConfig._();
     if (serverId != null) result.serverId = serverId;
     if (folder != null) result.folder = folder;
     if (favoriteItems != null) result.favoriteItems = favoriteItems;
@@ -974,10 +1024,10 @@ class EmbyPlaylistSourceConfig extends $pb.GeneratedMessage {
 
   factory EmbyPlaylistSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      EmbyPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory EmbyPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      EmbyPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, EmbyPlaylistSourceConfig_Source>
       _EmbyPlaylistSourceConfig_SourceByTag = {
@@ -998,37 +1048,37 @@ class EmbyPlaylistSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'EmbyPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: EmbyPlaylistSourceConfig.$_createMessage)
     ..oo(0, [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOM<EmbyFolderPlaylistSource>(2, _omitFieldNames ? '' : 'folder',
-        subBuilder: EmbyFolderPlaylistSource.create)
+        subBuilder: EmbyFolderPlaylistSource.$_createMessage)
     ..aOM<EmbyFavoriteItemsPlaylistSource>(
         3, _omitFieldNames ? '' : 'favoriteItems',
-        subBuilder: EmbyFavoriteItemsPlaylistSource.create)
+        subBuilder: EmbyFavoriteItemsPlaylistSource.$_createMessage)
     ..aOM<EmbyFavoritePeoplePlaylistSource>(
         4, _omitFieldNames ? '' : 'favoritePeople',
-        subBuilder: EmbyFavoritePeoplePlaylistSource.create)
+        subBuilder: EmbyFavoritePeoplePlaylistSource.$_createMessage)
     ..aOM<EmbyPersonItemsPlaylistSource>(
         5, _omitFieldNames ? '' : 'personItems',
-        subBuilder: EmbyPersonItemsPlaylistSource.create)
+        subBuilder: EmbyPersonItemsPlaylistSource.$_createMessage)
     ..aOM<EmbyContinueWatchingPlaylistSource>(
         6, _omitFieldNames ? '' : 'continueWatching',
-        subBuilder: EmbyContinueWatchingPlaylistSource.create)
+        subBuilder: EmbyContinueWatchingPlaylistSource.$_createMessage)
     ..aOM<EmbyNextUpPlaylistSource>(7, _omitFieldNames ? '' : 'nextUp',
-        subBuilder: EmbyNextUpPlaylistSource.create)
+        subBuilder: EmbyNextUpPlaylistSource.$_createMessage)
     ..aOM<EmbyRecentlyAddedPlaylistSource>(
         8, _omitFieldNames ? '' : 'recentlyAdded',
-        subBuilder: EmbyRecentlyAddedPlaylistSource.create)
+        subBuilder: EmbyRecentlyAddedPlaylistSource.$_createMessage)
     ..aOM<EmbyPlaylistsPlaylistSource>(9, _omitFieldNames ? '' : 'playlists',
-        subBuilder: EmbyPlaylistsPlaylistSource.create)
+        subBuilder: EmbyPlaylistsPlaylistSource.$_createMessage)
     ..aOM<EmbyCollectionsPlaylistSource>(
         10, _omitFieldNames ? '' : 'collections',
-        subBuilder: EmbyCollectionsPlaylistSource.create)
+        subBuilder: EmbyCollectionsPlaylistSource.$_createMessage)
     ..aOM<EmbyGenresPlaylistSource>(11, _omitFieldNames ? '' : 'genres',
-        subBuilder: EmbyGenresPlaylistSource.create)
+        subBuilder: EmbyGenresPlaylistSource.$_createMessage)
     ..aOM<EmbyGenreItemsPlaylistSource>(12, _omitFieldNames ? '' : 'genreItems',
-        subBuilder: EmbyGenreItemsPlaylistSource.create)
+        subBuilder: EmbyGenreItemsPlaylistSource.$_createMessage)
     ..aE<PlaybackProxyMode>(13, _omitFieldNames ? '' : 'proxyMode',
         enumValues: PlaybackProxyMode.values)
     ..hasRequiredFields = false;
@@ -1045,12 +1095,17 @@ class EmbyPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use EmbyPlaylistSourceConfig() / EmbyPlaylistSourceConfig.new instead')
   static EmbyPlaylistSourceConfig create() => EmbyPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => EmbyPlaylistSourceConfig._();
   @$core.override
-  EmbyPlaylistSourceConfig createEmptyInstance() => create();
+  EmbyPlaylistSourceConfig createEmptyInstance() =>
+      EmbyPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static EmbyPlaylistSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<EmbyPlaylistSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<EmbyPlaylistSourceConfig>(
+          EmbyPlaylistSourceConfig.$_createMessage);
   static EmbyPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(2)
@@ -1227,7 +1282,7 @@ class EmbyFolderPlaylistSource extends $pb.GeneratedMessage {
   factory EmbyFolderPlaylistSource({
     $core.String? itemId,
   }) {
-    final result = create();
+    final result = EmbyFolderPlaylistSource._();
     if (itemId != null) result.itemId = itemId;
     return result;
   }
@@ -1236,16 +1291,16 @@ class EmbyFolderPlaylistSource extends $pb.GeneratedMessage {
 
   factory EmbyFolderPlaylistSource.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      EmbyFolderPlaylistSource()..mergeFromBuffer(data, registry);
   factory EmbyFolderPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      EmbyFolderPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'EmbyFolderPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: EmbyFolderPlaylistSource.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'itemId')
     ..hasRequiredFields = false;
 
@@ -1261,12 +1316,17 @@ class EmbyFolderPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use EmbyFolderPlaylistSource() / EmbyFolderPlaylistSource.new instead')
   static EmbyFolderPlaylistSource create() => EmbyFolderPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() => EmbyFolderPlaylistSource._();
   @$core.override
-  EmbyFolderPlaylistSource createEmptyInstance() => create();
+  EmbyFolderPlaylistSource createEmptyInstance() =>
+      EmbyFolderPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static EmbyFolderPlaylistSource getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<EmbyFolderPlaylistSource>(create);
+      $pb.GeneratedMessage.$_defaultFor<EmbyFolderPlaylistSource>(
+          EmbyFolderPlaylistSource.$_createMessage);
   static EmbyFolderPlaylistSource? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1283,7 +1343,7 @@ class EmbyFavoriteItemsPlaylistSource extends $pb.GeneratedMessage {
   factory EmbyFavoriteItemsPlaylistSource({
     $core.Iterable<$core.String>? itemTypes,
   }) {
-    final result = create();
+    final result = EmbyFavoriteItemsPlaylistSource._();
     if (itemTypes != null) result.itemTypes.addAll(itemTypes);
     return result;
   }
@@ -1292,16 +1352,16 @@ class EmbyFavoriteItemsPlaylistSource extends $pb.GeneratedMessage {
 
   factory EmbyFavoriteItemsPlaylistSource.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      EmbyFavoriteItemsPlaylistSource()..mergeFromBuffer(data, registry);
   factory EmbyFavoriteItemsPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      EmbyFavoriteItemsPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'EmbyFavoriteItemsPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: EmbyFavoriteItemsPlaylistSource.$_createMessage)
     ..pPS(1, _omitFieldNames ? '' : 'itemTypes')
     ..hasRequiredFields = false;
 
@@ -1318,14 +1378,19 @@ class EmbyFavoriteItemsPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use EmbyFavoriteItemsPlaylistSource() / EmbyFavoriteItemsPlaylistSource.new instead')
   static EmbyFavoriteItemsPlaylistSource create() =>
       EmbyFavoriteItemsPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      EmbyFavoriteItemsPlaylistSource._();
   @$core.override
-  EmbyFavoriteItemsPlaylistSource createEmptyInstance() => create();
+  EmbyFavoriteItemsPlaylistSource createEmptyInstance() =>
+      EmbyFavoriteItemsPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static EmbyFavoriteItemsPlaylistSource getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<EmbyFavoriteItemsPlaylistSource>(
-          create);
+          EmbyFavoriteItemsPlaylistSource.$_createMessage);
   static EmbyFavoriteItemsPlaylistSource? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1333,23 +1398,24 @@ class EmbyFavoriteItemsPlaylistSource extends $pb.GeneratedMessage {
 }
 
 class EmbyFavoritePeoplePlaylistSource extends $pb.GeneratedMessage {
-  factory EmbyFavoritePeoplePlaylistSource() => create();
+  factory EmbyFavoritePeoplePlaylistSource() =>
+      EmbyFavoritePeoplePlaylistSource._();
 
   EmbyFavoritePeoplePlaylistSource._();
 
   factory EmbyFavoritePeoplePlaylistSource.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      EmbyFavoritePeoplePlaylistSource()..mergeFromBuffer(data, registry);
   factory EmbyFavoritePeoplePlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      EmbyFavoritePeoplePlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'EmbyFavoritePeoplePlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: EmbyFavoritePeoplePlaylistSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1365,14 +1431,19 @@ class EmbyFavoritePeoplePlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use EmbyFavoritePeoplePlaylistSource() / EmbyFavoritePeoplePlaylistSource.new instead')
   static EmbyFavoritePeoplePlaylistSource create() =>
       EmbyFavoritePeoplePlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      EmbyFavoritePeoplePlaylistSource._();
   @$core.override
-  EmbyFavoritePeoplePlaylistSource createEmptyInstance() => create();
+  EmbyFavoritePeoplePlaylistSource createEmptyInstance() =>
+      EmbyFavoritePeoplePlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static EmbyFavoritePeoplePlaylistSource getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<EmbyFavoritePeoplePlaylistSource>(
-          create);
+          EmbyFavoritePeoplePlaylistSource.$_createMessage);
   static EmbyFavoritePeoplePlaylistSource? _defaultInstance;
 }
 
@@ -1381,7 +1452,7 @@ class EmbyPersonItemsPlaylistSource extends $pb.GeneratedMessage {
     $core.String? personId,
     $core.Iterable<$core.String>? itemTypes,
   }) {
-    final result = create();
+    final result = EmbyPersonItemsPlaylistSource._();
     if (personId != null) result.personId = personId;
     if (itemTypes != null) result.itemTypes.addAll(itemTypes);
     return result;
@@ -1391,16 +1462,16 @@ class EmbyPersonItemsPlaylistSource extends $pb.GeneratedMessage {
 
   factory EmbyPersonItemsPlaylistSource.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      EmbyPersonItemsPlaylistSource()..mergeFromBuffer(data, registry);
   factory EmbyPersonItemsPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      EmbyPersonItemsPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'EmbyPersonItemsPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: EmbyPersonItemsPlaylistSource.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'personId')
     ..pPS(2, _omitFieldNames ? '' : 'itemTypes')
     ..hasRequiredFields = false;
@@ -1418,13 +1489,19 @@ class EmbyPersonItemsPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use EmbyPersonItemsPlaylistSource() / EmbyPersonItemsPlaylistSource.new instead')
   static EmbyPersonItemsPlaylistSource create() =>
       EmbyPersonItemsPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      EmbyPersonItemsPlaylistSource._();
   @$core.override
-  EmbyPersonItemsPlaylistSource createEmptyInstance() => create();
+  EmbyPersonItemsPlaylistSource createEmptyInstance() =>
+      EmbyPersonItemsPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static EmbyPersonItemsPlaylistSource getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<EmbyPersonItemsPlaylistSource>(create);
+      $pb.GeneratedMessage.$_defaultFor<EmbyPersonItemsPlaylistSource>(
+          EmbyPersonItemsPlaylistSource.$_createMessage);
   static EmbyPersonItemsPlaylistSource? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1441,23 +1518,24 @@ class EmbyPersonItemsPlaylistSource extends $pb.GeneratedMessage {
 }
 
 class EmbyContinueWatchingPlaylistSource extends $pb.GeneratedMessage {
-  factory EmbyContinueWatchingPlaylistSource() => create();
+  factory EmbyContinueWatchingPlaylistSource() =>
+      EmbyContinueWatchingPlaylistSource._();
 
   EmbyContinueWatchingPlaylistSource._();
 
   factory EmbyContinueWatchingPlaylistSource.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      EmbyContinueWatchingPlaylistSource()..mergeFromBuffer(data, registry);
   factory EmbyContinueWatchingPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      EmbyContinueWatchingPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'EmbyContinueWatchingPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: EmbyContinueWatchingPlaylistSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1473,34 +1551,39 @@ class EmbyContinueWatchingPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use EmbyContinueWatchingPlaylistSource() / EmbyContinueWatchingPlaylistSource.new instead')
   static EmbyContinueWatchingPlaylistSource create() =>
       EmbyContinueWatchingPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      EmbyContinueWatchingPlaylistSource._();
   @$core.override
-  EmbyContinueWatchingPlaylistSource createEmptyInstance() => create();
+  EmbyContinueWatchingPlaylistSource createEmptyInstance() =>
+      EmbyContinueWatchingPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static EmbyContinueWatchingPlaylistSource getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<EmbyContinueWatchingPlaylistSource>(
-          create);
+          EmbyContinueWatchingPlaylistSource.$_createMessage);
   static EmbyContinueWatchingPlaylistSource? _defaultInstance;
 }
 
 class EmbyNextUpPlaylistSource extends $pb.GeneratedMessage {
-  factory EmbyNextUpPlaylistSource() => create();
+  factory EmbyNextUpPlaylistSource() => EmbyNextUpPlaylistSource._();
 
   EmbyNextUpPlaylistSource._();
 
   factory EmbyNextUpPlaylistSource.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      EmbyNextUpPlaylistSource()..mergeFromBuffer(data, registry);
   factory EmbyNextUpPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      EmbyNextUpPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'EmbyNextUpPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: EmbyNextUpPlaylistSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1515,12 +1598,17 @@ class EmbyNextUpPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use EmbyNextUpPlaylistSource() / EmbyNextUpPlaylistSource.new instead')
   static EmbyNextUpPlaylistSource create() => EmbyNextUpPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() => EmbyNextUpPlaylistSource._();
   @$core.override
-  EmbyNextUpPlaylistSource createEmptyInstance() => create();
+  EmbyNextUpPlaylistSource createEmptyInstance() =>
+      EmbyNextUpPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static EmbyNextUpPlaylistSource getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<EmbyNextUpPlaylistSource>(create);
+      $pb.GeneratedMessage.$_defaultFor<EmbyNextUpPlaylistSource>(
+          EmbyNextUpPlaylistSource.$_createMessage);
   static EmbyNextUpPlaylistSource? _defaultInstance;
 }
 
@@ -1528,7 +1616,7 @@ class EmbyRecentlyAddedPlaylistSource extends $pb.GeneratedMessage {
   factory EmbyRecentlyAddedPlaylistSource({
     $core.Iterable<$core.String>? itemTypes,
   }) {
-    final result = create();
+    final result = EmbyRecentlyAddedPlaylistSource._();
     if (itemTypes != null) result.itemTypes.addAll(itemTypes);
     return result;
   }
@@ -1537,16 +1625,16 @@ class EmbyRecentlyAddedPlaylistSource extends $pb.GeneratedMessage {
 
   factory EmbyRecentlyAddedPlaylistSource.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      EmbyRecentlyAddedPlaylistSource()..mergeFromBuffer(data, registry);
   factory EmbyRecentlyAddedPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      EmbyRecentlyAddedPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'EmbyRecentlyAddedPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: EmbyRecentlyAddedPlaylistSource.$_createMessage)
     ..pPS(1, _omitFieldNames ? '' : 'itemTypes')
     ..hasRequiredFields = false;
 
@@ -1563,14 +1651,19 @@ class EmbyRecentlyAddedPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use EmbyRecentlyAddedPlaylistSource() / EmbyRecentlyAddedPlaylistSource.new instead')
   static EmbyRecentlyAddedPlaylistSource create() =>
       EmbyRecentlyAddedPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      EmbyRecentlyAddedPlaylistSource._();
   @$core.override
-  EmbyRecentlyAddedPlaylistSource createEmptyInstance() => create();
+  EmbyRecentlyAddedPlaylistSource createEmptyInstance() =>
+      EmbyRecentlyAddedPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static EmbyRecentlyAddedPlaylistSource getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<EmbyRecentlyAddedPlaylistSource>(
-          create);
+          EmbyRecentlyAddedPlaylistSource.$_createMessage);
   static EmbyRecentlyAddedPlaylistSource? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1578,22 +1671,22 @@ class EmbyRecentlyAddedPlaylistSource extends $pb.GeneratedMessage {
 }
 
 class EmbyPlaylistsPlaylistSource extends $pb.GeneratedMessage {
-  factory EmbyPlaylistsPlaylistSource() => create();
+  factory EmbyPlaylistsPlaylistSource() => EmbyPlaylistsPlaylistSource._();
 
   EmbyPlaylistsPlaylistSource._();
 
   factory EmbyPlaylistsPlaylistSource.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      EmbyPlaylistsPlaylistSource()..mergeFromBuffer(data, registry);
   factory EmbyPlaylistsPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      EmbyPlaylistsPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'EmbyPlaylistsPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: EmbyPlaylistsPlaylistSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1609,33 +1702,39 @@ class EmbyPlaylistsPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use EmbyPlaylistsPlaylistSource() / EmbyPlaylistsPlaylistSource.new instead')
   static EmbyPlaylistsPlaylistSource create() =>
       EmbyPlaylistsPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      EmbyPlaylistsPlaylistSource._();
   @$core.override
-  EmbyPlaylistsPlaylistSource createEmptyInstance() => create();
+  EmbyPlaylistsPlaylistSource createEmptyInstance() =>
+      EmbyPlaylistsPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static EmbyPlaylistsPlaylistSource getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<EmbyPlaylistsPlaylistSource>(create);
+      $pb.GeneratedMessage.$_defaultFor<EmbyPlaylistsPlaylistSource>(
+          EmbyPlaylistsPlaylistSource.$_createMessage);
   static EmbyPlaylistsPlaylistSource? _defaultInstance;
 }
 
 class EmbyCollectionsPlaylistSource extends $pb.GeneratedMessage {
-  factory EmbyCollectionsPlaylistSource() => create();
+  factory EmbyCollectionsPlaylistSource() => EmbyCollectionsPlaylistSource._();
 
   EmbyCollectionsPlaylistSource._();
 
   factory EmbyCollectionsPlaylistSource.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      EmbyCollectionsPlaylistSource()..mergeFromBuffer(data, registry);
   factory EmbyCollectionsPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      EmbyCollectionsPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'EmbyCollectionsPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: EmbyCollectionsPlaylistSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1651,13 +1750,19 @@ class EmbyCollectionsPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use EmbyCollectionsPlaylistSource() / EmbyCollectionsPlaylistSource.new instead')
   static EmbyCollectionsPlaylistSource create() =>
       EmbyCollectionsPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      EmbyCollectionsPlaylistSource._();
   @$core.override
-  EmbyCollectionsPlaylistSource createEmptyInstance() => create();
+  EmbyCollectionsPlaylistSource createEmptyInstance() =>
+      EmbyCollectionsPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static EmbyCollectionsPlaylistSource getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<EmbyCollectionsPlaylistSource>(create);
+      $pb.GeneratedMessage.$_defaultFor<EmbyCollectionsPlaylistSource>(
+          EmbyCollectionsPlaylistSource.$_createMessage);
   static EmbyCollectionsPlaylistSource? _defaultInstance;
 }
 
@@ -1665,7 +1770,7 @@ class EmbyGenresPlaylistSource extends $pb.GeneratedMessage {
   factory EmbyGenresPlaylistSource({
     $core.Iterable<$core.String>? itemTypes,
   }) {
-    final result = create();
+    final result = EmbyGenresPlaylistSource._();
     if (itemTypes != null) result.itemTypes.addAll(itemTypes);
     return result;
   }
@@ -1674,16 +1779,16 @@ class EmbyGenresPlaylistSource extends $pb.GeneratedMessage {
 
   factory EmbyGenresPlaylistSource.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      EmbyGenresPlaylistSource()..mergeFromBuffer(data, registry);
   factory EmbyGenresPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      EmbyGenresPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'EmbyGenresPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: EmbyGenresPlaylistSource.$_createMessage)
     ..pPS(1, _omitFieldNames ? '' : 'itemTypes')
     ..hasRequiredFields = false;
 
@@ -1699,12 +1804,17 @@ class EmbyGenresPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use EmbyGenresPlaylistSource() / EmbyGenresPlaylistSource.new instead')
   static EmbyGenresPlaylistSource create() => EmbyGenresPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() => EmbyGenresPlaylistSource._();
   @$core.override
-  EmbyGenresPlaylistSource createEmptyInstance() => create();
+  EmbyGenresPlaylistSource createEmptyInstance() =>
+      EmbyGenresPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static EmbyGenresPlaylistSource getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<EmbyGenresPlaylistSource>(create);
+      $pb.GeneratedMessage.$_defaultFor<EmbyGenresPlaylistSource>(
+          EmbyGenresPlaylistSource.$_createMessage);
   static EmbyGenresPlaylistSource? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1716,7 +1826,7 @@ class EmbyGenreItemsPlaylistSource extends $pb.GeneratedMessage {
     $core.String? genreId,
     $core.Iterable<$core.String>? itemTypes,
   }) {
-    final result = create();
+    final result = EmbyGenreItemsPlaylistSource._();
     if (genreId != null) result.genreId = genreId;
     if (itemTypes != null) result.itemTypes.addAll(itemTypes);
     return result;
@@ -1726,16 +1836,16 @@ class EmbyGenreItemsPlaylistSource extends $pb.GeneratedMessage {
 
   factory EmbyGenreItemsPlaylistSource.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      EmbyGenreItemsPlaylistSource()..mergeFromBuffer(data, registry);
   factory EmbyGenreItemsPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      EmbyGenreItemsPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'EmbyGenreItemsPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: EmbyGenreItemsPlaylistSource.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'genreId')
     ..pPS(2, _omitFieldNames ? '' : 'itemTypes')
     ..hasRequiredFields = false;
@@ -1753,13 +1863,19 @@ class EmbyGenreItemsPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use EmbyGenreItemsPlaylistSource() / EmbyGenreItemsPlaylistSource.new instead')
   static EmbyGenreItemsPlaylistSource create() =>
       EmbyGenreItemsPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      EmbyGenreItemsPlaylistSource._();
   @$core.override
-  EmbyGenreItemsPlaylistSource createEmptyInstance() => create();
+  EmbyGenreItemsPlaylistSource createEmptyInstance() =>
+      EmbyGenreItemsPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static EmbyGenreItemsPlaylistSource getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<EmbyGenreItemsPlaylistSource>(create);
+      $pb.GeneratedMessage.$_defaultFor<EmbyGenreItemsPlaylistSource>(
+          EmbyGenreItemsPlaylistSource.$_createMessage);
   static EmbyGenreItemsPlaylistSource? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1779,7 +1895,7 @@ class RtmpMediaSourceConfig extends $pb.GeneratedMessage {
   factory RtmpMediaSourceConfig({
     RtmpStreamMode? mode,
   }) {
-    final result = create();
+    final result = RtmpMediaSourceConfig._();
     if (mode != null) result.mode = mode;
     return result;
   }
@@ -1788,16 +1904,16 @@ class RtmpMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory RtmpMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      RtmpMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory RtmpMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      RtmpMediaSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'RtmpMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: RtmpMediaSourceConfig.$_createMessage)
     ..aE<RtmpStreamMode>(1, _omitFieldNames ? '' : 'mode',
         enumValues: RtmpStreamMode.values)
     ..hasRequiredFields = false;
@@ -1814,12 +1930,16 @@ class RtmpMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use RtmpMediaSourceConfig() / RtmpMediaSourceConfig.new instead')
   static RtmpMediaSourceConfig create() => RtmpMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => RtmpMediaSourceConfig._();
   @$core.override
-  RtmpMediaSourceConfig createEmptyInstance() => create();
+  RtmpMediaSourceConfig createEmptyInstance() => RtmpMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static RtmpMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<RtmpMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<RtmpMediaSourceConfig>(
+          RtmpMediaSourceConfig.$_createMessage);
   static RtmpMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1840,7 +1960,7 @@ class RtspTrackSelection extends $pb.GeneratedMessage {
     $core.int? index,
     $core.bool? disabled,
   }) {
-    final result = create();
+    final result = RtspTrackSelection._();
     if (firstCompatible != null) result.firstCompatible = firstCompatible;
     if (index != null) result.index = index;
     if (disabled != null) result.disabled = disabled;
@@ -1851,10 +1971,10 @@ class RtspTrackSelection extends $pb.GeneratedMessage {
 
   factory RtspTrackSelection.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      RtspTrackSelection()..mergeFromBuffer(data, registry);
   factory RtspTrackSelection.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      RtspTrackSelection()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, RtspTrackSelection_Mode>
       _RtspTrackSelection_ModeByTag = {
@@ -1867,7 +1987,7 @@ class RtspTrackSelection extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'RtspTrackSelection',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: RtspTrackSelection.$_createMessage)
     ..oo(0, [1, 2, 3])
     ..aOB(1, _omitFieldNames ? '' : 'firstCompatible')
     ..aI(2, _omitFieldNames ? '' : 'index', fieldType: $pb.PbFieldType.OU3)
@@ -1885,12 +2005,15 @@ class RtspTrackSelection extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use RtspTrackSelection() / RtspTrackSelection.new instead')
   static RtspTrackSelection create() => RtspTrackSelection._();
+  static $pb.GeneratedMessage $_createMessage() => RtspTrackSelection._();
   @$core.override
-  RtspTrackSelection createEmptyInstance() => create();
+  RtspTrackSelection createEmptyInstance() => RtspTrackSelection._();
   @$core.pragma('dart2js:noInline')
   static RtspTrackSelection getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<RtspTrackSelection>(create);
+      $pb.GeneratedMessage.$_defaultFor<RtspTrackSelection>(
+          RtspTrackSelection.$_createMessage);
   static RtspTrackSelection? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1936,7 +2059,7 @@ class RtmpPullSourceConfig extends $pb.GeneratedMessage {
     $core.String? url,
     RtmpStreamMode? mode,
   }) {
-    final result = create();
+    final result = RtmpPullSourceConfig._();
     if (url != null) result.url = url;
     if (mode != null) result.mode = mode;
     return result;
@@ -1946,16 +2069,16 @@ class RtmpPullSourceConfig extends $pb.GeneratedMessage {
 
   factory RtmpPullSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      RtmpPullSourceConfig()..mergeFromBuffer(data, registry);
   factory RtmpPullSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      RtmpPullSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'RtmpPullSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: RtmpPullSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'url')
     ..aE<RtmpStreamMode>(2, _omitFieldNames ? '' : 'mode',
         enumValues: RtmpStreamMode.values)
@@ -1972,12 +2095,16 @@ class RtmpPullSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use RtmpPullSourceConfig() / RtmpPullSourceConfig.new instead')
   static RtmpPullSourceConfig create() => RtmpPullSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => RtmpPullSourceConfig._();
   @$core.override
-  RtmpPullSourceConfig createEmptyInstance() => create();
+  RtmpPullSourceConfig createEmptyInstance() => RtmpPullSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static RtmpPullSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<RtmpPullSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<RtmpPullSourceConfig>(
+          RtmpPullSourceConfig.$_createMessage);
   static RtmpPullSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2006,7 +2133,7 @@ class RtspPullSourceConfig extends $pb.GeneratedMessage {
     RtspTrackSelection? videoTrack,
     RtspTrackSelection? audioTrack,
   }) {
-    final result = create();
+    final result = RtspPullSourceConfig._();
     if (url != null) result.url = url;
     if (transport != null) result.transport = transport;
     if (videoTrack != null) result.videoTrack = videoTrack;
@@ -2018,23 +2145,23 @@ class RtspPullSourceConfig extends $pb.GeneratedMessage {
 
   factory RtspPullSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      RtspPullSourceConfig()..mergeFromBuffer(data, registry);
   factory RtspPullSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      RtspPullSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'RtspPullSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: RtspPullSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'url')
     ..aE<RtspTransport>(2, _omitFieldNames ? '' : 'transport',
         enumValues: RtspTransport.values)
     ..aOM<RtspTrackSelection>(3, _omitFieldNames ? '' : 'videoTrack',
-        subBuilder: RtspTrackSelection.create)
+        subBuilder: RtspTrackSelection.$_createMessage)
     ..aOM<RtspTrackSelection>(4, _omitFieldNames ? '' : 'audioTrack',
-        subBuilder: RtspTrackSelection.create)
+        subBuilder: RtspTrackSelection.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -2048,12 +2175,16 @@ class RtspPullSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use RtspPullSourceConfig() / RtspPullSourceConfig.new instead')
   static RtspPullSourceConfig create() => RtspPullSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => RtspPullSourceConfig._();
   @$core.override
-  RtspPullSourceConfig createEmptyInstance() => create();
+  RtspPullSourceConfig createEmptyInstance() => RtspPullSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static RtspPullSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<RtspPullSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<RtspPullSourceConfig>(
+          RtspPullSourceConfig.$_createMessage);
   static RtspPullSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2101,7 +2232,7 @@ class HttpFlvPullSourceConfig extends $pb.GeneratedMessage {
   factory HttpFlvPullSourceConfig({
     $core.String? url,
   }) {
-    final result = create();
+    final result = HttpFlvPullSourceConfig._();
     if (url != null) result.url = url;
     return result;
   }
@@ -2110,16 +2241,16 @@ class HttpFlvPullSourceConfig extends $pb.GeneratedMessage {
 
   factory HttpFlvPullSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      HttpFlvPullSourceConfig()..mergeFromBuffer(data, registry);
   factory HttpFlvPullSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      HttpFlvPullSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'HttpFlvPullSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: HttpFlvPullSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'url')
     ..hasRequiredFields = false;
 
@@ -2135,12 +2266,16 @@ class HttpFlvPullSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use HttpFlvPullSourceConfig() / HttpFlvPullSourceConfig.new instead')
   static HttpFlvPullSourceConfig create() => HttpFlvPullSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => HttpFlvPullSourceConfig._();
   @$core.override
-  HttpFlvPullSourceConfig createEmptyInstance() => create();
+  HttpFlvPullSourceConfig createEmptyInstance() => HttpFlvPullSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static HttpFlvPullSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<HttpFlvPullSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<HttpFlvPullSourceConfig>(
+          HttpFlvPullSourceConfig.$_createMessage);
   static HttpFlvPullSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2158,7 +2293,7 @@ class WhepPullSourceConfig extends $pb.GeneratedMessage {
     $core.String? url,
     $core.String? authorization,
   }) {
-    final result = create();
+    final result = WhepPullSourceConfig._();
     if (url != null) result.url = url;
     if (authorization != null) result.authorization = authorization;
     return result;
@@ -2168,16 +2303,16 @@ class WhepPullSourceConfig extends $pb.GeneratedMessage {
 
   factory WhepPullSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      WhepPullSourceConfig()..mergeFromBuffer(data, registry);
   factory WhepPullSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      WhepPullSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'WhepPullSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: WhepPullSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'url')
     ..aOS(2, _omitFieldNames ? '' : 'authorization')
     ..hasRequiredFields = false;
@@ -2193,12 +2328,16 @@ class WhepPullSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use WhepPullSourceConfig() / WhepPullSourceConfig.new instead')
   static WhepPullSourceConfig create() => WhepPullSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => WhepPullSourceConfig._();
   @$core.override
-  WhepPullSourceConfig createEmptyInstance() => create();
+  WhepPullSourceConfig createEmptyInstance() => WhepPullSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static WhepPullSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<WhepPullSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<WhepPullSourceConfig>(
+          WhepPullSourceConfig.$_createMessage);
   static WhepPullSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2229,7 +2368,7 @@ class LiveProxyMediaSourceConfig extends $pb.GeneratedMessage {
     HttpFlvPullSourceConfig? httpFlv,
     WhepPullSourceConfig? whep,
   }) {
-    final result = create();
+    final result = LiveProxyMediaSourceConfig._();
     if (rtmp != null) result.rtmp = rtmp;
     if (rtsp != null) result.rtsp = rtsp;
     if (httpFlv != null) result.httpFlv = httpFlv;
@@ -2241,10 +2380,10 @@ class LiveProxyMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory LiveProxyMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LiveProxyMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory LiveProxyMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LiveProxyMediaSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, LiveProxyMediaSourceConfig_Source>
       _LiveProxyMediaSourceConfig_SourceByTag = {
@@ -2258,16 +2397,16 @@ class LiveProxyMediaSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'LiveProxyMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: LiveProxyMediaSourceConfig.$_createMessage)
     ..oo(0, [1, 2, 3, 4])
     ..aOM<RtmpPullSourceConfig>(1, _omitFieldNames ? '' : 'rtmp',
-        subBuilder: RtmpPullSourceConfig.create)
+        subBuilder: RtmpPullSourceConfig.$_createMessage)
     ..aOM<RtspPullSourceConfig>(2, _omitFieldNames ? '' : 'rtsp',
-        subBuilder: RtspPullSourceConfig.create)
+        subBuilder: RtspPullSourceConfig.$_createMessage)
     ..aOM<HttpFlvPullSourceConfig>(3, _omitFieldNames ? '' : 'httpFlv',
-        subBuilder: HttpFlvPullSourceConfig.create)
+        subBuilder: HttpFlvPullSourceConfig.$_createMessage)
     ..aOM<WhepPullSourceConfig>(4, _omitFieldNames ? '' : 'whep',
-        subBuilder: WhepPullSourceConfig.create)
+        subBuilder: WhepPullSourceConfig.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -2283,12 +2422,18 @@ class LiveProxyMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use LiveProxyMediaSourceConfig() / LiveProxyMediaSourceConfig.new instead')
   static LiveProxyMediaSourceConfig create() => LiveProxyMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      LiveProxyMediaSourceConfig._();
   @$core.override
-  LiveProxyMediaSourceConfig createEmptyInstance() => create();
+  LiveProxyMediaSourceConfig createEmptyInstance() =>
+      LiveProxyMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static LiveProxyMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<LiveProxyMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<LiveProxyMediaSourceConfig>(
+          LiveProxyMediaSourceConfig.$_createMessage);
   static LiveProxyMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2355,7 +2500,7 @@ class BilibiliVideoSourceConfig extends $pb.GeneratedMessage {
     $fixnum.Int64? cid,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = BilibiliVideoSourceConfig._();
     if (bvid != null) result.bvid = bvid;
     if (aid != null) result.aid = aid;
     if (cid != null) result.cid = cid;
@@ -2367,16 +2512,16 @@ class BilibiliVideoSourceConfig extends $pb.GeneratedMessage {
 
   factory BilibiliVideoSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliVideoSourceConfig()..mergeFromBuffer(data, registry);
   factory BilibiliVideoSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliVideoSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliVideoSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliVideoSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'bvid')
     ..a<$fixnum.Int64>(2, _omitFieldNames ? '' : 'aid', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
@@ -2397,12 +2542,18 @@ class BilibiliVideoSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliVideoSourceConfig() / BilibiliVideoSourceConfig.new instead')
   static BilibiliVideoSourceConfig create() => BilibiliVideoSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliVideoSourceConfig._();
   @$core.override
-  BilibiliVideoSourceConfig createEmptyInstance() => create();
+  BilibiliVideoSourceConfig createEmptyInstance() =>
+      BilibiliVideoSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static BilibiliVideoSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BilibiliVideoSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<BilibiliVideoSourceConfig>(
+          BilibiliVideoSourceConfig.$_createMessage);
   static BilibiliVideoSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2448,7 +2599,7 @@ class BilibiliPgcSourceConfig extends $pb.GeneratedMessage {
     $fixnum.Int64? cid,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = BilibiliPgcSourceConfig._();
     if (epid != null) result.epid = epid;
     if (cid != null) result.cid = cid;
     if (shared != null) result.shared = shared;
@@ -2459,16 +2610,16 @@ class BilibiliPgcSourceConfig extends $pb.GeneratedMessage {
 
   factory BilibiliPgcSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliPgcSourceConfig()..mergeFromBuffer(data, registry);
   factory BilibiliPgcSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliPgcSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliPgcSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliPgcSourceConfig.$_createMessage)
     ..a<$fixnum.Int64>(1, _omitFieldNames ? '' : 'epid', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
     ..a<$fixnum.Int64>(2, _omitFieldNames ? '' : 'cid', $pb.PbFieldType.OU6,
@@ -2488,12 +2639,16 @@ class BilibiliPgcSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliPgcSourceConfig() / BilibiliPgcSourceConfig.new instead')
   static BilibiliPgcSourceConfig create() => BilibiliPgcSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => BilibiliPgcSourceConfig._();
   @$core.override
-  BilibiliPgcSourceConfig createEmptyInstance() => create();
+  BilibiliPgcSourceConfig createEmptyInstance() => BilibiliPgcSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static BilibiliPgcSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BilibiliPgcSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<BilibiliPgcSourceConfig>(
+          BilibiliPgcSourceConfig.$_createMessage);
   static BilibiliPgcSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2529,7 +2684,7 @@ class BilibiliLiveSourceConfig extends $pb.GeneratedMessage {
     $fixnum.Int64? roomId,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = BilibiliLiveSourceConfig._();
     if (roomId != null) result.roomId = roomId;
     if (shared != null) result.shared = shared;
     return result;
@@ -2539,16 +2694,16 @@ class BilibiliLiveSourceConfig extends $pb.GeneratedMessage {
 
   factory BilibiliLiveSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliLiveSourceConfig()..mergeFromBuffer(data, registry);
   factory BilibiliLiveSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliLiveSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliLiveSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliLiveSourceConfig.$_createMessage)
     ..a<$fixnum.Int64>(1, _omitFieldNames ? '' : 'roomId', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
     ..aOB(2, _omitFieldNames ? '' : 'shared')
@@ -2566,12 +2721,17 @@ class BilibiliLiveSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliLiveSourceConfig() / BilibiliLiveSourceConfig.new instead')
   static BilibiliLiveSourceConfig create() => BilibiliLiveSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => BilibiliLiveSourceConfig._();
   @$core.override
-  BilibiliLiveSourceConfig createEmptyInstance() => create();
+  BilibiliLiveSourceConfig createEmptyInstance() =>
+      BilibiliLiveSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static BilibiliLiveSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BilibiliLiveSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<BilibiliLiveSourceConfig>(
+          BilibiliLiveSourceConfig.$_createMessage);
   static BilibiliLiveSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2602,7 +2762,7 @@ class BilibiliMediaSourceConfig extends $pb.GeneratedMessage {
     BilibiliLiveSourceConfig? live,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = BilibiliMediaSourceConfig._();
     if (video != null) result.video = video;
     if (pgc != null) result.pgc = pgc;
     if (live != null) result.live = live;
@@ -2614,10 +2774,10 @@ class BilibiliMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory BilibiliMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory BilibiliMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliMediaSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, BilibiliMediaSourceConfig_Source>
       _BilibiliMediaSourceConfig_SourceByTag = {
@@ -2630,14 +2790,14 @@ class BilibiliMediaSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'BilibiliMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliMediaSourceConfig.$_createMessage)
     ..oo(0, [1, 2, 3])
     ..aOM<BilibiliVideoSourceConfig>(1, _omitFieldNames ? '' : 'video',
-        subBuilder: BilibiliVideoSourceConfig.create)
+        subBuilder: BilibiliVideoSourceConfig.$_createMessage)
     ..aOM<BilibiliPgcSourceConfig>(2, _omitFieldNames ? '' : 'pgc',
-        subBuilder: BilibiliPgcSourceConfig.create)
+        subBuilder: BilibiliPgcSourceConfig.$_createMessage)
     ..aOM<BilibiliLiveSourceConfig>(3, _omitFieldNames ? '' : 'live',
-        subBuilder: BilibiliLiveSourceConfig.create)
+        subBuilder: BilibiliLiveSourceConfig.$_createMessage)
     ..aE<PlaybackProxyMode>(4, _omitFieldNames ? '' : 'proxyMode',
         enumValues: PlaybackProxyMode.values)
     ..hasRequiredFields = false;
@@ -2654,12 +2814,18 @@ class BilibiliMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliMediaSourceConfig() / BilibiliMediaSourceConfig.new instead')
   static BilibiliMediaSourceConfig create() => BilibiliMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliMediaSourceConfig._();
   @$core.override
-  BilibiliMediaSourceConfig createEmptyInstance() => create();
+  BilibiliMediaSourceConfig createEmptyInstance() =>
+      BilibiliMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static BilibiliMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BilibiliMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<BilibiliMediaSourceConfig>(
+          BilibiliMediaSourceConfig.$_createMessage);
   static BilibiliMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2716,22 +2882,22 @@ class BilibiliMediaSourceConfig extends $pb.GeneratedMessage {
 }
 
 class BilibiliPopularPlaylistSource extends $pb.GeneratedMessage {
-  factory BilibiliPopularPlaylistSource() => create();
+  factory BilibiliPopularPlaylistSource() => BilibiliPopularPlaylistSource._();
 
   BilibiliPopularPlaylistSource._();
 
   factory BilibiliPopularPlaylistSource.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliPopularPlaylistSource()..mergeFromBuffer(data, registry);
   factory BilibiliPopularPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliPopularPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliPopularPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliPopularPlaylistSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -2747,34 +2913,41 @@ class BilibiliPopularPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliPopularPlaylistSource() / BilibiliPopularPlaylistSource.new instead')
   static BilibiliPopularPlaylistSource create() =>
       BilibiliPopularPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliPopularPlaylistSource._();
   @$core.override
-  BilibiliPopularPlaylistSource createEmptyInstance() => create();
+  BilibiliPopularPlaylistSource createEmptyInstance() =>
+      BilibiliPopularPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static BilibiliPopularPlaylistSource getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BilibiliPopularPlaylistSource>(create);
+      $pb.GeneratedMessage.$_defaultFor<BilibiliPopularPlaylistSource>(
+          BilibiliPopularPlaylistSource.$_createMessage);
   static BilibiliPopularPlaylistSource? _defaultInstance;
 }
 
 class BilibiliRecommendedPlaylistSource extends $pb.GeneratedMessage {
-  factory BilibiliRecommendedPlaylistSource() => create();
+  factory BilibiliRecommendedPlaylistSource() =>
+      BilibiliRecommendedPlaylistSource._();
 
   BilibiliRecommendedPlaylistSource._();
 
   factory BilibiliRecommendedPlaylistSource.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliRecommendedPlaylistSource()..mergeFromBuffer(data, registry);
   factory BilibiliRecommendedPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliRecommendedPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliRecommendedPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliRecommendedPlaylistSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -2790,14 +2963,19 @@ class BilibiliRecommendedPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliRecommendedPlaylistSource() / BilibiliRecommendedPlaylistSource.new instead')
   static BilibiliRecommendedPlaylistSource create() =>
       BilibiliRecommendedPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliRecommendedPlaylistSource._();
   @$core.override
-  BilibiliRecommendedPlaylistSource createEmptyInstance() => create();
+  BilibiliRecommendedPlaylistSource createEmptyInstance() =>
+      BilibiliRecommendedPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static BilibiliRecommendedPlaylistSource getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<BilibiliRecommendedPlaylistSource>(
-          create);
+          BilibiliRecommendedPlaylistSource.$_createMessage);
   static BilibiliRecommendedPlaylistSource? _defaultInstance;
 }
 
@@ -2806,7 +2984,7 @@ class BilibiliVideoPartsPlaylistSource extends $pb.GeneratedMessage {
     $core.String? bvid,
     $fixnum.Int64? aid,
   }) {
-    final result = create();
+    final result = BilibiliVideoPartsPlaylistSource._();
     if (bvid != null) result.bvid = bvid;
     if (aid != null) result.aid = aid;
     return result;
@@ -2817,16 +2995,16 @@ class BilibiliVideoPartsPlaylistSource extends $pb.GeneratedMessage {
   factory BilibiliVideoPartsPlaylistSource.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliVideoPartsPlaylistSource()..mergeFromBuffer(data, registry);
   factory BilibiliVideoPartsPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliVideoPartsPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliVideoPartsPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliVideoPartsPlaylistSource.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'bvid')
     ..a<$fixnum.Int64>(2, _omitFieldNames ? '' : 'aid', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
@@ -2845,14 +3023,19 @@ class BilibiliVideoPartsPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliVideoPartsPlaylistSource() / BilibiliVideoPartsPlaylistSource.new instead')
   static BilibiliVideoPartsPlaylistSource create() =>
       BilibiliVideoPartsPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliVideoPartsPlaylistSource._();
   @$core.override
-  BilibiliVideoPartsPlaylistSource createEmptyInstance() => create();
+  BilibiliVideoPartsPlaylistSource createEmptyInstance() =>
+      BilibiliVideoPartsPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static BilibiliVideoPartsPlaylistSource getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<BilibiliVideoPartsPlaylistSource>(
-          create);
+          BilibiliVideoPartsPlaylistSource.$_createMessage);
   static BilibiliVideoPartsPlaylistSource? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2879,7 +3062,7 @@ class BilibiliUpVideosPlaylistSource extends $pb.GeneratedMessage {
     $fixnum.Int64? mid,
     $core.String? keyword,
   }) {
-    final result = create();
+    final result = BilibiliUpVideosPlaylistSource._();
     if (mid != null) result.mid = mid;
     if (keyword != null) result.keyword = keyword;
     return result;
@@ -2889,16 +3072,16 @@ class BilibiliUpVideosPlaylistSource extends $pb.GeneratedMessage {
 
   factory BilibiliUpVideosPlaylistSource.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliUpVideosPlaylistSource()..mergeFromBuffer(data, registry);
   factory BilibiliUpVideosPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliUpVideosPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliUpVideosPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliUpVideosPlaylistSource.$_createMessage)
     ..a<$fixnum.Int64>(1, _omitFieldNames ? '' : 'mid', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
     ..aOS(2, _omitFieldNames ? '' : 'keyword')
@@ -2917,13 +3100,19 @@ class BilibiliUpVideosPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliUpVideosPlaylistSource() / BilibiliUpVideosPlaylistSource.new instead')
   static BilibiliUpVideosPlaylistSource create() =>
       BilibiliUpVideosPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliUpVideosPlaylistSource._();
   @$core.override
-  BilibiliUpVideosPlaylistSource createEmptyInstance() => create();
+  BilibiliUpVideosPlaylistSource createEmptyInstance() =>
+      BilibiliUpVideosPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static BilibiliUpVideosPlaylistSource getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BilibiliUpVideosPlaylistSource>(create);
+      $pb.GeneratedMessage.$_defaultFor<BilibiliUpVideosPlaylistSource>(
+          BilibiliUpVideosPlaylistSource.$_createMessage);
   static BilibiliUpVideosPlaylistSource? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2949,7 +3138,7 @@ class BilibiliFavoriteVideosPlaylistSource extends $pb.GeneratedMessage {
   factory BilibiliFavoriteVideosPlaylistSource({
     $fixnum.Int64? mediaId,
   }) {
-    final result = create();
+    final result = BilibiliFavoriteVideosPlaylistSource._();
     if (mediaId != null) result.mediaId = mediaId;
     return result;
   }
@@ -2959,16 +3148,16 @@ class BilibiliFavoriteVideosPlaylistSource extends $pb.GeneratedMessage {
   factory BilibiliFavoriteVideosPlaylistSource.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliFavoriteVideosPlaylistSource()..mergeFromBuffer(data, registry);
   factory BilibiliFavoriteVideosPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliFavoriteVideosPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliFavoriteVideosPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliFavoriteVideosPlaylistSource.$_createMessage)
     ..a<$fixnum.Int64>(1, _omitFieldNames ? '' : 'mediaId', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
     ..hasRequiredFields = false;
@@ -2986,14 +3175,20 @@ class BilibiliFavoriteVideosPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliFavoriteVideosPlaylistSource() / BilibiliFavoriteVideosPlaylistSource.new instead')
   static BilibiliFavoriteVideosPlaylistSource create() =>
       BilibiliFavoriteVideosPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliFavoriteVideosPlaylistSource._();
   @$core.override
-  BilibiliFavoriteVideosPlaylistSource createEmptyInstance() => create();
+  BilibiliFavoriteVideosPlaylistSource createEmptyInstance() =>
+      BilibiliFavoriteVideosPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static BilibiliFavoriteVideosPlaylistSource getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          BilibiliFavoriteVideosPlaylistSource>(create);
+              BilibiliFavoriteVideosPlaylistSource>(
+          BilibiliFavoriteVideosPlaylistSource.$_createMessage);
   static BilibiliFavoriteVideosPlaylistSource? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3011,7 +3206,7 @@ class BilibiliCollectionVideosPlaylistSource extends $pb.GeneratedMessage {
     $fixnum.Int64? mid,
     $fixnum.Int64? seasonId,
   }) {
-    final result = create();
+    final result = BilibiliCollectionVideosPlaylistSource._();
     if (mid != null) result.mid = mid;
     if (seasonId != null) result.seasonId = seasonId;
     return result;
@@ -3022,16 +3217,17 @@ class BilibiliCollectionVideosPlaylistSource extends $pb.GeneratedMessage {
   factory BilibiliCollectionVideosPlaylistSource.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliCollectionVideosPlaylistSource()..mergeFromBuffer(data, registry);
   factory BilibiliCollectionVideosPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliCollectionVideosPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliCollectionVideosPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance:
+          BilibiliCollectionVideosPlaylistSource.$_createMessage)
     ..a<$fixnum.Int64>(1, _omitFieldNames ? '' : 'mid', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
     ..a<$fixnum.Int64>(
@@ -3052,14 +3248,20 @@ class BilibiliCollectionVideosPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliCollectionVideosPlaylistSource() / BilibiliCollectionVideosPlaylistSource.new instead')
   static BilibiliCollectionVideosPlaylistSource create() =>
       BilibiliCollectionVideosPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliCollectionVideosPlaylistSource._();
   @$core.override
-  BilibiliCollectionVideosPlaylistSource createEmptyInstance() => create();
+  BilibiliCollectionVideosPlaylistSource createEmptyInstance() =>
+      BilibiliCollectionVideosPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static BilibiliCollectionVideosPlaylistSource getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          BilibiliCollectionVideosPlaylistSource>(create);
+              BilibiliCollectionVideosPlaylistSource>(
+          BilibiliCollectionVideosPlaylistSource.$_createMessage);
   static BilibiliCollectionVideosPlaylistSource? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3086,7 +3288,7 @@ class BilibiliSeriesVideosPlaylistSource extends $pb.GeneratedMessage {
     $fixnum.Int64? mid,
     $fixnum.Int64? seriesId,
   }) {
-    final result = create();
+    final result = BilibiliSeriesVideosPlaylistSource._();
     if (mid != null) result.mid = mid;
     if (seriesId != null) result.seriesId = seriesId;
     return result;
@@ -3097,16 +3299,16 @@ class BilibiliSeriesVideosPlaylistSource extends $pb.GeneratedMessage {
   factory BilibiliSeriesVideosPlaylistSource.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliSeriesVideosPlaylistSource()..mergeFromBuffer(data, registry);
   factory BilibiliSeriesVideosPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliSeriesVideosPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliSeriesVideosPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliSeriesVideosPlaylistSource.$_createMessage)
     ..a<$fixnum.Int64>(1, _omitFieldNames ? '' : 'mid', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
     ..a<$fixnum.Int64>(
@@ -3127,14 +3329,19 @@ class BilibiliSeriesVideosPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliSeriesVideosPlaylistSource() / BilibiliSeriesVideosPlaylistSource.new instead')
   static BilibiliSeriesVideosPlaylistSource create() =>
       BilibiliSeriesVideosPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliSeriesVideosPlaylistSource._();
   @$core.override
-  BilibiliSeriesVideosPlaylistSource createEmptyInstance() => create();
+  BilibiliSeriesVideosPlaylistSource createEmptyInstance() =>
+      BilibiliSeriesVideosPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static BilibiliSeriesVideosPlaylistSource getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<BilibiliSeriesVideosPlaylistSource>(
-          create);
+          BilibiliSeriesVideosPlaylistSource.$_createMessage);
   static BilibiliSeriesVideosPlaylistSource? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3157,23 +3364,24 @@ class BilibiliSeriesVideosPlaylistSource extends $pb.GeneratedMessage {
 }
 
 class BilibiliWatchLaterPlaylistSource extends $pb.GeneratedMessage {
-  factory BilibiliWatchLaterPlaylistSource() => create();
+  factory BilibiliWatchLaterPlaylistSource() =>
+      BilibiliWatchLaterPlaylistSource._();
 
   BilibiliWatchLaterPlaylistSource._();
 
   factory BilibiliWatchLaterPlaylistSource.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliWatchLaterPlaylistSource()..mergeFromBuffer(data, registry);
   factory BilibiliWatchLaterPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliWatchLaterPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliWatchLaterPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliWatchLaterPlaylistSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -3189,14 +3397,19 @@ class BilibiliWatchLaterPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliWatchLaterPlaylistSource() / BilibiliWatchLaterPlaylistSource.new instead')
   static BilibiliWatchLaterPlaylistSource create() =>
       BilibiliWatchLaterPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliWatchLaterPlaylistSource._();
   @$core.override
-  BilibiliWatchLaterPlaylistSource createEmptyInstance() => create();
+  BilibiliWatchLaterPlaylistSource createEmptyInstance() =>
+      BilibiliWatchLaterPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static BilibiliWatchLaterPlaylistSource getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<BilibiliWatchLaterPlaylistSource>(
-          create);
+          BilibiliWatchLaterPlaylistSource.$_createMessage);
   static BilibiliWatchLaterPlaylistSource? _defaultInstance;
 }
 
@@ -3204,7 +3417,7 @@ class BilibiliPgcSeasonPlaylistSource extends $pb.GeneratedMessage {
   factory BilibiliPgcSeasonPlaylistSource({
     $fixnum.Int64? seasonId,
   }) {
-    final result = create();
+    final result = BilibiliPgcSeasonPlaylistSource._();
     if (seasonId != null) result.seasonId = seasonId;
     return result;
   }
@@ -3213,16 +3426,16 @@ class BilibiliPgcSeasonPlaylistSource extends $pb.GeneratedMessage {
 
   factory BilibiliPgcSeasonPlaylistSource.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliPgcSeasonPlaylistSource()..mergeFromBuffer(data, registry);
   factory BilibiliPgcSeasonPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliPgcSeasonPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliPgcSeasonPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliPgcSeasonPlaylistSource.$_createMessage)
     ..a<$fixnum.Int64>(
         1, _omitFieldNames ? '' : 'seasonId', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
@@ -3241,14 +3454,19 @@ class BilibiliPgcSeasonPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliPgcSeasonPlaylistSource() / BilibiliPgcSeasonPlaylistSource.new instead')
   static BilibiliPgcSeasonPlaylistSource create() =>
       BilibiliPgcSeasonPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliPgcSeasonPlaylistSource._();
   @$core.override
-  BilibiliPgcSeasonPlaylistSource createEmptyInstance() => create();
+  BilibiliPgcSeasonPlaylistSource createEmptyInstance() =>
+      BilibiliPgcSeasonPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static BilibiliPgcSeasonPlaylistSource getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<BilibiliPgcSeasonPlaylistSource>(
-          create);
+          BilibiliPgcSeasonPlaylistSource.$_createMessage);
   static BilibiliPgcSeasonPlaylistSource? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3262,23 +3480,25 @@ class BilibiliPgcSeasonPlaylistSource extends $pb.GeneratedMessage {
 }
 
 class BilibiliLiveRecommendedPlaylistSource extends $pb.GeneratedMessage {
-  factory BilibiliLiveRecommendedPlaylistSource() => create();
+  factory BilibiliLiveRecommendedPlaylistSource() =>
+      BilibiliLiveRecommendedPlaylistSource._();
 
   BilibiliLiveRecommendedPlaylistSource._();
 
   factory BilibiliLiveRecommendedPlaylistSource.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliLiveRecommendedPlaylistSource()..mergeFromBuffer(data, registry);
   factory BilibiliLiveRecommendedPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliLiveRecommendedPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliLiveRecommendedPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance:
+          BilibiliLiveRecommendedPlaylistSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -3294,35 +3514,42 @@ class BilibiliLiveRecommendedPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliLiveRecommendedPlaylistSource() / BilibiliLiveRecommendedPlaylistSource.new instead')
   static BilibiliLiveRecommendedPlaylistSource create() =>
       BilibiliLiveRecommendedPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliLiveRecommendedPlaylistSource._();
   @$core.override
-  BilibiliLiveRecommendedPlaylistSource createEmptyInstance() => create();
+  BilibiliLiveRecommendedPlaylistSource createEmptyInstance() =>
+      BilibiliLiveRecommendedPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static BilibiliLiveRecommendedPlaylistSource getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          BilibiliLiveRecommendedPlaylistSource>(create);
+              BilibiliLiveRecommendedPlaylistSource>(
+          BilibiliLiveRecommendedPlaylistSource.$_createMessage);
   static BilibiliLiveRecommendedPlaylistSource? _defaultInstance;
 }
 
 class BilibiliLiveFollowedPlaylistSource extends $pb.GeneratedMessage {
-  factory BilibiliLiveFollowedPlaylistSource() => create();
+  factory BilibiliLiveFollowedPlaylistSource() =>
+      BilibiliLiveFollowedPlaylistSource._();
 
   BilibiliLiveFollowedPlaylistSource._();
 
   factory BilibiliLiveFollowedPlaylistSource.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliLiveFollowedPlaylistSource()..mergeFromBuffer(data, registry);
   factory BilibiliLiveFollowedPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliLiveFollowedPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliLiveFollowedPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliLiveFollowedPlaylistSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -3338,14 +3565,19 @@ class BilibiliLiveFollowedPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliLiveFollowedPlaylistSource() / BilibiliLiveFollowedPlaylistSource.new instead')
   static BilibiliLiveFollowedPlaylistSource create() =>
       BilibiliLiveFollowedPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliLiveFollowedPlaylistSource._();
   @$core.override
-  BilibiliLiveFollowedPlaylistSource createEmptyInstance() => create();
+  BilibiliLiveFollowedPlaylistSource createEmptyInstance() =>
+      BilibiliLiveFollowedPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static BilibiliLiveFollowedPlaylistSource getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<BilibiliLiveFollowedPlaylistSource>(
-          create);
+          BilibiliLiveFollowedPlaylistSource.$_createMessage);
   static BilibiliLiveFollowedPlaylistSource? _defaultInstance;
 }
 
@@ -3354,7 +3586,7 @@ class BilibiliLiveAreaPlaylistSource extends $pb.GeneratedMessage {
     $fixnum.Int64? parentAreaId,
     $fixnum.Int64? areaId,
   }) {
-    final result = create();
+    final result = BilibiliLiveAreaPlaylistSource._();
     if (parentAreaId != null) result.parentAreaId = parentAreaId;
     if (areaId != null) result.areaId = areaId;
     return result;
@@ -3364,16 +3596,16 @@ class BilibiliLiveAreaPlaylistSource extends $pb.GeneratedMessage {
 
   factory BilibiliLiveAreaPlaylistSource.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliLiveAreaPlaylistSource()..mergeFromBuffer(data, registry);
   factory BilibiliLiveAreaPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliLiveAreaPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliLiveAreaPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliLiveAreaPlaylistSource.$_createMessage)
     ..a<$fixnum.Int64>(
         1, _omitFieldNames ? '' : 'parentAreaId', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
@@ -3394,13 +3626,19 @@ class BilibiliLiveAreaPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliLiveAreaPlaylistSource() / BilibiliLiveAreaPlaylistSource.new instead')
   static BilibiliLiveAreaPlaylistSource create() =>
       BilibiliLiveAreaPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliLiveAreaPlaylistSource._();
   @$core.override
-  BilibiliLiveAreaPlaylistSource createEmptyInstance() => create();
+  BilibiliLiveAreaPlaylistSource createEmptyInstance() =>
+      BilibiliLiveAreaPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static BilibiliLiveAreaPlaylistSource getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BilibiliLiveAreaPlaylistSource>(create);
+      $pb.GeneratedMessage.$_defaultFor<BilibiliLiveAreaPlaylistSource>(
+          BilibiliLiveAreaPlaylistSource.$_createMessage);
   static BilibiliLiveAreaPlaylistSource? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3426,7 +3664,7 @@ class BilibiliHistoryPlaylistSource extends $pb.GeneratedMessage {
   factory BilibiliHistoryPlaylistSource({
     BilibiliHistoryType? type,
   }) {
-    final result = create();
+    final result = BilibiliHistoryPlaylistSource._();
     if (type != null) result.type = type;
     return result;
   }
@@ -3435,16 +3673,16 @@ class BilibiliHistoryPlaylistSource extends $pb.GeneratedMessage {
 
   factory BilibiliHistoryPlaylistSource.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliHistoryPlaylistSource()..mergeFromBuffer(data, registry);
   factory BilibiliHistoryPlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliHistoryPlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliHistoryPlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliHistoryPlaylistSource.$_createMessage)
     ..aE<BilibiliHistoryType>(1, _omitFieldNames ? '' : 'type',
         enumValues: BilibiliHistoryType.values)
     ..hasRequiredFields = false;
@@ -3462,13 +3700,19 @@ class BilibiliHistoryPlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliHistoryPlaylistSource() / BilibiliHistoryPlaylistSource.new instead')
   static BilibiliHistoryPlaylistSource create() =>
       BilibiliHistoryPlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliHistoryPlaylistSource._();
   @$core.override
-  BilibiliHistoryPlaylistSource createEmptyInstance() => create();
+  BilibiliHistoryPlaylistSource createEmptyInstance() =>
+      BilibiliHistoryPlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static BilibiliHistoryPlaylistSource getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BilibiliHistoryPlaylistSource>(create);
+      $pb.GeneratedMessage.$_defaultFor<BilibiliHistoryPlaylistSource>(
+          BilibiliHistoryPlaylistSource.$_createMessage);
   static BilibiliHistoryPlaylistSource? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3487,7 +3731,7 @@ class BilibiliPgcTimelinePlaylistSource extends $pb.GeneratedMessage {
     $core.int? beforeDays,
     $core.int? afterDays,
   }) {
-    final result = create();
+    final result = BilibiliPgcTimelinePlaylistSource._();
     if (type != null) result.type = type;
     if (beforeDays != null) result.beforeDays = beforeDays;
     if (afterDays != null) result.afterDays = afterDays;
@@ -3499,16 +3743,16 @@ class BilibiliPgcTimelinePlaylistSource extends $pb.GeneratedMessage {
   factory BilibiliPgcTimelinePlaylistSource.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliPgcTimelinePlaylistSource()..mergeFromBuffer(data, registry);
   factory BilibiliPgcTimelinePlaylistSource.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliPgcTimelinePlaylistSource()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliPgcTimelinePlaylistSource',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliPgcTimelinePlaylistSource.$_createMessage)
     ..aE<BilibiliPgcTimelineType>(1, _omitFieldNames ? '' : 'type',
         enumValues: BilibiliPgcTimelineType.values)
     ..aI(2, _omitFieldNames ? '' : 'beforeDays', fieldType: $pb.PbFieldType.OU3)
@@ -3528,14 +3772,19 @@ class BilibiliPgcTimelinePlaylistSource extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliPgcTimelinePlaylistSource() / BilibiliPgcTimelinePlaylistSource.new instead')
   static BilibiliPgcTimelinePlaylistSource create() =>
       BilibiliPgcTimelinePlaylistSource._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliPgcTimelinePlaylistSource._();
   @$core.override
-  BilibiliPgcTimelinePlaylistSource createEmptyInstance() => create();
+  BilibiliPgcTimelinePlaylistSource createEmptyInstance() =>
+      BilibiliPgcTimelinePlaylistSource._();
   @$core.pragma('dart2js:noInline')
   static BilibiliPgcTimelinePlaylistSource getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<BilibiliPgcTimelinePlaylistSource>(
-          create);
+          BilibiliPgcTimelinePlaylistSource.$_createMessage);
   static BilibiliPgcTimelinePlaylistSource? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3603,7 +3852,7 @@ class BilibiliPlaylistSourceConfig extends $pb.GeneratedMessage {
     $core.bool? shared,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = BilibiliPlaylistSourceConfig._();
     if (videoParts != null) result.videoParts = videoParts;
     if (popular != null) result.popular = popular;
     if (recommended != null) result.recommended = recommended;
@@ -3627,10 +3876,10 @@ class BilibiliPlaylistSourceConfig extends $pb.GeneratedMessage {
 
   factory BilibiliPlaylistSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory BilibiliPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, BilibiliPlaylistSourceConfig_Source>
       _BilibiliPlaylistSourceConfig_SourceByTag = {
@@ -3654,46 +3903,46 @@ class BilibiliPlaylistSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'BilibiliPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliPlaylistSourceConfig.$_createMessage)
     ..oo(0, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14])
     ..aOM<BilibiliVideoPartsPlaylistSource>(
         1, _omitFieldNames ? '' : 'videoParts',
-        subBuilder: BilibiliVideoPartsPlaylistSource.create)
+        subBuilder: BilibiliVideoPartsPlaylistSource.$_createMessage)
     ..aOM<BilibiliPopularPlaylistSource>(2, _omitFieldNames ? '' : 'popular',
-        subBuilder: BilibiliPopularPlaylistSource.create)
+        subBuilder: BilibiliPopularPlaylistSource.$_createMessage)
     ..aOM<BilibiliRecommendedPlaylistSource>(
         3, _omitFieldNames ? '' : 'recommended',
-        subBuilder: BilibiliRecommendedPlaylistSource.create)
+        subBuilder: BilibiliRecommendedPlaylistSource.$_createMessage)
     ..aOM<BilibiliUpVideosPlaylistSource>(4, _omitFieldNames ? '' : 'upVideos',
-        subBuilder: BilibiliUpVideosPlaylistSource.create)
+        subBuilder: BilibiliUpVideosPlaylistSource.$_createMessage)
     ..aOM<BilibiliFavoriteVideosPlaylistSource>(
         5, _omitFieldNames ? '' : 'favoriteVideos',
-        subBuilder: BilibiliFavoriteVideosPlaylistSource.create)
+        subBuilder: BilibiliFavoriteVideosPlaylistSource.$_createMessage)
     ..aOM<BilibiliCollectionVideosPlaylistSource>(
         6, _omitFieldNames ? '' : 'collectionVideos',
-        subBuilder: BilibiliCollectionVideosPlaylistSource.create)
+        subBuilder: BilibiliCollectionVideosPlaylistSource.$_createMessage)
     ..aOM<BilibiliSeriesVideosPlaylistSource>(
         7, _omitFieldNames ? '' : 'seriesVideos',
-        subBuilder: BilibiliSeriesVideosPlaylistSource.create)
+        subBuilder: BilibiliSeriesVideosPlaylistSource.$_createMessage)
     ..aOM<BilibiliWatchLaterPlaylistSource>(
         8, _omitFieldNames ? '' : 'watchLater',
-        subBuilder: BilibiliWatchLaterPlaylistSource.create)
+        subBuilder: BilibiliWatchLaterPlaylistSource.$_createMessage)
     ..aOM<BilibiliPgcSeasonPlaylistSource>(
         9, _omitFieldNames ? '' : 'pgcSeason',
-        subBuilder: BilibiliPgcSeasonPlaylistSource.create)
+        subBuilder: BilibiliPgcSeasonPlaylistSource.$_createMessage)
     ..aOM<BilibiliLiveRecommendedPlaylistSource>(
         10, _omitFieldNames ? '' : 'liveRecommended',
-        subBuilder: BilibiliLiveRecommendedPlaylistSource.create)
+        subBuilder: BilibiliLiveRecommendedPlaylistSource.$_createMessage)
     ..aOM<BilibiliLiveFollowedPlaylistSource>(
         11, _omitFieldNames ? '' : 'liveFollowed',
-        subBuilder: BilibiliLiveFollowedPlaylistSource.create)
+        subBuilder: BilibiliLiveFollowedPlaylistSource.$_createMessage)
     ..aOM<BilibiliLiveAreaPlaylistSource>(12, _omitFieldNames ? '' : 'liveArea',
-        subBuilder: BilibiliLiveAreaPlaylistSource.create)
+        subBuilder: BilibiliLiveAreaPlaylistSource.$_createMessage)
     ..aOM<BilibiliHistoryPlaylistSource>(13, _omitFieldNames ? '' : 'history',
-        subBuilder: BilibiliHistoryPlaylistSource.create)
+        subBuilder: BilibiliHistoryPlaylistSource.$_createMessage)
     ..aOM<BilibiliPgcTimelinePlaylistSource>(
         14, _omitFieldNames ? '' : 'pgcTimeline',
-        subBuilder: BilibiliPgcTimelinePlaylistSource.create)
+        subBuilder: BilibiliPgcTimelinePlaylistSource.$_createMessage)
     ..aOB(15, _omitFieldNames ? '' : 'shared')
     ..aE<PlaybackProxyMode>(16, _omitFieldNames ? '' : 'proxyMode',
         enumValues: PlaybackProxyMode.values)
@@ -3712,13 +3961,19 @@ class BilibiliPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliPlaylistSourceConfig() / BilibiliPlaylistSourceConfig.new instead')
   static BilibiliPlaylistSourceConfig create() =>
       BilibiliPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliPlaylistSourceConfig._();
   @$core.override
-  BilibiliPlaylistSourceConfig createEmptyInstance() => create();
+  BilibiliPlaylistSourceConfig createEmptyInstance() =>
+      BilibiliPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static BilibiliPlaylistSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BilibiliPlaylistSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<BilibiliPlaylistSourceConfig>(
+          BilibiliPlaylistSourceConfig.$_createMessage);
   static BilibiliPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -3941,7 +4196,7 @@ class TwitchLiveSourceConfig extends $pb.GeneratedMessage {
     $core.String? channel,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = TwitchLiveSourceConfig._();
     if (channel != null) result.channel = channel;
     if (shared != null) result.shared = shared;
     return result;
@@ -3951,16 +4206,16 @@ class TwitchLiveSourceConfig extends $pb.GeneratedMessage {
 
   factory TwitchLiveSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TwitchLiveSourceConfig()..mergeFromBuffer(data, registry);
   factory TwitchLiveSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TwitchLiveSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TwitchLiveSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: TwitchLiveSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'channel')
     ..aOB(2, _omitFieldNames ? '' : 'shared')
     ..hasRequiredFields = false;
@@ -3977,12 +4232,16 @@ class TwitchLiveSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TwitchLiveSourceConfig() / TwitchLiveSourceConfig.new instead')
   static TwitchLiveSourceConfig create() => TwitchLiveSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => TwitchLiveSourceConfig._();
   @$core.override
-  TwitchLiveSourceConfig createEmptyInstance() => create();
+  TwitchLiveSourceConfig createEmptyInstance() => TwitchLiveSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static TwitchLiveSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TwitchLiveSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<TwitchLiveSourceConfig>(
+          TwitchLiveSourceConfig.$_createMessage);
   static TwitchLiveSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -4009,7 +4268,7 @@ class TwitchVideoSourceConfig extends $pb.GeneratedMessage {
     $core.String? videoId,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = TwitchVideoSourceConfig._();
     if (videoId != null) result.videoId = videoId;
     if (shared != null) result.shared = shared;
     return result;
@@ -4019,16 +4278,16 @@ class TwitchVideoSourceConfig extends $pb.GeneratedMessage {
 
   factory TwitchVideoSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TwitchVideoSourceConfig()..mergeFromBuffer(data, registry);
   factory TwitchVideoSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TwitchVideoSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TwitchVideoSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: TwitchVideoSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'videoId')
     ..aOB(2, _omitFieldNames ? '' : 'shared')
     ..hasRequiredFields = false;
@@ -4045,12 +4304,16 @@ class TwitchVideoSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TwitchVideoSourceConfig() / TwitchVideoSourceConfig.new instead')
   static TwitchVideoSourceConfig create() => TwitchVideoSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => TwitchVideoSourceConfig._();
   @$core.override
-  TwitchVideoSourceConfig createEmptyInstance() => create();
+  TwitchVideoSourceConfig createEmptyInstance() => TwitchVideoSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static TwitchVideoSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TwitchVideoSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<TwitchVideoSourceConfig>(
+          TwitchVideoSourceConfig.$_createMessage);
   static TwitchVideoSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -4077,7 +4340,7 @@ class TwitchClipSourceConfig extends $pb.GeneratedMessage {
     $core.String? slug,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = TwitchClipSourceConfig._();
     if (slug != null) result.slug = slug;
     if (shared != null) result.shared = shared;
     return result;
@@ -4087,16 +4350,16 @@ class TwitchClipSourceConfig extends $pb.GeneratedMessage {
 
   factory TwitchClipSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TwitchClipSourceConfig()..mergeFromBuffer(data, registry);
   factory TwitchClipSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TwitchClipSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TwitchClipSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: TwitchClipSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'slug')
     ..aOB(2, _omitFieldNames ? '' : 'shared')
     ..hasRequiredFields = false;
@@ -4113,12 +4376,16 @@ class TwitchClipSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TwitchClipSourceConfig() / TwitchClipSourceConfig.new instead')
   static TwitchClipSourceConfig create() => TwitchClipSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => TwitchClipSourceConfig._();
   @$core.override
-  TwitchClipSourceConfig createEmptyInstance() => create();
+  TwitchClipSourceConfig createEmptyInstance() => TwitchClipSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static TwitchClipSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TwitchClipSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<TwitchClipSourceConfig>(
+          TwitchClipSourceConfig.$_createMessage);
   static TwitchClipSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -4148,7 +4415,7 @@ class TwitchMediaSourceConfig extends $pb.GeneratedMessage {
     TwitchVideoSourceConfig? video,
     TwitchClipSourceConfig? clip,
   }) {
-    final result = create();
+    final result = TwitchMediaSourceConfig._();
     if (live != null) result.live = live;
     if (video != null) result.video = video;
     if (clip != null) result.clip = clip;
@@ -4159,10 +4426,10 @@ class TwitchMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory TwitchMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TwitchMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory TwitchMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TwitchMediaSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, TwitchMediaSourceConfig_Source>
       _TwitchMediaSourceConfig_SourceByTag = {
@@ -4175,14 +4442,14 @@ class TwitchMediaSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'TwitchMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: TwitchMediaSourceConfig.$_createMessage)
     ..oo(0, [1, 2, 3])
     ..aOM<TwitchLiveSourceConfig>(1, _omitFieldNames ? '' : 'live',
-        subBuilder: TwitchLiveSourceConfig.create)
+        subBuilder: TwitchLiveSourceConfig.$_createMessage)
     ..aOM<TwitchVideoSourceConfig>(2, _omitFieldNames ? '' : 'video',
-        subBuilder: TwitchVideoSourceConfig.create)
+        subBuilder: TwitchVideoSourceConfig.$_createMessage)
     ..aOM<TwitchClipSourceConfig>(3, _omitFieldNames ? '' : 'clip',
-        subBuilder: TwitchClipSourceConfig.create)
+        subBuilder: TwitchClipSourceConfig.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -4197,12 +4464,16 @@ class TwitchMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TwitchMediaSourceConfig() / TwitchMediaSourceConfig.new instead')
   static TwitchMediaSourceConfig create() => TwitchMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => TwitchMediaSourceConfig._();
   @$core.override
-  TwitchMediaSourceConfig createEmptyInstance() => create();
+  TwitchMediaSourceConfig createEmptyInstance() => TwitchMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static TwitchMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TwitchMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<TwitchMediaSourceConfig>(
+          TwitchMediaSourceConfig.$_createMessage);
   static TwitchMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -4254,7 +4525,7 @@ class TwitchPlaylistSourceConfig_Channel extends $pb.GeneratedMessage {
     $core.String? channel,
     TwitchPlaylistContent? content,
   }) {
-    final result = create();
+    final result = TwitchPlaylistSourceConfig_Channel._();
     if (channel != null) result.channel = channel;
     if (content != null) result.content = content;
     return result;
@@ -4265,16 +4536,16 @@ class TwitchPlaylistSourceConfig_Channel extends $pb.GeneratedMessage {
   factory TwitchPlaylistSourceConfig_Channel.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TwitchPlaylistSourceConfig_Channel()..mergeFromBuffer(data, registry);
   factory TwitchPlaylistSourceConfig_Channel.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TwitchPlaylistSourceConfig_Channel()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TwitchPlaylistSourceConfig.Channel',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: TwitchPlaylistSourceConfig_Channel.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'channel')
     ..aE<TwitchPlaylistContent>(2, _omitFieldNames ? '' : 'content',
         enumValues: TwitchPlaylistContent.values)
@@ -4293,14 +4564,19 @@ class TwitchPlaylistSourceConfig_Channel extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TwitchPlaylistSourceConfig_Channel() / TwitchPlaylistSourceConfig_Channel.new instead')
   static TwitchPlaylistSourceConfig_Channel create() =>
       TwitchPlaylistSourceConfig_Channel._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      TwitchPlaylistSourceConfig_Channel._();
   @$core.override
-  TwitchPlaylistSourceConfig_Channel createEmptyInstance() => create();
+  TwitchPlaylistSourceConfig_Channel createEmptyInstance() =>
+      TwitchPlaylistSourceConfig_Channel._();
   @$core.pragma('dart2js:noInline')
   static TwitchPlaylistSourceConfig_Channel getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<TwitchPlaylistSourceConfig_Channel>(
-          create);
+          TwitchPlaylistSourceConfig_Channel.$_createMessage);
   static TwitchPlaylistSourceConfig_Channel? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -4323,23 +4599,26 @@ class TwitchPlaylistSourceConfig_Channel extends $pb.GeneratedMessage {
 }
 
 class TwitchPlaylistSourceConfig_FollowedLive extends $pb.GeneratedMessage {
-  factory TwitchPlaylistSourceConfig_FollowedLive() => create();
+  factory TwitchPlaylistSourceConfig_FollowedLive() =>
+      TwitchPlaylistSourceConfig_FollowedLive._();
 
   TwitchPlaylistSourceConfig_FollowedLive._();
 
   factory TwitchPlaylistSourceConfig_FollowedLive.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TwitchPlaylistSourceConfig_FollowedLive()
+        ..mergeFromBuffer(data, registry);
   factory TwitchPlaylistSourceConfig_FollowedLive.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TwitchPlaylistSourceConfig_FollowedLive()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TwitchPlaylistSourceConfig.FollowedLive',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance:
+          TwitchPlaylistSourceConfig_FollowedLive.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -4355,14 +4634,20 @@ class TwitchPlaylistSourceConfig_FollowedLive extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TwitchPlaylistSourceConfig_FollowedLive() / TwitchPlaylistSourceConfig_FollowedLive.new instead')
   static TwitchPlaylistSourceConfig_FollowedLive create() =>
       TwitchPlaylistSourceConfig_FollowedLive._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      TwitchPlaylistSourceConfig_FollowedLive._();
   @$core.override
-  TwitchPlaylistSourceConfig_FollowedLive createEmptyInstance() => create();
+  TwitchPlaylistSourceConfig_FollowedLive createEmptyInstance() =>
+      TwitchPlaylistSourceConfig_FollowedLive._();
   @$core.pragma('dart2js:noInline')
   static TwitchPlaylistSourceConfig_FollowedLive getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          TwitchPlaylistSourceConfig_FollowedLive>(create);
+              TwitchPlaylistSourceConfig_FollowedLive>(
+          TwitchPlaylistSourceConfig_FollowedLive.$_createMessage);
   static TwitchPlaylistSourceConfig_FollowedLive? _defaultInstance;
 }
 
@@ -4371,7 +4656,7 @@ class TwitchPlaylistSourceConfig_CategoryLive extends $pb.GeneratedMessage {
     $core.String? categoryId,
     $core.String? categoryName,
   }) {
-    final result = create();
+    final result = TwitchPlaylistSourceConfig_CategoryLive._();
     if (categoryId != null) result.categoryId = categoryId;
     if (categoryName != null) result.categoryName = categoryName;
     return result;
@@ -4382,16 +4667,18 @@ class TwitchPlaylistSourceConfig_CategoryLive extends $pb.GeneratedMessage {
   factory TwitchPlaylistSourceConfig_CategoryLive.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TwitchPlaylistSourceConfig_CategoryLive()
+        ..mergeFromBuffer(data, registry);
   factory TwitchPlaylistSourceConfig_CategoryLive.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TwitchPlaylistSourceConfig_CategoryLive()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TwitchPlaylistSourceConfig.CategoryLive',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance:
+          TwitchPlaylistSourceConfig_CategoryLive.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'categoryId')
     ..aOS(2, _omitFieldNames ? '' : 'categoryName')
     ..hasRequiredFields = false;
@@ -4409,14 +4696,20 @@ class TwitchPlaylistSourceConfig_CategoryLive extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TwitchPlaylistSourceConfig_CategoryLive() / TwitchPlaylistSourceConfig_CategoryLive.new instead')
   static TwitchPlaylistSourceConfig_CategoryLive create() =>
       TwitchPlaylistSourceConfig_CategoryLive._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      TwitchPlaylistSourceConfig_CategoryLive._();
   @$core.override
-  TwitchPlaylistSourceConfig_CategoryLive createEmptyInstance() => create();
+  TwitchPlaylistSourceConfig_CategoryLive createEmptyInstance() =>
+      TwitchPlaylistSourceConfig_CategoryLive._();
   @$core.pragma('dart2js:noInline')
   static TwitchPlaylistSourceConfig_CategoryLive getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          TwitchPlaylistSourceConfig_CategoryLive>(create);
+              TwitchPlaylistSourceConfig_CategoryLive>(
+          TwitchPlaylistSourceConfig_CategoryLive.$_createMessage);
   static TwitchPlaylistSourceConfig_CategoryLive? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -4442,7 +4735,7 @@ class TwitchPlaylistSourceConfig_SearchLive extends $pb.GeneratedMessage {
   factory TwitchPlaylistSourceConfig_SearchLive({
     $core.String? query,
   }) {
-    final result = create();
+    final result = TwitchPlaylistSourceConfig_SearchLive._();
     if (query != null) result.query = query;
     return result;
   }
@@ -4452,16 +4745,17 @@ class TwitchPlaylistSourceConfig_SearchLive extends $pb.GeneratedMessage {
   factory TwitchPlaylistSourceConfig_SearchLive.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TwitchPlaylistSourceConfig_SearchLive()..mergeFromBuffer(data, registry);
   factory TwitchPlaylistSourceConfig_SearchLive.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TwitchPlaylistSourceConfig_SearchLive()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TwitchPlaylistSourceConfig.SearchLive',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance:
+          TwitchPlaylistSourceConfig_SearchLive.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'query')
     ..hasRequiredFields = false;
 
@@ -4478,14 +4772,20 @@ class TwitchPlaylistSourceConfig_SearchLive extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TwitchPlaylistSourceConfig_SearchLive() / TwitchPlaylistSourceConfig_SearchLive.new instead')
   static TwitchPlaylistSourceConfig_SearchLive create() =>
       TwitchPlaylistSourceConfig_SearchLive._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      TwitchPlaylistSourceConfig_SearchLive._();
   @$core.override
-  TwitchPlaylistSourceConfig_SearchLive createEmptyInstance() => create();
+  TwitchPlaylistSourceConfig_SearchLive createEmptyInstance() =>
+      TwitchPlaylistSourceConfig_SearchLive._();
   @$core.pragma('dart2js:noInline')
   static TwitchPlaylistSourceConfig_SearchLive getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          TwitchPlaylistSourceConfig_SearchLive>(create);
+              TwitchPlaylistSourceConfig_SearchLive>(
+          TwitchPlaylistSourceConfig_SearchLive.$_createMessage);
   static TwitchPlaylistSourceConfig_SearchLive? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -4514,7 +4814,7 @@ class TwitchPlaylistSourceConfig extends $pb.GeneratedMessage {
     TwitchPlaylistSourceConfig_CategoryLive? categoryLive,
     TwitchPlaylistSourceConfig_SearchLive? searchLive,
   }) {
-    final result = create();
+    final result = TwitchPlaylistSourceConfig._();
     if (shared != null) result.shared = shared;
     if (channel != null) result.channel = channel;
     if (followedLive != null) result.followedLive = followedLive;
@@ -4527,10 +4827,10 @@ class TwitchPlaylistSourceConfig extends $pb.GeneratedMessage {
 
   factory TwitchPlaylistSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TwitchPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory TwitchPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TwitchPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, TwitchPlaylistSourceConfig_Source>
       _TwitchPlaylistSourceConfig_SourceByTag = {
@@ -4544,21 +4844,21 @@ class TwitchPlaylistSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'TwitchPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: TwitchPlaylistSourceConfig.$_createMessage)
     ..oo(0, [2, 3, 4, 5])
     ..aOB(1, _omitFieldNames ? '' : 'shared')
     ..aOM<TwitchPlaylistSourceConfig_Channel>(
         2, _omitFieldNames ? '' : 'channel',
-        subBuilder: TwitchPlaylistSourceConfig_Channel.create)
+        subBuilder: TwitchPlaylistSourceConfig_Channel.$_createMessage)
     ..aOM<TwitchPlaylistSourceConfig_FollowedLive>(
         3, _omitFieldNames ? '' : 'followedLive',
-        subBuilder: TwitchPlaylistSourceConfig_FollowedLive.create)
+        subBuilder: TwitchPlaylistSourceConfig_FollowedLive.$_createMessage)
     ..aOM<TwitchPlaylistSourceConfig_CategoryLive>(
         4, _omitFieldNames ? '' : 'categoryLive',
-        subBuilder: TwitchPlaylistSourceConfig_CategoryLive.create)
+        subBuilder: TwitchPlaylistSourceConfig_CategoryLive.$_createMessage)
     ..aOM<TwitchPlaylistSourceConfig_SearchLive>(
         5, _omitFieldNames ? '' : 'searchLive',
-        subBuilder: TwitchPlaylistSourceConfig_SearchLive.create)
+        subBuilder: TwitchPlaylistSourceConfig_SearchLive.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -4574,12 +4874,18 @@ class TwitchPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TwitchPlaylistSourceConfig() / TwitchPlaylistSourceConfig.new instead')
   static TwitchPlaylistSourceConfig create() => TwitchPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      TwitchPlaylistSourceConfig._();
   @$core.override
-  TwitchPlaylistSourceConfig createEmptyInstance() => create();
+  TwitchPlaylistSourceConfig createEmptyInstance() =>
+      TwitchPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static TwitchPlaylistSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TwitchPlaylistSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<TwitchPlaylistSourceConfig>(
+          TwitchPlaylistSourceConfig.$_createMessage);
   static TwitchPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(2)
@@ -4656,7 +4962,7 @@ class YoutubeMediaSourceConfig extends $pb.GeneratedMessage {
     $core.String? videoId,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = YoutubeMediaSourceConfig._();
     if (videoId != null) result.videoId = videoId;
     if (shared != null) result.shared = shared;
     return result;
@@ -4666,16 +4972,16 @@ class YoutubeMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory YoutubeMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      YoutubeMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory YoutubeMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      YoutubeMediaSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'YoutubeMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: YoutubeMediaSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'videoId')
     ..aOB(2, _omitFieldNames ? '' : 'shared')
     ..hasRequiredFields = false;
@@ -4692,12 +4998,17 @@ class YoutubeMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use YoutubeMediaSourceConfig() / YoutubeMediaSourceConfig.new instead')
   static YoutubeMediaSourceConfig create() => YoutubeMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => YoutubeMediaSourceConfig._();
   @$core.override
-  YoutubeMediaSourceConfig createEmptyInstance() => create();
+  YoutubeMediaSourceConfig createEmptyInstance() =>
+      YoutubeMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static YoutubeMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<YoutubeMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<YoutubeMediaSourceConfig>(
+          YoutubeMediaSourceConfig.$_createMessage);
   static YoutubeMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -4723,7 +5034,7 @@ class YoutubePlaylistSourceConfig_Playlist extends $pb.GeneratedMessage {
   factory YoutubePlaylistSourceConfig_Playlist({
     $core.String? playlistId,
   }) {
-    final result = create();
+    final result = YoutubePlaylistSourceConfig_Playlist._();
     if (playlistId != null) result.playlistId = playlistId;
     return result;
   }
@@ -4733,16 +5044,16 @@ class YoutubePlaylistSourceConfig_Playlist extends $pb.GeneratedMessage {
   factory YoutubePlaylistSourceConfig_Playlist.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      YoutubePlaylistSourceConfig_Playlist()..mergeFromBuffer(data, registry);
   factory YoutubePlaylistSourceConfig_Playlist.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      YoutubePlaylistSourceConfig_Playlist()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'YoutubePlaylistSourceConfig.Playlist',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: YoutubePlaylistSourceConfig_Playlist.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'playlistId')
     ..hasRequiredFields = false;
 
@@ -4759,14 +5070,20 @@ class YoutubePlaylistSourceConfig_Playlist extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use YoutubePlaylistSourceConfig_Playlist() / YoutubePlaylistSourceConfig_Playlist.new instead')
   static YoutubePlaylistSourceConfig_Playlist create() =>
       YoutubePlaylistSourceConfig_Playlist._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      YoutubePlaylistSourceConfig_Playlist._();
   @$core.override
-  YoutubePlaylistSourceConfig_Playlist createEmptyInstance() => create();
+  YoutubePlaylistSourceConfig_Playlist createEmptyInstance() =>
+      YoutubePlaylistSourceConfig_Playlist._();
   @$core.pragma('dart2js:noInline')
   static YoutubePlaylistSourceConfig_Playlist getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          YoutubePlaylistSourceConfig_Playlist>(create);
+              YoutubePlaylistSourceConfig_Playlist>(
+          YoutubePlaylistSourceConfig_Playlist.$_createMessage);
   static YoutubePlaylistSourceConfig_Playlist? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -4784,7 +5101,7 @@ class YoutubePlaylistSourceConfig_Channel extends $pb.GeneratedMessage {
     $core.String? channelId,
     YoutubeChannelContent? content,
   }) {
-    final result = create();
+    final result = YoutubePlaylistSourceConfig_Channel._();
     if (channelId != null) result.channelId = channelId;
     if (content != null) result.content = content;
     return result;
@@ -4795,16 +5112,16 @@ class YoutubePlaylistSourceConfig_Channel extends $pb.GeneratedMessage {
   factory YoutubePlaylistSourceConfig_Channel.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      YoutubePlaylistSourceConfig_Channel()..mergeFromBuffer(data, registry);
   factory YoutubePlaylistSourceConfig_Channel.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      YoutubePlaylistSourceConfig_Channel()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'YoutubePlaylistSourceConfig.Channel',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: YoutubePlaylistSourceConfig_Channel.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'channelId')
     ..aE<YoutubeChannelContent>(2, _omitFieldNames ? '' : 'content',
         enumValues: YoutubeChannelContent.values)
@@ -4823,14 +5140,20 @@ class YoutubePlaylistSourceConfig_Channel extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use YoutubePlaylistSourceConfig_Channel() / YoutubePlaylistSourceConfig_Channel.new instead')
   static YoutubePlaylistSourceConfig_Channel create() =>
       YoutubePlaylistSourceConfig_Channel._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      YoutubePlaylistSourceConfig_Channel._();
   @$core.override
-  YoutubePlaylistSourceConfig_Channel createEmptyInstance() => create();
+  YoutubePlaylistSourceConfig_Channel createEmptyInstance() =>
+      YoutubePlaylistSourceConfig_Channel._();
   @$core.pragma('dart2js:noInline')
   static YoutubePlaylistSourceConfig_Channel getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          YoutubePlaylistSourceConfig_Channel>(create);
+              YoutubePlaylistSourceConfig_Channel>(
+          YoutubePlaylistSourceConfig_Channel.$_createMessage);
   static YoutubePlaylistSourceConfig_Channel? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -4856,7 +5179,7 @@ class YoutubePlaylistSourceConfig_Search extends $pb.GeneratedMessage {
   factory YoutubePlaylistSourceConfig_Search({
     $core.String? query,
   }) {
-    final result = create();
+    final result = YoutubePlaylistSourceConfig_Search._();
     if (query != null) result.query = query;
     return result;
   }
@@ -4866,16 +5189,16 @@ class YoutubePlaylistSourceConfig_Search extends $pb.GeneratedMessage {
   factory YoutubePlaylistSourceConfig_Search.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      YoutubePlaylistSourceConfig_Search()..mergeFromBuffer(data, registry);
   factory YoutubePlaylistSourceConfig_Search.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      YoutubePlaylistSourceConfig_Search()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'YoutubePlaylistSourceConfig.Search',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: YoutubePlaylistSourceConfig_Search.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'query')
     ..hasRequiredFields = false;
 
@@ -4892,14 +5215,19 @@ class YoutubePlaylistSourceConfig_Search extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use YoutubePlaylistSourceConfig_Search() / YoutubePlaylistSourceConfig_Search.new instead')
   static YoutubePlaylistSourceConfig_Search create() =>
       YoutubePlaylistSourceConfig_Search._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      YoutubePlaylistSourceConfig_Search._();
   @$core.override
-  YoutubePlaylistSourceConfig_Search createEmptyInstance() => create();
+  YoutubePlaylistSourceConfig_Search createEmptyInstance() =>
+      YoutubePlaylistSourceConfig_Search._();
   @$core.pragma('dart2js:noInline')
   static YoutubePlaylistSourceConfig_Search getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<YoutubePlaylistSourceConfig_Search>(
-          create);
+          YoutubePlaylistSourceConfig_Search.$_createMessage);
   static YoutubePlaylistSourceConfig_Search? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -4913,23 +5241,27 @@ class YoutubePlaylistSourceConfig_Search extends $pb.GeneratedMessage {
 }
 
 class YoutubePlaylistSourceConfig_Subscriptions extends $pb.GeneratedMessage {
-  factory YoutubePlaylistSourceConfig_Subscriptions() => create();
+  factory YoutubePlaylistSourceConfig_Subscriptions() =>
+      YoutubePlaylistSourceConfig_Subscriptions._();
 
   YoutubePlaylistSourceConfig_Subscriptions._();
 
   factory YoutubePlaylistSourceConfig_Subscriptions.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      YoutubePlaylistSourceConfig_Subscriptions()
+        ..mergeFromBuffer(data, registry);
   factory YoutubePlaylistSourceConfig_Subscriptions.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      YoutubePlaylistSourceConfig_Subscriptions()
+        ..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'YoutubePlaylistSourceConfig.Subscriptions',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance:
+          YoutubePlaylistSourceConfig_Subscriptions.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -4945,35 +5277,44 @@ class YoutubePlaylistSourceConfig_Subscriptions extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use YoutubePlaylistSourceConfig_Subscriptions() / YoutubePlaylistSourceConfig_Subscriptions.new instead')
   static YoutubePlaylistSourceConfig_Subscriptions create() =>
       YoutubePlaylistSourceConfig_Subscriptions._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      YoutubePlaylistSourceConfig_Subscriptions._();
   @$core.override
-  YoutubePlaylistSourceConfig_Subscriptions createEmptyInstance() => create();
+  YoutubePlaylistSourceConfig_Subscriptions createEmptyInstance() =>
+      YoutubePlaylistSourceConfig_Subscriptions._();
   @$core.pragma('dart2js:noInline')
   static YoutubePlaylistSourceConfig_Subscriptions getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          YoutubePlaylistSourceConfig_Subscriptions>(create);
+              YoutubePlaylistSourceConfig_Subscriptions>(
+          YoutubePlaylistSourceConfig_Subscriptions.$_createMessage);
   static YoutubePlaylistSourceConfig_Subscriptions? _defaultInstance;
 }
 
 class YoutubePlaylistSourceConfig_LikedVideos extends $pb.GeneratedMessage {
-  factory YoutubePlaylistSourceConfig_LikedVideos() => create();
+  factory YoutubePlaylistSourceConfig_LikedVideos() =>
+      YoutubePlaylistSourceConfig_LikedVideos._();
 
   YoutubePlaylistSourceConfig_LikedVideos._();
 
   factory YoutubePlaylistSourceConfig_LikedVideos.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      YoutubePlaylistSourceConfig_LikedVideos()
+        ..mergeFromBuffer(data, registry);
   factory YoutubePlaylistSourceConfig_LikedVideos.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      YoutubePlaylistSourceConfig_LikedVideos()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'YoutubePlaylistSourceConfig.LikedVideos',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance:
+          YoutubePlaylistSourceConfig_LikedVideos.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -4989,35 +5330,43 @@ class YoutubePlaylistSourceConfig_LikedVideos extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use YoutubePlaylistSourceConfig_LikedVideos() / YoutubePlaylistSourceConfig_LikedVideos.new instead')
   static YoutubePlaylistSourceConfig_LikedVideos create() =>
       YoutubePlaylistSourceConfig_LikedVideos._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      YoutubePlaylistSourceConfig_LikedVideos._();
   @$core.override
-  YoutubePlaylistSourceConfig_LikedVideos createEmptyInstance() => create();
+  YoutubePlaylistSourceConfig_LikedVideos createEmptyInstance() =>
+      YoutubePlaylistSourceConfig_LikedVideos._();
   @$core.pragma('dart2js:noInline')
   static YoutubePlaylistSourceConfig_LikedVideos getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          YoutubePlaylistSourceConfig_LikedVideos>(create);
+              YoutubePlaylistSourceConfig_LikedVideos>(
+          YoutubePlaylistSourceConfig_LikedVideos.$_createMessage);
   static YoutubePlaylistSourceConfig_LikedVideos? _defaultInstance;
 }
 
 class YoutubePlaylistSourceConfig_WatchLater extends $pb.GeneratedMessage {
-  factory YoutubePlaylistSourceConfig_WatchLater() => create();
+  factory YoutubePlaylistSourceConfig_WatchLater() =>
+      YoutubePlaylistSourceConfig_WatchLater._();
 
   YoutubePlaylistSourceConfig_WatchLater._();
 
   factory YoutubePlaylistSourceConfig_WatchLater.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      YoutubePlaylistSourceConfig_WatchLater()..mergeFromBuffer(data, registry);
   factory YoutubePlaylistSourceConfig_WatchLater.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      YoutubePlaylistSourceConfig_WatchLater()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'YoutubePlaylistSourceConfig.WatchLater',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance:
+          YoutubePlaylistSourceConfig_WatchLater.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -5033,14 +5382,20 @@ class YoutubePlaylistSourceConfig_WatchLater extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use YoutubePlaylistSourceConfig_WatchLater() / YoutubePlaylistSourceConfig_WatchLater.new instead')
   static YoutubePlaylistSourceConfig_WatchLater create() =>
       YoutubePlaylistSourceConfig_WatchLater._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      YoutubePlaylistSourceConfig_WatchLater._();
   @$core.override
-  YoutubePlaylistSourceConfig_WatchLater createEmptyInstance() => create();
+  YoutubePlaylistSourceConfig_WatchLater createEmptyInstance() =>
+      YoutubePlaylistSourceConfig_WatchLater._();
   @$core.pragma('dart2js:noInline')
   static YoutubePlaylistSourceConfig_WatchLater getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          YoutubePlaylistSourceConfig_WatchLater>(create);
+              YoutubePlaylistSourceConfig_WatchLater>(
+          YoutubePlaylistSourceConfig_WatchLater.$_createMessage);
   static YoutubePlaylistSourceConfig_WatchLater? _defaultInstance;
 }
 
@@ -5064,7 +5419,7 @@ class YoutubePlaylistSourceConfig extends $pb.GeneratedMessage {
     YoutubePlaylistSourceConfig_LikedVideos? likedVideos,
     YoutubePlaylistSourceConfig_WatchLater? watchLater,
   }) {
-    final result = create();
+    final result = YoutubePlaylistSourceConfig._();
     if (shared != null) result.shared = shared;
     if (playlist != null) result.playlist = playlist;
     if (channel != null) result.channel = channel;
@@ -5079,10 +5434,10 @@ class YoutubePlaylistSourceConfig extends $pb.GeneratedMessage {
 
   factory YoutubePlaylistSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      YoutubePlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory YoutubePlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      YoutubePlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, YoutubePlaylistSourceConfig_Source>
       _YoutubePlaylistSourceConfig_SourceByTag = {
@@ -5098,27 +5453,27 @@ class YoutubePlaylistSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'YoutubePlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: YoutubePlaylistSourceConfig.$_createMessage)
     ..oo(0, [2, 3, 4, 5, 6, 7])
     ..aOB(1, _omitFieldNames ? '' : 'shared')
     ..aOM<YoutubePlaylistSourceConfig_Playlist>(
         2, _omitFieldNames ? '' : 'playlist',
-        subBuilder: YoutubePlaylistSourceConfig_Playlist.create)
+        subBuilder: YoutubePlaylistSourceConfig_Playlist.$_createMessage)
     ..aOM<YoutubePlaylistSourceConfig_Channel>(
         3, _omitFieldNames ? '' : 'channel',
-        subBuilder: YoutubePlaylistSourceConfig_Channel.create)
+        subBuilder: YoutubePlaylistSourceConfig_Channel.$_createMessage)
     ..aOM<YoutubePlaylistSourceConfig_Search>(
         4, _omitFieldNames ? '' : 'search',
-        subBuilder: YoutubePlaylistSourceConfig_Search.create)
+        subBuilder: YoutubePlaylistSourceConfig_Search.$_createMessage)
     ..aOM<YoutubePlaylistSourceConfig_Subscriptions>(
         5, _omitFieldNames ? '' : 'subscriptions',
-        subBuilder: YoutubePlaylistSourceConfig_Subscriptions.create)
+        subBuilder: YoutubePlaylistSourceConfig_Subscriptions.$_createMessage)
     ..aOM<YoutubePlaylistSourceConfig_LikedVideos>(
         6, _omitFieldNames ? '' : 'likedVideos',
-        subBuilder: YoutubePlaylistSourceConfig_LikedVideos.create)
+        subBuilder: YoutubePlaylistSourceConfig_LikedVideos.$_createMessage)
     ..aOM<YoutubePlaylistSourceConfig_WatchLater>(
         7, _omitFieldNames ? '' : 'watchLater',
-        subBuilder: YoutubePlaylistSourceConfig_WatchLater.create)
+        subBuilder: YoutubePlaylistSourceConfig_WatchLater.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -5134,13 +5489,19 @@ class YoutubePlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use YoutubePlaylistSourceConfig() / YoutubePlaylistSourceConfig.new instead')
   static YoutubePlaylistSourceConfig create() =>
       YoutubePlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      YoutubePlaylistSourceConfig._();
   @$core.override
-  YoutubePlaylistSourceConfig createEmptyInstance() => create();
+  YoutubePlaylistSourceConfig createEmptyInstance() =>
+      YoutubePlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static YoutubePlaylistSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<YoutubePlaylistSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<YoutubePlaylistSourceConfig>(
+          YoutubePlaylistSourceConfig.$_createMessage);
   static YoutubePlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(2)
@@ -5245,7 +5606,7 @@ class HuyaLiveSourceConfig extends $pb.GeneratedMessage {
   factory HuyaLiveSourceConfig({
     $core.String? roomId,
   }) {
-    final result = create();
+    final result = HuyaLiveSourceConfig._();
     if (roomId != null) result.roomId = roomId;
     return result;
   }
@@ -5254,16 +5615,16 @@ class HuyaLiveSourceConfig extends $pb.GeneratedMessage {
 
   factory HuyaLiveSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      HuyaLiveSourceConfig()..mergeFromBuffer(data, registry);
   factory HuyaLiveSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      HuyaLiveSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'HuyaLiveSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: HuyaLiveSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'roomId')
     ..hasRequiredFields = false;
 
@@ -5278,12 +5639,16 @@ class HuyaLiveSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use HuyaLiveSourceConfig() / HuyaLiveSourceConfig.new instead')
   static HuyaLiveSourceConfig create() => HuyaLiveSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => HuyaLiveSourceConfig._();
   @$core.override
-  HuyaLiveSourceConfig createEmptyInstance() => create();
+  HuyaLiveSourceConfig createEmptyInstance() => HuyaLiveSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static HuyaLiveSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<HuyaLiveSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<HuyaLiveSourceConfig>(
+          HuyaLiveSourceConfig.$_createMessage);
   static HuyaLiveSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -5300,7 +5665,7 @@ class HuyaVideoSourceConfig extends $pb.GeneratedMessage {
   factory HuyaVideoSourceConfig({
     $core.String? videoId,
   }) {
-    final result = create();
+    final result = HuyaVideoSourceConfig._();
     if (videoId != null) result.videoId = videoId;
     return result;
   }
@@ -5309,16 +5674,16 @@ class HuyaVideoSourceConfig extends $pb.GeneratedMessage {
 
   factory HuyaVideoSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      HuyaVideoSourceConfig()..mergeFromBuffer(data, registry);
   factory HuyaVideoSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      HuyaVideoSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'HuyaVideoSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: HuyaVideoSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'videoId')
     ..hasRequiredFields = false;
 
@@ -5334,12 +5699,16 @@ class HuyaVideoSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use HuyaVideoSourceConfig() / HuyaVideoSourceConfig.new instead')
   static HuyaVideoSourceConfig create() => HuyaVideoSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => HuyaVideoSourceConfig._();
   @$core.override
-  HuyaVideoSourceConfig createEmptyInstance() => create();
+  HuyaVideoSourceConfig createEmptyInstance() => HuyaVideoSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static HuyaVideoSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<HuyaVideoSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<HuyaVideoSourceConfig>(
+          HuyaVideoSourceConfig.$_createMessage);
   static HuyaVideoSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -5359,7 +5728,7 @@ class HuyaMediaSourceConfig extends $pb.GeneratedMessage {
     HuyaLiveSourceConfig? live,
     HuyaVideoSourceConfig? video,
   }) {
-    final result = create();
+    final result = HuyaMediaSourceConfig._();
     if (live != null) result.live = live;
     if (video != null) result.video = video;
     return result;
@@ -5369,10 +5738,10 @@ class HuyaMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory HuyaMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      HuyaMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory HuyaMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      HuyaMediaSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, HuyaMediaSourceConfig_Source>
       _HuyaMediaSourceConfig_SourceByTag = {
@@ -5384,12 +5753,12 @@ class HuyaMediaSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'HuyaMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: HuyaMediaSourceConfig.$_createMessage)
     ..oo(0, [1, 2])
     ..aOM<HuyaLiveSourceConfig>(1, _omitFieldNames ? '' : 'live',
-        subBuilder: HuyaLiveSourceConfig.create)
+        subBuilder: HuyaLiveSourceConfig.$_createMessage)
     ..aOM<HuyaVideoSourceConfig>(2, _omitFieldNames ? '' : 'video',
-        subBuilder: HuyaVideoSourceConfig.create)
+        subBuilder: HuyaVideoSourceConfig.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -5404,12 +5773,16 @@ class HuyaMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use HuyaMediaSourceConfig() / HuyaMediaSourceConfig.new instead')
   static HuyaMediaSourceConfig create() => HuyaMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => HuyaMediaSourceConfig._();
   @$core.override
-  HuyaMediaSourceConfig createEmptyInstance() => create();
+  HuyaMediaSourceConfig createEmptyInstance() => HuyaMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static HuyaMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<HuyaMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<HuyaMediaSourceConfig>(
+          HuyaMediaSourceConfig.$_createMessage);
   static HuyaMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -5447,7 +5820,7 @@ class DouyuMediaSourceConfig extends $pb.GeneratedMessage {
   factory DouyuMediaSourceConfig({
     $core.String? room,
   }) {
-    final result = create();
+    final result = DouyuMediaSourceConfig._();
     if (room != null) result.room = room;
     return result;
   }
@@ -5456,16 +5829,16 @@ class DouyuMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory DouyuMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      DouyuMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory DouyuMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      DouyuMediaSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'DouyuMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: DouyuMediaSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'room')
     ..hasRequiredFields = false;
 
@@ -5481,12 +5854,16 @@ class DouyuMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use DouyuMediaSourceConfig() / DouyuMediaSourceConfig.new instead')
   static DouyuMediaSourceConfig create() => DouyuMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => DouyuMediaSourceConfig._();
   @$core.override
-  DouyuMediaSourceConfig createEmptyInstance() => create();
+  DouyuMediaSourceConfig createEmptyInstance() => DouyuMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static DouyuMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<DouyuMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<DouyuMediaSourceConfig>(
+          DouyuMediaSourceConfig.$_createMessage);
   static DouyuMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -5504,7 +5881,7 @@ class DouyinVideoSourceConfig extends $pb.GeneratedMessage {
     $core.String? awemeId,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = DouyinVideoSourceConfig._();
     if (awemeId != null) result.awemeId = awemeId;
     if (shared != null) result.shared = shared;
     return result;
@@ -5514,16 +5891,16 @@ class DouyinVideoSourceConfig extends $pb.GeneratedMessage {
 
   factory DouyinVideoSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      DouyinVideoSourceConfig()..mergeFromBuffer(data, registry);
   factory DouyinVideoSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      DouyinVideoSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'DouyinVideoSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: DouyinVideoSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'awemeId')
     ..aOB(2, _omitFieldNames ? '' : 'shared')
     ..hasRequiredFields = false;
@@ -5540,12 +5917,16 @@ class DouyinVideoSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use DouyinVideoSourceConfig() / DouyinVideoSourceConfig.new instead')
   static DouyinVideoSourceConfig create() => DouyinVideoSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => DouyinVideoSourceConfig._();
   @$core.override
-  DouyinVideoSourceConfig createEmptyInstance() => create();
+  DouyinVideoSourceConfig createEmptyInstance() => DouyinVideoSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static DouyinVideoSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<DouyinVideoSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<DouyinVideoSourceConfig>(
+          DouyinVideoSourceConfig.$_createMessage);
   static DouyinVideoSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -5572,7 +5953,7 @@ class DouyinLiveSourceConfig extends $pb.GeneratedMessage {
     $core.String? webRid,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = DouyinLiveSourceConfig._();
     if (webRid != null) result.webRid = webRid;
     if (shared != null) result.shared = shared;
     return result;
@@ -5582,16 +5963,16 @@ class DouyinLiveSourceConfig extends $pb.GeneratedMessage {
 
   factory DouyinLiveSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      DouyinLiveSourceConfig()..mergeFromBuffer(data, registry);
   factory DouyinLiveSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      DouyinLiveSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'DouyinLiveSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: DouyinLiveSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'webRid')
     ..aOB(2, _omitFieldNames ? '' : 'shared')
     ..hasRequiredFields = false;
@@ -5608,12 +5989,16 @@ class DouyinLiveSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use DouyinLiveSourceConfig() / DouyinLiveSourceConfig.new instead')
   static DouyinLiveSourceConfig create() => DouyinLiveSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => DouyinLiveSourceConfig._();
   @$core.override
-  DouyinLiveSourceConfig createEmptyInstance() => create();
+  DouyinLiveSourceConfig createEmptyInstance() => DouyinLiveSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static DouyinLiveSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<DouyinLiveSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<DouyinLiveSourceConfig>(
+          DouyinLiveSourceConfig.$_createMessage);
   static DouyinLiveSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -5642,7 +6027,7 @@ class DouyinMediaSourceConfig extends $pb.GeneratedMessage {
     DouyinVideoSourceConfig? video,
     DouyinLiveSourceConfig? live,
   }) {
-    final result = create();
+    final result = DouyinMediaSourceConfig._();
     if (video != null) result.video = video;
     if (live != null) result.live = live;
     return result;
@@ -5652,10 +6037,10 @@ class DouyinMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory DouyinMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      DouyinMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory DouyinMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      DouyinMediaSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, DouyinMediaSourceConfig_Source>
       _DouyinMediaSourceConfig_SourceByTag = {
@@ -5667,12 +6052,12 @@ class DouyinMediaSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'DouyinMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: DouyinMediaSourceConfig.$_createMessage)
     ..oo(0, [1, 2])
     ..aOM<DouyinVideoSourceConfig>(1, _omitFieldNames ? '' : 'video',
-        subBuilder: DouyinVideoSourceConfig.create)
+        subBuilder: DouyinVideoSourceConfig.$_createMessage)
     ..aOM<DouyinLiveSourceConfig>(2, _omitFieldNames ? '' : 'live',
-        subBuilder: DouyinLiveSourceConfig.create)
+        subBuilder: DouyinLiveSourceConfig.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -5687,12 +6072,16 @@ class DouyinMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use DouyinMediaSourceConfig() / DouyinMediaSourceConfig.new instead')
   static DouyinMediaSourceConfig create() => DouyinMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => DouyinMediaSourceConfig._();
   @$core.override
-  DouyinMediaSourceConfig createEmptyInstance() => create();
+  DouyinMediaSourceConfig createEmptyInstance() => DouyinMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static DouyinMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<DouyinMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<DouyinMediaSourceConfig>(
+          DouyinMediaSourceConfig.$_createMessage);
   static DouyinMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -5731,7 +6120,7 @@ class DouyinPlaylistSourceConfig extends $pb.GeneratedMessage {
     $core.String? secUid,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = DouyinPlaylistSourceConfig._();
     if (secUid != null) result.secUid = secUid;
     if (shared != null) result.shared = shared;
     return result;
@@ -5741,16 +6130,16 @@ class DouyinPlaylistSourceConfig extends $pb.GeneratedMessage {
 
   factory DouyinPlaylistSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      DouyinPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory DouyinPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      DouyinPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'DouyinPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: DouyinPlaylistSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'secUid')
     ..aOB(2, _omitFieldNames ? '' : 'shared')
     ..hasRequiredFields = false;
@@ -5768,12 +6157,18 @@ class DouyinPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use DouyinPlaylistSourceConfig() / DouyinPlaylistSourceConfig.new instead')
   static DouyinPlaylistSourceConfig create() => DouyinPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      DouyinPlaylistSourceConfig._();
   @$core.override
-  DouyinPlaylistSourceConfig createEmptyInstance() => create();
+  DouyinPlaylistSourceConfig createEmptyInstance() =>
+      DouyinPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static DouyinPlaylistSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<DouyinPlaylistSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<DouyinPlaylistSourceConfig>(
+          DouyinPlaylistSourceConfig.$_createMessage);
   static DouyinPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -5799,7 +6194,7 @@ class AcFunVideoSourceConfig extends $pb.GeneratedMessage {
   factory AcFunVideoSourceConfig({
     $core.String? videoId,
   }) {
-    final result = create();
+    final result = AcFunVideoSourceConfig._();
     if (videoId != null) result.videoId = videoId;
     return result;
   }
@@ -5808,16 +6203,16 @@ class AcFunVideoSourceConfig extends $pb.GeneratedMessage {
 
   factory AcFunVideoSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AcFunVideoSourceConfig()..mergeFromBuffer(data, registry);
   factory AcFunVideoSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AcFunVideoSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'AcFunVideoSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: AcFunVideoSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'videoId')
     ..hasRequiredFields = false;
 
@@ -5833,12 +6228,16 @@ class AcFunVideoSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use AcFunVideoSourceConfig() / AcFunVideoSourceConfig.new instead')
   static AcFunVideoSourceConfig create() => AcFunVideoSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => AcFunVideoSourceConfig._();
   @$core.override
-  AcFunVideoSourceConfig createEmptyInstance() => create();
+  AcFunVideoSourceConfig createEmptyInstance() => AcFunVideoSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static AcFunVideoSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<AcFunVideoSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<AcFunVideoSourceConfig>(
+          AcFunVideoSourceConfig.$_createMessage);
   static AcFunVideoSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -5856,7 +6255,7 @@ class AcFunBangumiSourceConfig extends $pb.GeneratedMessage {
     $core.String? bangumiId,
     $core.String? episodeQuery,
   }) {
-    final result = create();
+    final result = AcFunBangumiSourceConfig._();
     if (bangumiId != null) result.bangumiId = bangumiId;
     if (episodeQuery != null) result.episodeQuery = episodeQuery;
     return result;
@@ -5866,16 +6265,16 @@ class AcFunBangumiSourceConfig extends $pb.GeneratedMessage {
 
   factory AcFunBangumiSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AcFunBangumiSourceConfig()..mergeFromBuffer(data, registry);
   factory AcFunBangumiSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AcFunBangumiSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'AcFunBangumiSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: AcFunBangumiSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'bangumiId')
     ..aOS(2, _omitFieldNames ? '' : 'episodeQuery')
     ..hasRequiredFields = false;
@@ -5892,12 +6291,17 @@ class AcFunBangumiSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use AcFunBangumiSourceConfig() / AcFunBangumiSourceConfig.new instead')
   static AcFunBangumiSourceConfig create() => AcFunBangumiSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => AcFunBangumiSourceConfig._();
   @$core.override
-  AcFunBangumiSourceConfig createEmptyInstance() => create();
+  AcFunBangumiSourceConfig createEmptyInstance() =>
+      AcFunBangumiSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static AcFunBangumiSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<AcFunBangumiSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<AcFunBangumiSourceConfig>(
+          AcFunBangumiSourceConfig.$_createMessage);
   static AcFunBangumiSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -5923,7 +6327,7 @@ class AcFunLiveSourceConfig extends $pb.GeneratedMessage {
   factory AcFunLiveSourceConfig({
     $core.String? authorId,
   }) {
-    final result = create();
+    final result = AcFunLiveSourceConfig._();
     if (authorId != null) result.authorId = authorId;
     return result;
   }
@@ -5932,16 +6336,16 @@ class AcFunLiveSourceConfig extends $pb.GeneratedMessage {
 
   factory AcFunLiveSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AcFunLiveSourceConfig()..mergeFromBuffer(data, registry);
   factory AcFunLiveSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AcFunLiveSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'AcFunLiveSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: AcFunLiveSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'authorId')
     ..hasRequiredFields = false;
 
@@ -5957,12 +6361,16 @@ class AcFunLiveSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use AcFunLiveSourceConfig() / AcFunLiveSourceConfig.new instead')
   static AcFunLiveSourceConfig create() => AcFunLiveSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => AcFunLiveSourceConfig._();
   @$core.override
-  AcFunLiveSourceConfig createEmptyInstance() => create();
+  AcFunLiveSourceConfig createEmptyInstance() => AcFunLiveSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static AcFunLiveSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<AcFunLiveSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<AcFunLiveSourceConfig>(
+          AcFunLiveSourceConfig.$_createMessage);
   static AcFunLiveSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -5983,7 +6391,7 @@ class AcFunMediaSourceConfig extends $pb.GeneratedMessage {
     AcFunBangumiSourceConfig? bangumi,
     AcFunLiveSourceConfig? live,
   }) {
-    final result = create();
+    final result = AcFunMediaSourceConfig._();
     if (video != null) result.video = video;
     if (bangumi != null) result.bangumi = bangumi;
     if (live != null) result.live = live;
@@ -5994,10 +6402,10 @@ class AcFunMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory AcFunMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AcFunMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory AcFunMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AcFunMediaSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, AcFunMediaSourceConfig_Source>
       _AcFunMediaSourceConfig_SourceByTag = {
@@ -6010,14 +6418,14 @@ class AcFunMediaSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'AcFunMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: AcFunMediaSourceConfig.$_createMessage)
     ..oo(0, [1, 2, 3])
     ..aOM<AcFunVideoSourceConfig>(1, _omitFieldNames ? '' : 'video',
-        subBuilder: AcFunVideoSourceConfig.create)
+        subBuilder: AcFunVideoSourceConfig.$_createMessage)
     ..aOM<AcFunBangumiSourceConfig>(2, _omitFieldNames ? '' : 'bangumi',
-        subBuilder: AcFunBangumiSourceConfig.create)
+        subBuilder: AcFunBangumiSourceConfig.$_createMessage)
     ..aOM<AcFunLiveSourceConfig>(3, _omitFieldNames ? '' : 'live',
-        subBuilder: AcFunLiveSourceConfig.create)
+        subBuilder: AcFunLiveSourceConfig.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -6032,12 +6440,16 @@ class AcFunMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use AcFunMediaSourceConfig() / AcFunMediaSourceConfig.new instead')
   static AcFunMediaSourceConfig create() => AcFunMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => AcFunMediaSourceConfig._();
   @$core.override
-  AcFunMediaSourceConfig createEmptyInstance() => create();
+  AcFunMediaSourceConfig createEmptyInstance() => AcFunMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static AcFunMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<AcFunMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<AcFunMediaSourceConfig>(
+          AcFunMediaSourceConfig.$_createMessage);
   static AcFunMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -6088,7 +6500,7 @@ class CctvMediaSourceConfig extends $pb.GeneratedMessage {
   factory CctvMediaSourceConfig({
     $core.String? resource,
   }) {
-    final result = create();
+    final result = CctvMediaSourceConfig._();
     if (resource != null) result.resource = resource;
     return result;
   }
@@ -6097,16 +6509,16 @@ class CctvMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory CctvMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      CctvMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory CctvMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      CctvMediaSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'CctvMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: CctvMediaSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'resource')
     ..hasRequiredFields = false;
 
@@ -6122,12 +6534,16 @@ class CctvMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use CctvMediaSourceConfig() / CctvMediaSourceConfig.new instead')
   static CctvMediaSourceConfig create() => CctvMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => CctvMediaSourceConfig._();
   @$core.override
-  CctvMediaSourceConfig createEmptyInstance() => create();
+  CctvMediaSourceConfig createEmptyInstance() => CctvMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static CctvMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<CctvMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<CctvMediaSourceConfig>(
+          CctvMediaSourceConfig.$_createMessage);
   static CctvMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -6144,7 +6560,7 @@ class FnosFileSourceConfig extends $pb.GeneratedMessage {
   factory FnosFileSourceConfig({
     $core.String? path,
   }) {
-    final result = create();
+    final result = FnosFileSourceConfig._();
     if (path != null) result.path = path;
     return result;
   }
@@ -6153,16 +6569,16 @@ class FnosFileSourceConfig extends $pb.GeneratedMessage {
 
   factory FnosFileSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      FnosFileSourceConfig()..mergeFromBuffer(data, registry);
   factory FnosFileSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      FnosFileSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'FnosFileSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: FnosFileSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'path')
     ..hasRequiredFields = false;
 
@@ -6177,12 +6593,16 @@ class FnosFileSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use FnosFileSourceConfig() / FnosFileSourceConfig.new instead')
   static FnosFileSourceConfig create() => FnosFileSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => FnosFileSourceConfig._();
   @$core.override
-  FnosFileSourceConfig createEmptyInstance() => create();
+  FnosFileSourceConfig createEmptyInstance() => FnosFileSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static FnosFileSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<FnosFileSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<FnosFileSourceConfig>(
+          FnosFileSourceConfig.$_createMessage);
   static FnosFileSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -6200,7 +6620,7 @@ class FnosLibraryItemSourceConfig extends $pb.GeneratedMessage {
     $core.String? itemGuid,
     $core.String? mediaGuid,
   }) {
-    final result = create();
+    final result = FnosLibraryItemSourceConfig._();
     if (itemGuid != null) result.itemGuid = itemGuid;
     if (mediaGuid != null) result.mediaGuid = mediaGuid;
     return result;
@@ -6210,16 +6630,16 @@ class FnosLibraryItemSourceConfig extends $pb.GeneratedMessage {
 
   factory FnosLibraryItemSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      FnosLibraryItemSourceConfig()..mergeFromBuffer(data, registry);
   factory FnosLibraryItemSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      FnosLibraryItemSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'FnosLibraryItemSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: FnosLibraryItemSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'itemGuid')
     ..aOS(2, _omitFieldNames ? '' : 'mediaGuid')
     ..hasRequiredFields = false;
@@ -6237,13 +6657,19 @@ class FnosLibraryItemSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use FnosLibraryItemSourceConfig() / FnosLibraryItemSourceConfig.new instead')
   static FnosLibraryItemSourceConfig create() =>
       FnosLibraryItemSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      FnosLibraryItemSourceConfig._();
   @$core.override
-  FnosLibraryItemSourceConfig createEmptyInstance() => create();
+  FnosLibraryItemSourceConfig createEmptyInstance() =>
+      FnosLibraryItemSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static FnosLibraryItemSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<FnosLibraryItemSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<FnosLibraryItemSourceConfig>(
+          FnosLibraryItemSourceConfig.$_createMessage);
   static FnosLibraryItemSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -6274,7 +6700,7 @@ class FnosMediaSourceConfig extends $pb.GeneratedMessage {
     FnosLibraryItemSourceConfig? libraryItem,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = FnosMediaSourceConfig._();
     if (serverId != null) result.serverId = serverId;
     if (file != null) result.file = file;
     if (libraryItem != null) result.libraryItem = libraryItem;
@@ -6286,10 +6712,10 @@ class FnosMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory FnosMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      FnosMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory FnosMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      FnosMediaSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, FnosMediaSourceConfig_Source>
       _FnosMediaSourceConfig_SourceByTag = {
@@ -6301,13 +6727,13 @@ class FnosMediaSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'FnosMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: FnosMediaSourceConfig.$_createMessage)
     ..oo(0, [2, 3])
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOM<FnosFileSourceConfig>(2, _omitFieldNames ? '' : 'file',
-        subBuilder: FnosFileSourceConfig.create)
+        subBuilder: FnosFileSourceConfig.$_createMessage)
     ..aOM<FnosLibraryItemSourceConfig>(3, _omitFieldNames ? '' : 'libraryItem',
-        subBuilder: FnosLibraryItemSourceConfig.create)
+        subBuilder: FnosLibraryItemSourceConfig.$_createMessage)
     ..aE<PlaybackProxyMode>(4, _omitFieldNames ? '' : 'proxyMode',
         enumValues: PlaybackProxyMode.values)
     ..hasRequiredFields = false;
@@ -6324,12 +6750,16 @@ class FnosMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use FnosMediaSourceConfig() / FnosMediaSourceConfig.new instead')
   static FnosMediaSourceConfig create() => FnosMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => FnosMediaSourceConfig._();
   @$core.override
-  FnosMediaSourceConfig createEmptyInstance() => create();
+  FnosMediaSourceConfig createEmptyInstance() => FnosMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static FnosMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<FnosMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<FnosMediaSourceConfig>(
+          FnosMediaSourceConfig.$_createMessage);
   static FnosMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(2)
@@ -6385,7 +6815,7 @@ class FnosFilesPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory FnosFilesPlaylistSourceConfig({
     $core.String? path,
   }) {
-    final result = create();
+    final result = FnosFilesPlaylistSourceConfig._();
     if (path != null) result.path = path;
     return result;
   }
@@ -6394,16 +6824,16 @@ class FnosFilesPlaylistSourceConfig extends $pb.GeneratedMessage {
 
   factory FnosFilesPlaylistSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      FnosFilesPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory FnosFilesPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      FnosFilesPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'FnosFilesPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: FnosFilesPlaylistSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'path')
     ..hasRequiredFields = false;
 
@@ -6420,13 +6850,19 @@ class FnosFilesPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use FnosFilesPlaylistSourceConfig() / FnosFilesPlaylistSourceConfig.new instead')
   static FnosFilesPlaylistSourceConfig create() =>
       FnosFilesPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      FnosFilesPlaylistSourceConfig._();
   @$core.override
-  FnosFilesPlaylistSourceConfig createEmptyInstance() => create();
+  FnosFilesPlaylistSourceConfig createEmptyInstance() =>
+      FnosFilesPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static FnosFilesPlaylistSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<FnosFilesPlaylistSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<FnosFilesPlaylistSourceConfig>(
+          FnosFilesPlaylistSourceConfig.$_createMessage);
   static FnosFilesPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -6445,7 +6881,7 @@ class FnosMediaLibraryPlaylistSourceConfig extends $pb.GeneratedMessage {
     $core.Iterable<$core.String>? mediaTypes,
     $core.String? parentGuid,
   }) {
-    final result = create();
+    final result = FnosMediaLibraryPlaylistSourceConfig._();
     if (libraryGuid != null) result.libraryGuid = libraryGuid;
     if (mediaTypes != null) result.mediaTypes.addAll(mediaTypes);
     if (parentGuid != null) result.parentGuid = parentGuid;
@@ -6457,16 +6893,16 @@ class FnosMediaLibraryPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory FnosMediaLibraryPlaylistSourceConfig.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      FnosMediaLibraryPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory FnosMediaLibraryPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      FnosMediaLibraryPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'FnosMediaLibraryPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: FnosMediaLibraryPlaylistSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'libraryGuid')
     ..pPS(2, _omitFieldNames ? '' : 'mediaTypes')
     ..aOS(3, _omitFieldNames ? '' : 'parentGuid')
@@ -6485,14 +6921,20 @@ class FnosMediaLibraryPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use FnosMediaLibraryPlaylistSourceConfig() / FnosMediaLibraryPlaylistSourceConfig.new instead')
   static FnosMediaLibraryPlaylistSourceConfig create() =>
       FnosMediaLibraryPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      FnosMediaLibraryPlaylistSourceConfig._();
   @$core.override
-  FnosMediaLibraryPlaylistSourceConfig createEmptyInstance() => create();
+  FnosMediaLibraryPlaylistSourceConfig createEmptyInstance() =>
+      FnosMediaLibraryPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static FnosMediaLibraryPlaylistSourceConfig getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          FnosMediaLibraryPlaylistSourceConfig>(create);
+              FnosMediaLibraryPlaylistSourceConfig>(
+          FnosMediaLibraryPlaylistSourceConfig.$_createMessage);
   static FnosMediaLibraryPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -6521,7 +6963,7 @@ class FnosFavoritesPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory FnosFavoritesPlaylistSourceConfig({
     $core.Iterable<$core.String>? mediaTypes,
   }) {
-    final result = create();
+    final result = FnosFavoritesPlaylistSourceConfig._();
     if (mediaTypes != null) result.mediaTypes.addAll(mediaTypes);
     return result;
   }
@@ -6531,16 +6973,16 @@ class FnosFavoritesPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory FnosFavoritesPlaylistSourceConfig.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      FnosFavoritesPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory FnosFavoritesPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      FnosFavoritesPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'FnosFavoritesPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: FnosFavoritesPlaylistSourceConfig.$_createMessage)
     ..pPS(1, _omitFieldNames ? '' : 'mediaTypes')
     ..hasRequiredFields = false;
 
@@ -6557,14 +6999,19 @@ class FnosFavoritesPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use FnosFavoritesPlaylistSourceConfig() / FnosFavoritesPlaylistSourceConfig.new instead')
   static FnosFavoritesPlaylistSourceConfig create() =>
       FnosFavoritesPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      FnosFavoritesPlaylistSourceConfig._();
   @$core.override
-  FnosFavoritesPlaylistSourceConfig createEmptyInstance() => create();
+  FnosFavoritesPlaylistSourceConfig createEmptyInstance() =>
+      FnosFavoritesPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static FnosFavoritesPlaylistSourceConfig getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<FnosFavoritesPlaylistSourceConfig>(
-          create);
+          FnosFavoritesPlaylistSourceConfig.$_createMessage);
   static FnosFavoritesPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -6572,22 +7019,23 @@ class FnosFavoritesPlaylistSourceConfig extends $pb.GeneratedMessage {
 }
 
 class FnosHistoryPlaylistSourceConfig extends $pb.GeneratedMessage {
-  factory FnosHistoryPlaylistSourceConfig() => create();
+  factory FnosHistoryPlaylistSourceConfig() =>
+      FnosHistoryPlaylistSourceConfig._();
 
   FnosHistoryPlaylistSourceConfig._();
 
   factory FnosHistoryPlaylistSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      FnosHistoryPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory FnosHistoryPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      FnosHistoryPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'FnosHistoryPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: FnosHistoryPlaylistSourceConfig.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -6603,14 +7051,19 @@ class FnosHistoryPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use FnosHistoryPlaylistSourceConfig() / FnosHistoryPlaylistSourceConfig.new instead')
   static FnosHistoryPlaylistSourceConfig create() =>
       FnosHistoryPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      FnosHistoryPlaylistSourceConfig._();
   @$core.override
-  FnosHistoryPlaylistSourceConfig createEmptyInstance() => create();
+  FnosHistoryPlaylistSourceConfig createEmptyInstance() =>
+      FnosHistoryPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static FnosHistoryPlaylistSourceConfig getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<FnosHistoryPlaylistSourceConfig>(
-          create);
+          FnosHistoryPlaylistSourceConfig.$_createMessage);
   static FnosHistoryPlaylistSourceConfig? _defaultInstance;
 }
 
@@ -6631,7 +7084,7 @@ class FnosPlaylistSourceConfig extends $pb.GeneratedMessage {
     FnosHistoryPlaylistSourceConfig? history,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = FnosPlaylistSourceConfig._();
     if (serverId != null) result.serverId = serverId;
     if (files != null) result.files = files;
     if (mediaLibrary != null) result.mediaLibrary = mediaLibrary;
@@ -6645,10 +7098,10 @@ class FnosPlaylistSourceConfig extends $pb.GeneratedMessage {
 
   factory FnosPlaylistSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      FnosPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory FnosPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      FnosPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, FnosPlaylistSourceConfig_Source>
       _FnosPlaylistSourceConfig_SourceByTag = {
@@ -6662,19 +7115,19 @@ class FnosPlaylistSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'FnosPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: FnosPlaylistSourceConfig.$_createMessage)
     ..oo(0, [2, 3, 4, 5])
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOM<FnosFilesPlaylistSourceConfig>(2, _omitFieldNames ? '' : 'files',
-        subBuilder: FnosFilesPlaylistSourceConfig.create)
+        subBuilder: FnosFilesPlaylistSourceConfig.$_createMessage)
     ..aOM<FnosMediaLibraryPlaylistSourceConfig>(
         3, _omitFieldNames ? '' : 'mediaLibrary',
-        subBuilder: FnosMediaLibraryPlaylistSourceConfig.create)
+        subBuilder: FnosMediaLibraryPlaylistSourceConfig.$_createMessage)
     ..aOM<FnosFavoritesPlaylistSourceConfig>(
         4, _omitFieldNames ? '' : 'favorites',
-        subBuilder: FnosFavoritesPlaylistSourceConfig.create)
+        subBuilder: FnosFavoritesPlaylistSourceConfig.$_createMessage)
     ..aOM<FnosHistoryPlaylistSourceConfig>(5, _omitFieldNames ? '' : 'history',
-        subBuilder: FnosHistoryPlaylistSourceConfig.create)
+        subBuilder: FnosHistoryPlaylistSourceConfig.$_createMessage)
     ..aE<PlaybackProxyMode>(6, _omitFieldNames ? '' : 'proxyMode',
         enumValues: PlaybackProxyMode.values)
     ..hasRequiredFields = false;
@@ -6691,12 +7144,17 @@ class FnosPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use FnosPlaylistSourceConfig() / FnosPlaylistSourceConfig.new instead')
   static FnosPlaylistSourceConfig create() => FnosPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => FnosPlaylistSourceConfig._();
   @$core.override
-  FnosPlaylistSourceConfig createEmptyInstance() => create();
+  FnosPlaylistSourceConfig createEmptyInstance() =>
+      FnosPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static FnosPlaylistSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<FnosPlaylistSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<FnosPlaylistSourceConfig>(
+          FnosPlaylistSourceConfig.$_createMessage);
   static FnosPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(2)
@@ -6782,7 +7240,7 @@ class QnapMediaSourceConfig extends $pb.GeneratedMessage {
     $core.String? path,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = QnapMediaSourceConfig._();
     if (serverId != null) result.serverId = serverId;
     if (path != null) result.path = path;
     if (proxyMode != null) result.proxyMode = proxyMode;
@@ -6793,16 +7251,16 @@ class QnapMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory QnapMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      QnapMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory QnapMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      QnapMediaSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'QnapMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: QnapMediaSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOS(2, _omitFieldNames ? '' : 'path')
     ..aE<PlaybackProxyMode>(3, _omitFieldNames ? '' : 'proxyMode',
@@ -6821,12 +7279,16 @@ class QnapMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use QnapMediaSourceConfig() / QnapMediaSourceConfig.new instead')
   static QnapMediaSourceConfig create() => QnapMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => QnapMediaSourceConfig._();
   @$core.override
-  QnapMediaSourceConfig createEmptyInstance() => create();
+  QnapMediaSourceConfig createEmptyInstance() => QnapMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static QnapMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<QnapMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<QnapMediaSourceConfig>(
+          QnapMediaSourceConfig.$_createMessage);
   static QnapMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -6863,7 +7325,7 @@ class QnapPlaylistSourceConfig extends $pb.GeneratedMessage {
     $core.String? path,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = QnapPlaylistSourceConfig._();
     if (serverId != null) result.serverId = serverId;
     if (path != null) result.path = path;
     if (proxyMode != null) result.proxyMode = proxyMode;
@@ -6874,16 +7336,16 @@ class QnapPlaylistSourceConfig extends $pb.GeneratedMessage {
 
   factory QnapPlaylistSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      QnapPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory QnapPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      QnapPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'QnapPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: QnapPlaylistSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOS(2, _omitFieldNames ? '' : 'path')
     ..aE<PlaybackProxyMode>(3, _omitFieldNames ? '' : 'proxyMode',
@@ -6902,12 +7364,17 @@ class QnapPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use QnapPlaylistSourceConfig() / QnapPlaylistSourceConfig.new instead')
   static QnapPlaylistSourceConfig create() => QnapPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => QnapPlaylistSourceConfig._();
   @$core.override
-  QnapPlaylistSourceConfig createEmptyInstance() => create();
+  QnapPlaylistSourceConfig createEmptyInstance() =>
+      QnapPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static QnapPlaylistSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<QnapPlaylistSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<QnapPlaylistSourceConfig>(
+          QnapPlaylistSourceConfig.$_createMessage);
   static QnapPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -6942,7 +7409,7 @@ class SynologyFileSourceConfig extends $pb.GeneratedMessage {
   factory SynologyFileSourceConfig({
     $core.String? path,
   }) {
-    final result = create();
+    final result = SynologyFileSourceConfig._();
     if (path != null) result.path = path;
     return result;
   }
@@ -6951,16 +7418,16 @@ class SynologyFileSourceConfig extends $pb.GeneratedMessage {
 
   factory SynologyFileSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SynologyFileSourceConfig()..mergeFromBuffer(data, registry);
   factory SynologyFileSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SynologyFileSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SynologyFileSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: SynologyFileSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'path')
     ..hasRequiredFields = false;
 
@@ -6976,12 +7443,17 @@ class SynologyFileSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SynologyFileSourceConfig() / SynologyFileSourceConfig.new instead')
   static SynologyFileSourceConfig create() => SynologyFileSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => SynologyFileSourceConfig._();
   @$core.override
-  SynologyFileSourceConfig createEmptyInstance() => create();
+  SynologyFileSourceConfig createEmptyInstance() =>
+      SynologyFileSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static SynologyFileSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<SynologyFileSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<SynologyFileSourceConfig>(
+          SynologyFileSourceConfig.$_createMessage);
   static SynologyFileSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -7000,7 +7472,7 @@ class SynologyLibraryItemSourceConfig extends $pb.GeneratedMessage {
     $fixnum.Int64? itemId,
     $fixnum.Int64? fileId,
   }) {
-    final result = create();
+    final result = SynologyLibraryItemSourceConfig._();
     if (kind != null) result.kind = kind;
     if (itemId != null) result.itemId = itemId;
     if (fileId != null) result.fileId = fileId;
@@ -7011,16 +7483,16 @@ class SynologyLibraryItemSourceConfig extends $pb.GeneratedMessage {
 
   factory SynologyLibraryItemSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SynologyLibraryItemSourceConfig()..mergeFromBuffer(data, registry);
   factory SynologyLibraryItemSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SynologyLibraryItemSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SynologyLibraryItemSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: SynologyLibraryItemSourceConfig.$_createMessage)
     ..aE<SynologyLibraryItemKind>(1, _omitFieldNames ? '' : 'kind',
         enumValues: SynologyLibraryItemKind.values)
     ..aInt64(2, _omitFieldNames ? '' : 'itemId')
@@ -7040,14 +7512,19 @@ class SynologyLibraryItemSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SynologyLibraryItemSourceConfig() / SynologyLibraryItemSourceConfig.new instead')
   static SynologyLibraryItemSourceConfig create() =>
       SynologyLibraryItemSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      SynologyLibraryItemSourceConfig._();
   @$core.override
-  SynologyLibraryItemSourceConfig createEmptyInstance() => create();
+  SynologyLibraryItemSourceConfig createEmptyInstance() =>
+      SynologyLibraryItemSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static SynologyLibraryItemSourceConfig getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<SynologyLibraryItemSourceConfig>(
-          create);
+          SynologyLibraryItemSourceConfig.$_createMessage);
   static SynologyLibraryItemSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -7087,7 +7564,7 @@ class SynologyMediaSourceConfig extends $pb.GeneratedMessage {
     SynologyLibraryItemSourceConfig? libraryItem,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = SynologyMediaSourceConfig._();
     if (serverId != null) result.serverId = serverId;
     if (file != null) result.file = file;
     if (libraryItem != null) result.libraryItem = libraryItem;
@@ -7099,10 +7576,10 @@ class SynologyMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory SynologyMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SynologyMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory SynologyMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SynologyMediaSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, SynologyMediaSourceConfig_Source>
       _SynologyMediaSourceConfig_SourceByTag = {
@@ -7114,14 +7591,14 @@ class SynologyMediaSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'SynologyMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: SynologyMediaSourceConfig.$_createMessage)
     ..oo(0, [2, 3])
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOM<SynologyFileSourceConfig>(2, _omitFieldNames ? '' : 'file',
-        subBuilder: SynologyFileSourceConfig.create)
+        subBuilder: SynologyFileSourceConfig.$_createMessage)
     ..aOM<SynologyLibraryItemSourceConfig>(
         3, _omitFieldNames ? '' : 'libraryItem',
-        subBuilder: SynologyLibraryItemSourceConfig.create)
+        subBuilder: SynologyLibraryItemSourceConfig.$_createMessage)
     ..aE<PlaybackProxyMode>(4, _omitFieldNames ? '' : 'proxyMode',
         enumValues: PlaybackProxyMode.values)
     ..hasRequiredFields = false;
@@ -7138,12 +7615,18 @@ class SynologyMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SynologyMediaSourceConfig() / SynologyMediaSourceConfig.new instead')
   static SynologyMediaSourceConfig create() => SynologyMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      SynologyMediaSourceConfig._();
   @$core.override
-  SynologyMediaSourceConfig createEmptyInstance() => create();
+  SynologyMediaSourceConfig createEmptyInstance() =>
+      SynologyMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static SynologyMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<SynologyMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<SynologyMediaSourceConfig>(
+          SynologyMediaSourceConfig.$_createMessage);
   static SynologyMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(2)
@@ -7200,7 +7683,7 @@ class SynologyFilesPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory SynologyFilesPlaylistSourceConfig({
     $core.String? path,
   }) {
-    final result = create();
+    final result = SynologyFilesPlaylistSourceConfig._();
     if (path != null) result.path = path;
     return result;
   }
@@ -7210,16 +7693,16 @@ class SynologyFilesPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory SynologyFilesPlaylistSourceConfig.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SynologyFilesPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory SynologyFilesPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SynologyFilesPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SynologyFilesPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: SynologyFilesPlaylistSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'path')
     ..hasRequiredFields = false;
 
@@ -7236,14 +7719,19 @@ class SynologyFilesPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SynologyFilesPlaylistSourceConfig() / SynologyFilesPlaylistSourceConfig.new instead')
   static SynologyFilesPlaylistSourceConfig create() =>
       SynologyFilesPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      SynologyFilesPlaylistSourceConfig._();
   @$core.override
-  SynologyFilesPlaylistSourceConfig createEmptyInstance() => create();
+  SynologyFilesPlaylistSourceConfig createEmptyInstance() =>
+      SynologyFilesPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static SynologyFilesPlaylistSourceConfig getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<SynologyFilesPlaylistSourceConfig>(
-          create);
+          SynologyFilesPlaylistSourceConfig.$_createMessage);
   static SynologyFilesPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -7260,7 +7748,7 @@ class SynologyMoviesPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory SynologyMoviesPlaylistSourceConfig({
     $fixnum.Int64? libraryId,
   }) {
-    final result = create();
+    final result = SynologyMoviesPlaylistSourceConfig._();
     if (libraryId != null) result.libraryId = libraryId;
     return result;
   }
@@ -7270,16 +7758,16 @@ class SynologyMoviesPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory SynologyMoviesPlaylistSourceConfig.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SynologyMoviesPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory SynologyMoviesPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SynologyMoviesPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SynologyMoviesPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: SynologyMoviesPlaylistSourceConfig.$_createMessage)
     ..aInt64(1, _omitFieldNames ? '' : 'libraryId')
     ..hasRequiredFields = false;
 
@@ -7296,14 +7784,19 @@ class SynologyMoviesPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SynologyMoviesPlaylistSourceConfig() / SynologyMoviesPlaylistSourceConfig.new instead')
   static SynologyMoviesPlaylistSourceConfig create() =>
       SynologyMoviesPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      SynologyMoviesPlaylistSourceConfig._();
   @$core.override
-  SynologyMoviesPlaylistSourceConfig createEmptyInstance() => create();
+  SynologyMoviesPlaylistSourceConfig createEmptyInstance() =>
+      SynologyMoviesPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static SynologyMoviesPlaylistSourceConfig getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<SynologyMoviesPlaylistSourceConfig>(
-          create);
+          SynologyMoviesPlaylistSourceConfig.$_createMessage);
   static SynologyMoviesPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -7320,7 +7813,7 @@ class SynologyTvShowsPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory SynologyTvShowsPlaylistSourceConfig({
     $fixnum.Int64? libraryId,
   }) {
-    final result = create();
+    final result = SynologyTvShowsPlaylistSourceConfig._();
     if (libraryId != null) result.libraryId = libraryId;
     return result;
   }
@@ -7330,16 +7823,16 @@ class SynologyTvShowsPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory SynologyTvShowsPlaylistSourceConfig.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SynologyTvShowsPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory SynologyTvShowsPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SynologyTvShowsPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SynologyTvShowsPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: SynologyTvShowsPlaylistSourceConfig.$_createMessage)
     ..aInt64(1, _omitFieldNames ? '' : 'libraryId')
     ..hasRequiredFields = false;
 
@@ -7356,14 +7849,20 @@ class SynologyTvShowsPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SynologyTvShowsPlaylistSourceConfig() / SynologyTvShowsPlaylistSourceConfig.new instead')
   static SynologyTvShowsPlaylistSourceConfig create() =>
       SynologyTvShowsPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      SynologyTvShowsPlaylistSourceConfig._();
   @$core.override
-  SynologyTvShowsPlaylistSourceConfig createEmptyInstance() => create();
+  SynologyTvShowsPlaylistSourceConfig createEmptyInstance() =>
+      SynologyTvShowsPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static SynologyTvShowsPlaylistSourceConfig getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          SynologyTvShowsPlaylistSourceConfig>(create);
+              SynologyTvShowsPlaylistSourceConfig>(
+          SynologyTvShowsPlaylistSourceConfig.$_createMessage);
   static SynologyTvShowsPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -7381,7 +7880,7 @@ class SynologyEpisodesPlaylistSourceConfig extends $pb.GeneratedMessage {
     $fixnum.Int64? libraryId,
     $fixnum.Int64? tvShowId,
   }) {
-    final result = create();
+    final result = SynologyEpisodesPlaylistSourceConfig._();
     if (libraryId != null) result.libraryId = libraryId;
     if (tvShowId != null) result.tvShowId = tvShowId;
     return result;
@@ -7392,16 +7891,16 @@ class SynologyEpisodesPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory SynologyEpisodesPlaylistSourceConfig.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SynologyEpisodesPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory SynologyEpisodesPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SynologyEpisodesPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SynologyEpisodesPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: SynologyEpisodesPlaylistSourceConfig.$_createMessage)
     ..aInt64(1, _omitFieldNames ? '' : 'libraryId')
     ..aInt64(2, _omitFieldNames ? '' : 'tvShowId')
     ..hasRequiredFields = false;
@@ -7419,14 +7918,20 @@ class SynologyEpisodesPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SynologyEpisodesPlaylistSourceConfig() / SynologyEpisodesPlaylistSourceConfig.new instead')
   static SynologyEpisodesPlaylistSourceConfig create() =>
       SynologyEpisodesPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      SynologyEpisodesPlaylistSourceConfig._();
   @$core.override
-  SynologyEpisodesPlaylistSourceConfig createEmptyInstance() => create();
+  SynologyEpisodesPlaylistSourceConfig createEmptyInstance() =>
+      SynologyEpisodesPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static SynologyEpisodesPlaylistSourceConfig getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          SynologyEpisodesPlaylistSourceConfig>(create);
+              SynologyEpisodesPlaylistSourceConfig>(
+          SynologyEpisodesPlaylistSourceConfig.$_createMessage);
   static SynologyEpisodesPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -7452,7 +7957,7 @@ class SynologyHomeVideosPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory SynologyHomeVideosPlaylistSourceConfig({
     $fixnum.Int64? libraryId,
   }) {
-    final result = create();
+    final result = SynologyHomeVideosPlaylistSourceConfig._();
     if (libraryId != null) result.libraryId = libraryId;
     return result;
   }
@@ -7462,16 +7967,17 @@ class SynologyHomeVideosPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory SynologyHomeVideosPlaylistSourceConfig.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SynologyHomeVideosPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory SynologyHomeVideosPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SynologyHomeVideosPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SynologyHomeVideosPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance:
+          SynologyHomeVideosPlaylistSourceConfig.$_createMessage)
     ..aInt64(1, _omitFieldNames ? '' : 'libraryId')
     ..hasRequiredFields = false;
 
@@ -7488,14 +7994,20 @@ class SynologyHomeVideosPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SynologyHomeVideosPlaylistSourceConfig() / SynologyHomeVideosPlaylistSourceConfig.new instead')
   static SynologyHomeVideosPlaylistSourceConfig create() =>
       SynologyHomeVideosPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      SynologyHomeVideosPlaylistSourceConfig._();
   @$core.override
-  SynologyHomeVideosPlaylistSourceConfig createEmptyInstance() => create();
+  SynologyHomeVideosPlaylistSourceConfig createEmptyInstance() =>
+      SynologyHomeVideosPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static SynologyHomeVideosPlaylistSourceConfig getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          SynologyHomeVideosPlaylistSourceConfig>(create);
+              SynologyHomeVideosPlaylistSourceConfig>(
+          SynologyHomeVideosPlaylistSourceConfig.$_createMessage);
   static SynologyHomeVideosPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -7512,7 +8024,7 @@ class SynologyTvRecordingsPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory SynologyTvRecordingsPlaylistSourceConfig({
     $fixnum.Int64? libraryId,
   }) {
-    final result = create();
+    final result = SynologyTvRecordingsPlaylistSourceConfig._();
     if (libraryId != null) result.libraryId = libraryId;
     return result;
   }
@@ -7522,16 +8034,18 @@ class SynologyTvRecordingsPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory SynologyTvRecordingsPlaylistSourceConfig.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SynologyTvRecordingsPlaylistSourceConfig()
+        ..mergeFromBuffer(data, registry);
   factory SynologyTvRecordingsPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SynologyTvRecordingsPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SynologyTvRecordingsPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance:
+          SynologyTvRecordingsPlaylistSourceConfig.$_createMessage)
     ..aInt64(1, _omitFieldNames ? '' : 'libraryId')
     ..hasRequiredFields = false;
 
@@ -7548,14 +8062,20 @@ class SynologyTvRecordingsPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SynologyTvRecordingsPlaylistSourceConfig() / SynologyTvRecordingsPlaylistSourceConfig.new instead')
   static SynologyTvRecordingsPlaylistSourceConfig create() =>
       SynologyTvRecordingsPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      SynologyTvRecordingsPlaylistSourceConfig._();
   @$core.override
-  SynologyTvRecordingsPlaylistSourceConfig createEmptyInstance() => create();
+  SynologyTvRecordingsPlaylistSourceConfig createEmptyInstance() =>
+      SynologyTvRecordingsPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static SynologyTvRecordingsPlaylistSourceConfig getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          SynologyTvRecordingsPlaylistSourceConfig>(create);
+              SynologyTvRecordingsPlaylistSourceConfig>(
+          SynologyTvRecordingsPlaylistSourceConfig.$_createMessage);
   static SynologyTvRecordingsPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -7589,7 +8109,7 @@ class SynologyPlaylistSourceConfig extends $pb.GeneratedMessage {
     SynologyTvRecordingsPlaylistSourceConfig? tvRecordings,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = SynologyPlaylistSourceConfig._();
     if (serverId != null) result.serverId = serverId;
     if (files != null) result.files = files;
     if (movies != null) result.movies = movies;
@@ -7605,10 +8125,10 @@ class SynologyPlaylistSourceConfig extends $pb.GeneratedMessage {
 
   factory SynologyPlaylistSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SynologyPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory SynologyPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SynologyPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, SynologyPlaylistSourceConfig_Source>
       _SynologyPlaylistSourceConfig_SourceByTag = {
@@ -7624,26 +8144,26 @@ class SynologyPlaylistSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'SynologyPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: SynologyPlaylistSourceConfig.$_createMessage)
     ..oo(0, [2, 3, 4, 5, 6, 7])
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOM<SynologyFilesPlaylistSourceConfig>(2, _omitFieldNames ? '' : 'files',
-        subBuilder: SynologyFilesPlaylistSourceConfig.create)
+        subBuilder: SynologyFilesPlaylistSourceConfig.$_createMessage)
     ..aOM<SynologyMoviesPlaylistSourceConfig>(
         3, _omitFieldNames ? '' : 'movies',
-        subBuilder: SynologyMoviesPlaylistSourceConfig.create)
+        subBuilder: SynologyMoviesPlaylistSourceConfig.$_createMessage)
     ..aOM<SynologyTvShowsPlaylistSourceConfig>(
         4, _omitFieldNames ? '' : 'tvShows',
-        subBuilder: SynologyTvShowsPlaylistSourceConfig.create)
+        subBuilder: SynologyTvShowsPlaylistSourceConfig.$_createMessage)
     ..aOM<SynologyEpisodesPlaylistSourceConfig>(
         5, _omitFieldNames ? '' : 'episodes',
-        subBuilder: SynologyEpisodesPlaylistSourceConfig.create)
+        subBuilder: SynologyEpisodesPlaylistSourceConfig.$_createMessage)
     ..aOM<SynologyHomeVideosPlaylistSourceConfig>(
         6, _omitFieldNames ? '' : 'homeVideos',
-        subBuilder: SynologyHomeVideosPlaylistSourceConfig.create)
+        subBuilder: SynologyHomeVideosPlaylistSourceConfig.$_createMessage)
     ..aOM<SynologyTvRecordingsPlaylistSourceConfig>(
         7, _omitFieldNames ? '' : 'tvRecordings',
-        subBuilder: SynologyTvRecordingsPlaylistSourceConfig.create)
+        subBuilder: SynologyTvRecordingsPlaylistSourceConfig.$_createMessage)
     ..aE<PlaybackProxyMode>(8, _omitFieldNames ? '' : 'proxyMode',
         enumValues: PlaybackProxyMode.values)
     ..hasRequiredFields = false;
@@ -7661,13 +8181,19 @@ class SynologyPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SynologyPlaylistSourceConfig() / SynologyPlaylistSourceConfig.new instead')
   static SynologyPlaylistSourceConfig create() =>
       SynologyPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      SynologyPlaylistSourceConfig._();
   @$core.override
-  SynologyPlaylistSourceConfig createEmptyInstance() => create();
+  SynologyPlaylistSourceConfig createEmptyInstance() =>
+      SynologyPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static SynologyPlaylistSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<SynologyPlaylistSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<SynologyPlaylistSourceConfig>(
+          SynologyPlaylistSourceConfig.$_createMessage);
   static SynologyPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(2)
@@ -7782,7 +8308,7 @@ class NextcloudMediaSourceConfig extends $pb.GeneratedMessage {
     $fixnum.Int64? fileId,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = NextcloudMediaSourceConfig._();
     if (serverId != null) result.serverId = serverId;
     if (path != null) result.path = path;
     if (fileId != null) result.fileId = fileId;
@@ -7794,16 +8320,16 @@ class NextcloudMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory NextcloudMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      NextcloudMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory NextcloudMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      NextcloudMediaSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'NextcloudMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: NextcloudMediaSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOS(2, _omitFieldNames ? '' : 'path')
     ..a<$fixnum.Int64>(3, _omitFieldNames ? '' : 'fileId', $pb.PbFieldType.OU6,
@@ -7825,12 +8351,18 @@ class NextcloudMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use NextcloudMediaSourceConfig() / NextcloudMediaSourceConfig.new instead')
   static NextcloudMediaSourceConfig create() => NextcloudMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      NextcloudMediaSourceConfig._();
   @$core.override
-  NextcloudMediaSourceConfig createEmptyInstance() => create();
+  NextcloudMediaSourceConfig createEmptyInstance() =>
+      NextcloudMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static NextcloudMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<NextcloudMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<NextcloudMediaSourceConfig>(
+          NextcloudMediaSourceConfig.$_createMessage);
   static NextcloudMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -7874,7 +8406,7 @@ class NextcloudFolderPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory NextcloudFolderPlaylistSourceConfig({
     $core.String? path,
   }) {
-    final result = create();
+    final result = NextcloudFolderPlaylistSourceConfig._();
     if (path != null) result.path = path;
     return result;
   }
@@ -7884,16 +8416,16 @@ class NextcloudFolderPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory NextcloudFolderPlaylistSourceConfig.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      NextcloudFolderPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory NextcloudFolderPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      NextcloudFolderPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'NextcloudFolderPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: NextcloudFolderPlaylistSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'path')
     ..hasRequiredFields = false;
 
@@ -7910,14 +8442,20 @@ class NextcloudFolderPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use NextcloudFolderPlaylistSourceConfig() / NextcloudFolderPlaylistSourceConfig.new instead')
   static NextcloudFolderPlaylistSourceConfig create() =>
       NextcloudFolderPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      NextcloudFolderPlaylistSourceConfig._();
   @$core.override
-  NextcloudFolderPlaylistSourceConfig createEmptyInstance() => create();
+  NextcloudFolderPlaylistSourceConfig createEmptyInstance() =>
+      NextcloudFolderPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static NextcloudFolderPlaylistSourceConfig getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          NextcloudFolderPlaylistSourceConfig>(create);
+              NextcloudFolderPlaylistSourceConfig>(
+          NextcloudFolderPlaylistSourceConfig.$_createMessage);
   static NextcloudFolderPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -7931,23 +8469,25 @@ class NextcloudFolderPlaylistSourceConfig extends $pb.GeneratedMessage {
 }
 
 class NextcloudFavoritesPlaylistSourceConfig extends $pb.GeneratedMessage {
-  factory NextcloudFavoritesPlaylistSourceConfig() => create();
+  factory NextcloudFavoritesPlaylistSourceConfig() =>
+      NextcloudFavoritesPlaylistSourceConfig._();
 
   NextcloudFavoritesPlaylistSourceConfig._();
 
   factory NextcloudFavoritesPlaylistSourceConfig.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      NextcloudFavoritesPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory NextcloudFavoritesPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      NextcloudFavoritesPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'NextcloudFavoritesPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance:
+          NextcloudFavoritesPlaylistSourceConfig.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -7963,14 +8503,20 @@ class NextcloudFavoritesPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use NextcloudFavoritesPlaylistSourceConfig() / NextcloudFavoritesPlaylistSourceConfig.new instead')
   static NextcloudFavoritesPlaylistSourceConfig create() =>
       NextcloudFavoritesPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      NextcloudFavoritesPlaylistSourceConfig._();
   @$core.override
-  NextcloudFavoritesPlaylistSourceConfig createEmptyInstance() => create();
+  NextcloudFavoritesPlaylistSourceConfig createEmptyInstance() =>
+      NextcloudFavoritesPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static NextcloudFavoritesPlaylistSourceConfig getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          NextcloudFavoritesPlaylistSourceConfig>(create);
+              NextcloudFavoritesPlaylistSourceConfig>(
+          NextcloudFavoritesPlaylistSourceConfig.$_createMessage);
   static NextcloudFavoritesPlaylistSourceConfig? _defaultInstance;
 }
 
@@ -7979,7 +8525,7 @@ class NextcloudSearchPlaylistSourceConfig extends $pb.GeneratedMessage {
     $core.String? path,
     $core.String? query,
   }) {
-    final result = create();
+    final result = NextcloudSearchPlaylistSourceConfig._();
     if (path != null) result.path = path;
     if (query != null) result.query = query;
     return result;
@@ -7990,16 +8536,16 @@ class NextcloudSearchPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory NextcloudSearchPlaylistSourceConfig.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      NextcloudSearchPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory NextcloudSearchPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      NextcloudSearchPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'NextcloudSearchPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: NextcloudSearchPlaylistSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'path')
     ..aOS(2, _omitFieldNames ? '' : 'query')
     ..hasRequiredFields = false;
@@ -8017,14 +8563,20 @@ class NextcloudSearchPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use NextcloudSearchPlaylistSourceConfig() / NextcloudSearchPlaylistSourceConfig.new instead')
   static NextcloudSearchPlaylistSourceConfig create() =>
       NextcloudSearchPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      NextcloudSearchPlaylistSourceConfig._();
   @$core.override
-  NextcloudSearchPlaylistSourceConfig createEmptyInstance() => create();
+  NextcloudSearchPlaylistSourceConfig createEmptyInstance() =>
+      NextcloudSearchPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static NextcloudSearchPlaylistSourceConfig getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          NextcloudSearchPlaylistSourceConfig>(create);
+              NextcloudSearchPlaylistSourceConfig>(
+          NextcloudSearchPlaylistSourceConfig.$_createMessage);
   static NextcloudSearchPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -8056,7 +8608,7 @@ class NextcloudPlaylistSourceConfig extends $pb.GeneratedMessage {
     NextcloudSearchPlaylistSourceConfig? search,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = NextcloudPlaylistSourceConfig._();
     if (serverId != null) result.serverId = serverId;
     if (folder != null) result.folder = folder;
     if (favorites != null) result.favorites = favorites;
@@ -8069,10 +8621,10 @@ class NextcloudPlaylistSourceConfig extends $pb.GeneratedMessage {
 
   factory NextcloudPlaylistSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      NextcloudPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory NextcloudPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      NextcloudPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, NextcloudPlaylistSourceConfig_Source>
       _NextcloudPlaylistSourceConfig_SourceByTag = {
@@ -8085,18 +8637,18 @@ class NextcloudPlaylistSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'NextcloudPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: NextcloudPlaylistSourceConfig.$_createMessage)
     ..oo(0, [2, 3, 4])
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOM<NextcloudFolderPlaylistSourceConfig>(
         2, _omitFieldNames ? '' : 'folder',
-        subBuilder: NextcloudFolderPlaylistSourceConfig.create)
+        subBuilder: NextcloudFolderPlaylistSourceConfig.$_createMessage)
     ..aOM<NextcloudFavoritesPlaylistSourceConfig>(
         3, _omitFieldNames ? '' : 'favorites',
-        subBuilder: NextcloudFavoritesPlaylistSourceConfig.create)
+        subBuilder: NextcloudFavoritesPlaylistSourceConfig.$_createMessage)
     ..aOM<NextcloudSearchPlaylistSourceConfig>(
         4, _omitFieldNames ? '' : 'search',
-        subBuilder: NextcloudSearchPlaylistSourceConfig.create)
+        subBuilder: NextcloudSearchPlaylistSourceConfig.$_createMessage)
     ..aE<PlaybackProxyMode>(5, _omitFieldNames ? '' : 'proxyMode',
         enumValues: PlaybackProxyMode.values)
     ..hasRequiredFields = false;
@@ -8114,13 +8666,19 @@ class NextcloudPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use NextcloudPlaylistSourceConfig() / NextcloudPlaylistSourceConfig.new instead')
   static NextcloudPlaylistSourceConfig create() =>
       NextcloudPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      NextcloudPlaylistSourceConfig._();
   @$core.override
-  NextcloudPlaylistSourceConfig createEmptyInstance() => create();
+  NextcloudPlaylistSourceConfig createEmptyInstance() =>
+      NextcloudPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static NextcloudPlaylistSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<NextcloudPlaylistSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<NextcloudPlaylistSourceConfig>(
+          NextcloudPlaylistSourceConfig.$_createMessage);
   static NextcloudPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(2)
@@ -8195,7 +8753,7 @@ class SeafileMediaSourceConfig extends $pb.GeneratedMessage {
     $core.bool? hasThumbnail,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = SeafileMediaSourceConfig._();
     if (serverId != null) result.serverId = serverId;
     if (repositoryId != null) result.repositoryId = repositoryId;
     if (path != null) result.path = path;
@@ -8209,16 +8767,16 @@ class SeafileMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory SeafileMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SeafileMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory SeafileMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SeafileMediaSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SeafileMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: SeafileMediaSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOS(2, _omitFieldNames ? '' : 'repositoryId')
     ..aOS(3, _omitFieldNames ? '' : 'path')
@@ -8240,12 +8798,17 @@ class SeafileMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SeafileMediaSourceConfig() / SeafileMediaSourceConfig.new instead')
   static SeafileMediaSourceConfig create() => SeafileMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => SeafileMediaSourceConfig._();
   @$core.override
-  SeafileMediaSourceConfig createEmptyInstance() => create();
+  SeafileMediaSourceConfig createEmptyInstance() =>
+      SeafileMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static SeafileMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<SeafileMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<SeafileMediaSourceConfig>(
+          SeafileMediaSourceConfig.$_createMessage);
   static SeafileMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -8308,7 +8871,7 @@ class SeafileFolderPlaylistSourceConfig extends $pb.GeneratedMessage {
     $core.String? repositoryId,
     $core.String? path,
   }) {
-    final result = create();
+    final result = SeafileFolderPlaylistSourceConfig._();
     if (repositoryId != null) result.repositoryId = repositoryId;
     if (path != null) result.path = path;
     return result;
@@ -8319,16 +8882,16 @@ class SeafileFolderPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory SeafileFolderPlaylistSourceConfig.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SeafileFolderPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory SeafileFolderPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SeafileFolderPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SeafileFolderPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: SeafileFolderPlaylistSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'repositoryId')
     ..aOS(2, _omitFieldNames ? '' : 'path')
     ..hasRequiredFields = false;
@@ -8346,14 +8909,19 @@ class SeafileFolderPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SeafileFolderPlaylistSourceConfig() / SeafileFolderPlaylistSourceConfig.new instead')
   static SeafileFolderPlaylistSourceConfig create() =>
       SeafileFolderPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      SeafileFolderPlaylistSourceConfig._();
   @$core.override
-  SeafileFolderPlaylistSourceConfig createEmptyInstance() => create();
+  SeafileFolderPlaylistSourceConfig createEmptyInstance() =>
+      SeafileFolderPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static SeafileFolderPlaylistSourceConfig getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<SeafileFolderPlaylistSourceConfig>(
-          create);
+          SeafileFolderPlaylistSourceConfig.$_createMessage);
   static SeafileFolderPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -8376,23 +8944,24 @@ class SeafileFolderPlaylistSourceConfig extends $pb.GeneratedMessage {
 }
 
 class SeafileStarredPlaylistSourceConfig extends $pb.GeneratedMessage {
-  factory SeafileStarredPlaylistSourceConfig() => create();
+  factory SeafileStarredPlaylistSourceConfig() =>
+      SeafileStarredPlaylistSourceConfig._();
 
   SeafileStarredPlaylistSourceConfig._();
 
   factory SeafileStarredPlaylistSourceConfig.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SeafileStarredPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory SeafileStarredPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SeafileStarredPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SeafileStarredPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: SeafileStarredPlaylistSourceConfig.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -8408,14 +8977,19 @@ class SeafileStarredPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SeafileStarredPlaylistSourceConfig() / SeafileStarredPlaylistSourceConfig.new instead')
   static SeafileStarredPlaylistSourceConfig create() =>
       SeafileStarredPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      SeafileStarredPlaylistSourceConfig._();
   @$core.override
-  SeafileStarredPlaylistSourceConfig createEmptyInstance() => create();
+  SeafileStarredPlaylistSourceConfig createEmptyInstance() =>
+      SeafileStarredPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static SeafileStarredPlaylistSourceConfig getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<SeafileStarredPlaylistSourceConfig>(
-          create);
+          SeafileStarredPlaylistSourceConfig.$_createMessage);
   static SeafileStarredPlaylistSourceConfig? _defaultInstance;
 }
 
@@ -8424,7 +8998,7 @@ class SeafileSearchPlaylistSourceConfig extends $pb.GeneratedMessage {
     $core.String? repositoryId,
     $core.String? query,
   }) {
-    final result = create();
+    final result = SeafileSearchPlaylistSourceConfig._();
     if (repositoryId != null) result.repositoryId = repositoryId;
     if (query != null) result.query = query;
     return result;
@@ -8435,16 +9009,16 @@ class SeafileSearchPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory SeafileSearchPlaylistSourceConfig.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SeafileSearchPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory SeafileSearchPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SeafileSearchPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SeafileSearchPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: SeafileSearchPlaylistSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'repositoryId')
     ..aOS(2, _omitFieldNames ? '' : 'query')
     ..hasRequiredFields = false;
@@ -8462,14 +9036,19 @@ class SeafileSearchPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SeafileSearchPlaylistSourceConfig() / SeafileSearchPlaylistSourceConfig.new instead')
   static SeafileSearchPlaylistSourceConfig create() =>
       SeafileSearchPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      SeafileSearchPlaylistSourceConfig._();
   @$core.override
-  SeafileSearchPlaylistSourceConfig createEmptyInstance() => create();
+  SeafileSearchPlaylistSourceConfig createEmptyInstance() =>
+      SeafileSearchPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static SeafileSearchPlaylistSourceConfig getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<SeafileSearchPlaylistSourceConfig>(
-          create);
+          SeafileSearchPlaylistSourceConfig.$_createMessage);
   static SeafileSearchPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -8501,7 +9080,7 @@ class SeafilePlaylistSourceConfig extends $pb.GeneratedMessage {
     SeafileSearchPlaylistSourceConfig? search,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = SeafilePlaylistSourceConfig._();
     if (serverId != null) result.serverId = serverId;
     if (folder != null) result.folder = folder;
     if (starred != null) result.starred = starred;
@@ -8514,10 +9093,10 @@ class SeafilePlaylistSourceConfig extends $pb.GeneratedMessage {
 
   factory SeafilePlaylistSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SeafilePlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory SeafilePlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SeafilePlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, SeafilePlaylistSourceConfig_Source>
       _SeafilePlaylistSourceConfig_SourceByTag = {
@@ -8530,16 +9109,16 @@ class SeafilePlaylistSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'SeafilePlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: SeafilePlaylistSourceConfig.$_createMessage)
     ..oo(0, [2, 3, 4])
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOM<SeafileFolderPlaylistSourceConfig>(2, _omitFieldNames ? '' : 'folder',
-        subBuilder: SeafileFolderPlaylistSourceConfig.create)
+        subBuilder: SeafileFolderPlaylistSourceConfig.$_createMessage)
     ..aOM<SeafileStarredPlaylistSourceConfig>(
         3, _omitFieldNames ? '' : 'starred',
-        subBuilder: SeafileStarredPlaylistSourceConfig.create)
+        subBuilder: SeafileStarredPlaylistSourceConfig.$_createMessage)
     ..aOM<SeafileSearchPlaylistSourceConfig>(4, _omitFieldNames ? '' : 'search',
-        subBuilder: SeafileSearchPlaylistSourceConfig.create)
+        subBuilder: SeafileSearchPlaylistSourceConfig.$_createMessage)
     ..aE<PlaybackProxyMode>(5, _omitFieldNames ? '' : 'proxyMode',
         enumValues: PlaybackProxyMode.values)
     ..hasRequiredFields = false;
@@ -8557,13 +9136,19 @@ class SeafilePlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SeafilePlaylistSourceConfig() / SeafilePlaylistSourceConfig.new instead')
   static SeafilePlaylistSourceConfig create() =>
       SeafilePlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      SeafilePlaylistSourceConfig._();
   @$core.override
-  SeafilePlaylistSourceConfig createEmptyInstance() => create();
+  SeafilePlaylistSourceConfig createEmptyInstance() =>
+      SeafilePlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static SeafilePlaylistSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<SeafilePlaylistSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<SeafilePlaylistSourceConfig>(
+          SeafilePlaylistSourceConfig.$_createMessage);
   static SeafilePlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(2)
@@ -8634,7 +9219,7 @@ class TrueNasMediaSourceConfig extends $pb.GeneratedMessage {
     $core.String? path,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = TrueNasMediaSourceConfig._();
     if (serverId != null) result.serverId = serverId;
     if (path != null) result.path = path;
     if (proxyMode != null) result.proxyMode = proxyMode;
@@ -8645,16 +9230,16 @@ class TrueNasMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory TrueNasMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TrueNasMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory TrueNasMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TrueNasMediaSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TrueNasMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: TrueNasMediaSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOS(2, _omitFieldNames ? '' : 'path')
     ..aE<PlaybackProxyMode>(3, _omitFieldNames ? '' : 'proxyMode',
@@ -8673,12 +9258,17 @@ class TrueNasMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TrueNasMediaSourceConfig() / TrueNasMediaSourceConfig.new instead')
   static TrueNasMediaSourceConfig create() => TrueNasMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => TrueNasMediaSourceConfig._();
   @$core.override
-  TrueNasMediaSourceConfig createEmptyInstance() => create();
+  TrueNasMediaSourceConfig createEmptyInstance() =>
+      TrueNasMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static TrueNasMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TrueNasMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<TrueNasMediaSourceConfig>(
+          TrueNasMediaSourceConfig.$_createMessage);
   static TrueNasMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -8713,7 +9303,7 @@ class TrueNasFolderPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory TrueNasFolderPlaylistSourceConfig({
     $core.String? path,
   }) {
-    final result = create();
+    final result = TrueNasFolderPlaylistSourceConfig._();
     if (path != null) result.path = path;
     return result;
   }
@@ -8723,16 +9313,16 @@ class TrueNasFolderPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory TrueNasFolderPlaylistSourceConfig.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TrueNasFolderPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory TrueNasFolderPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TrueNasFolderPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TrueNasFolderPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: TrueNasFolderPlaylistSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'path')
     ..hasRequiredFields = false;
 
@@ -8749,14 +9339,19 @@ class TrueNasFolderPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TrueNasFolderPlaylistSourceConfig() / TrueNasFolderPlaylistSourceConfig.new instead')
   static TrueNasFolderPlaylistSourceConfig create() =>
       TrueNasFolderPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      TrueNasFolderPlaylistSourceConfig._();
   @$core.override
-  TrueNasFolderPlaylistSourceConfig createEmptyInstance() => create();
+  TrueNasFolderPlaylistSourceConfig createEmptyInstance() =>
+      TrueNasFolderPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static TrueNasFolderPlaylistSourceConfig getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<TrueNasFolderPlaylistSourceConfig>(
-          create);
+          TrueNasFolderPlaylistSourceConfig.$_createMessage);
   static TrueNasFolderPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -8774,7 +9369,7 @@ class TrueNasSearchPlaylistSourceConfig extends $pb.GeneratedMessage {
     $core.String? path,
     $core.String? query,
   }) {
-    final result = create();
+    final result = TrueNasSearchPlaylistSourceConfig._();
     if (path != null) result.path = path;
     if (query != null) result.query = query;
     return result;
@@ -8785,16 +9380,16 @@ class TrueNasSearchPlaylistSourceConfig extends $pb.GeneratedMessage {
   factory TrueNasSearchPlaylistSourceConfig.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TrueNasSearchPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory TrueNasSearchPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TrueNasSearchPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TrueNasSearchPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: TrueNasSearchPlaylistSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'path')
     ..aOS(2, _omitFieldNames ? '' : 'query')
     ..hasRequiredFields = false;
@@ -8812,14 +9407,19 @@ class TrueNasSearchPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TrueNasSearchPlaylistSourceConfig() / TrueNasSearchPlaylistSourceConfig.new instead')
   static TrueNasSearchPlaylistSourceConfig create() =>
       TrueNasSearchPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      TrueNasSearchPlaylistSourceConfig._();
   @$core.override
-  TrueNasSearchPlaylistSourceConfig createEmptyInstance() => create();
+  TrueNasSearchPlaylistSourceConfig createEmptyInstance() =>
+      TrueNasSearchPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static TrueNasSearchPlaylistSourceConfig getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<TrueNasSearchPlaylistSourceConfig>(
-          create);
+          TrueNasSearchPlaylistSourceConfig.$_createMessage);
   static TrueNasSearchPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -8850,7 +9450,7 @@ class TrueNasPlaylistSourceConfig extends $pb.GeneratedMessage {
     TrueNasSearchPlaylistSourceConfig? search,
     PlaybackProxyMode? proxyMode,
   }) {
-    final result = create();
+    final result = TrueNasPlaylistSourceConfig._();
     if (serverId != null) result.serverId = serverId;
     if (folder != null) result.folder = folder;
     if (search != null) result.search = search;
@@ -8862,10 +9462,10 @@ class TrueNasPlaylistSourceConfig extends $pb.GeneratedMessage {
 
   factory TrueNasPlaylistSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TrueNasPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory TrueNasPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TrueNasPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, TrueNasPlaylistSourceConfig_Source>
       _TrueNasPlaylistSourceConfig_SourceByTag = {
@@ -8877,13 +9477,13 @@ class TrueNasPlaylistSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'TrueNasPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: TrueNasPlaylistSourceConfig.$_createMessage)
     ..oo(0, [2, 3])
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOM<TrueNasFolderPlaylistSourceConfig>(2, _omitFieldNames ? '' : 'folder',
-        subBuilder: TrueNasFolderPlaylistSourceConfig.create)
+        subBuilder: TrueNasFolderPlaylistSourceConfig.$_createMessage)
     ..aOM<TrueNasSearchPlaylistSourceConfig>(3, _omitFieldNames ? '' : 'search',
-        subBuilder: TrueNasSearchPlaylistSourceConfig.create)
+        subBuilder: TrueNasSearchPlaylistSourceConfig.$_createMessage)
     ..aE<PlaybackProxyMode>(4, _omitFieldNames ? '' : 'proxyMode',
         enumValues: PlaybackProxyMode.values)
     ..hasRequiredFields = false;
@@ -8901,13 +9501,19 @@ class TrueNasPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TrueNasPlaylistSourceConfig() / TrueNasPlaylistSourceConfig.new instead')
   static TrueNasPlaylistSourceConfig create() =>
       TrueNasPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      TrueNasPlaylistSourceConfig._();
   @$core.override
-  TrueNasPlaylistSourceConfig createEmptyInstance() => create();
+  TrueNasPlaylistSourceConfig createEmptyInstance() =>
+      TrueNasPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static TrueNasPlaylistSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TrueNasPlaylistSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<TrueNasPlaylistSourceConfig>(
+          TrueNasPlaylistSourceConfig.$_createMessage);
   static TrueNasPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(2)
@@ -8964,7 +9570,7 @@ class TikTokVideoSourceConfig extends $pb.GeneratedMessage {
     $core.String? videoId,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = TikTokVideoSourceConfig._();
     if (videoId != null) result.videoId = videoId;
     if (shared != null) result.shared = shared;
     return result;
@@ -8974,16 +9580,16 @@ class TikTokVideoSourceConfig extends $pb.GeneratedMessage {
 
   factory TikTokVideoSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TikTokVideoSourceConfig()..mergeFromBuffer(data, registry);
   factory TikTokVideoSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TikTokVideoSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TikTokVideoSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: TikTokVideoSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'videoId')
     ..aOB(2, _omitFieldNames ? '' : 'shared')
     ..hasRequiredFields = false;
@@ -9000,12 +9606,16 @@ class TikTokVideoSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TikTokVideoSourceConfig() / TikTokVideoSourceConfig.new instead')
   static TikTokVideoSourceConfig create() => TikTokVideoSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => TikTokVideoSourceConfig._();
   @$core.override
-  TikTokVideoSourceConfig createEmptyInstance() => create();
+  TikTokVideoSourceConfig createEmptyInstance() => TikTokVideoSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static TikTokVideoSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TikTokVideoSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<TikTokVideoSourceConfig>(
+          TikTokVideoSourceConfig.$_createMessage);
   static TikTokVideoSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -9032,7 +9642,7 @@ class TikTokLiveSourceConfig extends $pb.GeneratedMessage {
     $core.String? uniqueId,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = TikTokLiveSourceConfig._();
     if (uniqueId != null) result.uniqueId = uniqueId;
     if (shared != null) result.shared = shared;
     return result;
@@ -9042,16 +9652,16 @@ class TikTokLiveSourceConfig extends $pb.GeneratedMessage {
 
   factory TikTokLiveSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TikTokLiveSourceConfig()..mergeFromBuffer(data, registry);
   factory TikTokLiveSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TikTokLiveSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TikTokLiveSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: TikTokLiveSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'uniqueId')
     ..aOB(2, _omitFieldNames ? '' : 'shared')
     ..hasRequiredFields = false;
@@ -9068,12 +9678,16 @@ class TikTokLiveSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TikTokLiveSourceConfig() / TikTokLiveSourceConfig.new instead')
   static TikTokLiveSourceConfig create() => TikTokLiveSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => TikTokLiveSourceConfig._();
   @$core.override
-  TikTokLiveSourceConfig createEmptyInstance() => create();
+  TikTokLiveSourceConfig createEmptyInstance() => TikTokLiveSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static TikTokLiveSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TikTokLiveSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<TikTokLiveSourceConfig>(
+          TikTokLiveSourceConfig.$_createMessage);
   static TikTokLiveSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -9102,7 +9716,7 @@ class TikTokMediaSourceConfig extends $pb.GeneratedMessage {
     TikTokVideoSourceConfig? video,
     TikTokLiveSourceConfig? live,
   }) {
-    final result = create();
+    final result = TikTokMediaSourceConfig._();
     if (video != null) result.video = video;
     if (live != null) result.live = live;
     return result;
@@ -9112,10 +9726,10 @@ class TikTokMediaSourceConfig extends $pb.GeneratedMessage {
 
   factory TikTokMediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TikTokMediaSourceConfig()..mergeFromBuffer(data, registry);
   factory TikTokMediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TikTokMediaSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, TikTokMediaSourceConfig_Source>
       _TikTokMediaSourceConfig_SourceByTag = {
@@ -9127,12 +9741,12 @@ class TikTokMediaSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'TikTokMediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: TikTokMediaSourceConfig.$_createMessage)
     ..oo(0, [1, 2])
     ..aOM<TikTokVideoSourceConfig>(1, _omitFieldNames ? '' : 'video',
-        subBuilder: TikTokVideoSourceConfig.create)
+        subBuilder: TikTokVideoSourceConfig.$_createMessage)
     ..aOM<TikTokLiveSourceConfig>(2, _omitFieldNames ? '' : 'live',
-        subBuilder: TikTokLiveSourceConfig.create)
+        subBuilder: TikTokLiveSourceConfig.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -9147,12 +9761,16 @@ class TikTokMediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TikTokMediaSourceConfig() / TikTokMediaSourceConfig.new instead')
   static TikTokMediaSourceConfig create() => TikTokMediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => TikTokMediaSourceConfig._();
   @$core.override
-  TikTokMediaSourceConfig createEmptyInstance() => create();
+  TikTokMediaSourceConfig createEmptyInstance() => TikTokMediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static TikTokMediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TikTokMediaSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<TikTokMediaSourceConfig>(
+          TikTokMediaSourceConfig.$_createMessage);
   static TikTokMediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -9191,7 +9809,7 @@ class TikTokPlaylistSourceConfig extends $pb.GeneratedMessage {
     $core.String? secUid,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = TikTokPlaylistSourceConfig._();
     if (secUid != null) result.secUid = secUid;
     if (shared != null) result.shared = shared;
     return result;
@@ -9201,16 +9819,16 @@ class TikTokPlaylistSourceConfig extends $pb.GeneratedMessage {
 
   factory TikTokPlaylistSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TikTokPlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory TikTokPlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TikTokPlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TikTokPlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: TikTokPlaylistSourceConfig.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'secUid')
     ..aOB(2, _omitFieldNames ? '' : 'shared')
     ..hasRequiredFields = false;
@@ -9228,12 +9846,18 @@ class TikTokPlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TikTokPlaylistSourceConfig() / TikTokPlaylistSourceConfig.new instead')
   static TikTokPlaylistSourceConfig create() => TikTokPlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      TikTokPlaylistSourceConfig._();
   @$core.override
-  TikTokPlaylistSourceConfig createEmptyInstance() => create();
+  TikTokPlaylistSourceConfig createEmptyInstance() =>
+      TikTokPlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static TikTokPlaylistSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TikTokPlaylistSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<TikTokPlaylistSourceConfig>(
+          TikTokPlaylistSourceConfig.$_createMessage);
   static TikTokPlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -9304,7 +9928,7 @@ class MediaSourceConfig extends $pb.GeneratedMessage {
     YoutubeMediaSourceConfig? youtube,
     TikTokMediaSourceConfig? tiktok,
   }) {
-    final result = create();
+    final result = MediaSourceConfig._();
     if (directUrl != null) result.directUrl = directUrl;
     if (bilibili != null) result.bilibili = bilibili;
     if (alist != null) result.alist = alist;
@@ -9333,10 +9957,10 @@ class MediaSourceConfig extends $pb.GeneratedMessage {
 
   factory MediaSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      MediaSourceConfig()..mergeFromBuffer(data, registry);
   factory MediaSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      MediaSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, MediaSourceConfig_Provider>
       _MediaSourceConfig_ProviderByTag = {
@@ -9367,7 +9991,7 @@ class MediaSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'MediaSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: MediaSourceConfig.$_createMessage)
     ..oo(0, [
       1,
       2,
@@ -9392,47 +10016,47 @@ class MediaSourceConfig extends $pb.GeneratedMessage {
       21
     ])
     ..aOM<DirectUrlMediaSourceConfig>(1, _omitFieldNames ? '' : 'directUrl',
-        subBuilder: DirectUrlMediaSourceConfig.create)
+        subBuilder: DirectUrlMediaSourceConfig.$_createMessage)
     ..aOM<BilibiliMediaSourceConfig>(2, _omitFieldNames ? '' : 'bilibili',
-        subBuilder: BilibiliMediaSourceConfig.create)
+        subBuilder: BilibiliMediaSourceConfig.$_createMessage)
     ..aOM<AlistMediaSourceConfig>(3, _omitFieldNames ? '' : 'alist',
-        subBuilder: AlistMediaSourceConfig.create)
+        subBuilder: AlistMediaSourceConfig.$_createMessage)
     ..aOM<EmbyMediaSourceConfig>(4, _omitFieldNames ? '' : 'emby',
-        subBuilder: EmbyMediaSourceConfig.create)
+        subBuilder: EmbyMediaSourceConfig.$_createMessage)
     ..aOM<RtmpMediaSourceConfig>(5, _omitFieldNames ? '' : 'rtmp',
-        subBuilder: RtmpMediaSourceConfig.create)
+        subBuilder: RtmpMediaSourceConfig.$_createMessage)
     ..aOM<LiveProxyMediaSourceConfig>(6, _omitFieldNames ? '' : 'liveProxy',
-        subBuilder: LiveProxyMediaSourceConfig.create)
+        subBuilder: LiveProxyMediaSourceConfig.$_createMessage)
     ..aOM<CloudreveMediaSourceConfig>(7, _omitFieldNames ? '' : 'cloudreve',
-        subBuilder: CloudreveMediaSourceConfig.create)
+        subBuilder: CloudreveMediaSourceConfig.$_createMessage)
     ..aOM<TwitchMediaSourceConfig>(8, _omitFieldNames ? '' : 'twitch',
-        subBuilder: TwitchMediaSourceConfig.create)
+        subBuilder: TwitchMediaSourceConfig.$_createMessage)
     ..aOM<HuyaMediaSourceConfig>(9, _omitFieldNames ? '' : 'huya',
-        subBuilder: HuyaMediaSourceConfig.create)
+        subBuilder: HuyaMediaSourceConfig.$_createMessage)
     ..aOM<DouyuMediaSourceConfig>(10, _omitFieldNames ? '' : 'douyu',
-        subBuilder: DouyuMediaSourceConfig.create)
+        subBuilder: DouyuMediaSourceConfig.$_createMessage)
     ..aOM<DouyinMediaSourceConfig>(11, _omitFieldNames ? '' : 'douyin',
-        subBuilder: DouyinMediaSourceConfig.create)
+        subBuilder: DouyinMediaSourceConfig.$_createMessage)
     ..aOM<AcFunMediaSourceConfig>(12, _omitFieldNames ? '' : 'acFun',
-        subBuilder: AcFunMediaSourceConfig.create)
+        subBuilder: AcFunMediaSourceConfig.$_createMessage)
     ..aOM<CctvMediaSourceConfig>(13, _omitFieldNames ? '' : 'cctv',
-        subBuilder: CctvMediaSourceConfig.create)
+        subBuilder: CctvMediaSourceConfig.$_createMessage)
     ..aOM<FnosMediaSourceConfig>(14, _omitFieldNames ? '' : 'fnos',
-        subBuilder: FnosMediaSourceConfig.create)
+        subBuilder: FnosMediaSourceConfig.$_createMessage)
     ..aOM<QnapMediaSourceConfig>(15, _omitFieldNames ? '' : 'qnap',
-        subBuilder: QnapMediaSourceConfig.create)
+        subBuilder: QnapMediaSourceConfig.$_createMessage)
     ..aOM<SynologyMediaSourceConfig>(16, _omitFieldNames ? '' : 'synology',
-        subBuilder: SynologyMediaSourceConfig.create)
+        subBuilder: SynologyMediaSourceConfig.$_createMessage)
     ..aOM<NextcloudMediaSourceConfig>(17, _omitFieldNames ? '' : 'nextcloud',
-        subBuilder: NextcloudMediaSourceConfig.create)
+        subBuilder: NextcloudMediaSourceConfig.$_createMessage)
     ..aOM<SeafileMediaSourceConfig>(18, _omitFieldNames ? '' : 'seafile',
-        subBuilder: SeafileMediaSourceConfig.create)
+        subBuilder: SeafileMediaSourceConfig.$_createMessage)
     ..aOM<TrueNasMediaSourceConfig>(19, _omitFieldNames ? '' : 'truenas',
-        subBuilder: TrueNasMediaSourceConfig.create)
+        subBuilder: TrueNasMediaSourceConfig.$_createMessage)
     ..aOM<YoutubeMediaSourceConfig>(20, _omitFieldNames ? '' : 'youtube',
-        subBuilder: YoutubeMediaSourceConfig.create)
+        subBuilder: YoutubeMediaSourceConfig.$_createMessage)
     ..aOM<TikTokMediaSourceConfig>(21, _omitFieldNames ? '' : 'tiktok',
-        subBuilder: TikTokMediaSourceConfig.create)
+        subBuilder: TikTokMediaSourceConfig.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -9446,12 +10070,15 @@ class MediaSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use MediaSourceConfig() / MediaSourceConfig.new instead')
   static MediaSourceConfig create() => MediaSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => MediaSourceConfig._();
   @$core.override
-  MediaSourceConfig createEmptyInstance() => create();
+  MediaSourceConfig createEmptyInstance() => MediaSourceConfig._();
   @$core.pragma('dart2js:noInline')
-  static MediaSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<MediaSourceConfig>(create);
+  static MediaSourceConfig getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<MediaSourceConfig>(
+          MediaSourceConfig.$_createMessage);
   static MediaSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -9767,7 +10394,7 @@ class PlaylistSourceConfig extends $pb.GeneratedMessage {
     YoutubePlaylistSourceConfig? youtube,
     TikTokPlaylistSourceConfig? tiktok,
   }) {
-    final result = create();
+    final result = PlaylistSourceConfig._();
     if (bilibili != null) result.bilibili = bilibili;
     if (alist != null) result.alist = alist;
     if (emby != null) result.emby = emby;
@@ -9789,10 +10416,10 @@ class PlaylistSourceConfig extends $pb.GeneratedMessage {
 
   factory PlaylistSourceConfig.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PlaylistSourceConfig()..mergeFromBuffer(data, registry);
   factory PlaylistSourceConfig.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PlaylistSourceConfig()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, PlaylistSourceConfig_Provider>
       _PlaylistSourceConfig_ProviderByTag = {
@@ -9816,36 +10443,36 @@ class PlaylistSourceConfig extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'PlaylistSourceConfig',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.source_config'),
-      createEmptyInstance: create)
+      createEmptyInstance: PlaylistSourceConfig.$_createMessage)
     ..oo(0, [2, 3, 4, 7, 8, 11, 14, 15, 16, 17, 18, 19, 20, 21])
     ..aOM<BilibiliPlaylistSourceConfig>(2, _omitFieldNames ? '' : 'bilibili',
-        subBuilder: BilibiliPlaylistSourceConfig.create)
+        subBuilder: BilibiliPlaylistSourceConfig.$_createMessage)
     ..aOM<AlistPlaylistSourceConfig>(3, _omitFieldNames ? '' : 'alist',
-        subBuilder: AlistPlaylistSourceConfig.create)
+        subBuilder: AlistPlaylistSourceConfig.$_createMessage)
     ..aOM<EmbyPlaylistSourceConfig>(4, _omitFieldNames ? '' : 'emby',
-        subBuilder: EmbyPlaylistSourceConfig.create)
+        subBuilder: EmbyPlaylistSourceConfig.$_createMessage)
     ..aOM<CloudrevePlaylistSourceConfig>(7, _omitFieldNames ? '' : 'cloudreve',
-        subBuilder: CloudrevePlaylistSourceConfig.create)
+        subBuilder: CloudrevePlaylistSourceConfig.$_createMessage)
     ..aOM<TwitchPlaylistSourceConfig>(8, _omitFieldNames ? '' : 'twitch',
-        subBuilder: TwitchPlaylistSourceConfig.create)
+        subBuilder: TwitchPlaylistSourceConfig.$_createMessage)
     ..aOM<DouyinPlaylistSourceConfig>(11, _omitFieldNames ? '' : 'douyin',
-        subBuilder: DouyinPlaylistSourceConfig.create)
+        subBuilder: DouyinPlaylistSourceConfig.$_createMessage)
     ..aOM<FnosPlaylistSourceConfig>(14, _omitFieldNames ? '' : 'fnos',
-        subBuilder: FnosPlaylistSourceConfig.create)
+        subBuilder: FnosPlaylistSourceConfig.$_createMessage)
     ..aOM<QnapPlaylistSourceConfig>(15, _omitFieldNames ? '' : 'qnap',
-        subBuilder: QnapPlaylistSourceConfig.create)
+        subBuilder: QnapPlaylistSourceConfig.$_createMessage)
     ..aOM<SynologyPlaylistSourceConfig>(16, _omitFieldNames ? '' : 'synology',
-        subBuilder: SynologyPlaylistSourceConfig.create)
+        subBuilder: SynologyPlaylistSourceConfig.$_createMessage)
     ..aOM<NextcloudPlaylistSourceConfig>(17, _omitFieldNames ? '' : 'nextcloud',
-        subBuilder: NextcloudPlaylistSourceConfig.create)
+        subBuilder: NextcloudPlaylistSourceConfig.$_createMessage)
     ..aOM<SeafilePlaylistSourceConfig>(18, _omitFieldNames ? '' : 'seafile',
-        subBuilder: SeafilePlaylistSourceConfig.create)
+        subBuilder: SeafilePlaylistSourceConfig.$_createMessage)
     ..aOM<TrueNasPlaylistSourceConfig>(19, _omitFieldNames ? '' : 'truenas',
-        subBuilder: TrueNasPlaylistSourceConfig.create)
+        subBuilder: TrueNasPlaylistSourceConfig.$_createMessage)
     ..aOM<YoutubePlaylistSourceConfig>(20, _omitFieldNames ? '' : 'youtube',
-        subBuilder: YoutubePlaylistSourceConfig.create)
+        subBuilder: YoutubePlaylistSourceConfig.$_createMessage)
     ..aOM<TikTokPlaylistSourceConfig>(21, _omitFieldNames ? '' : 'tiktok',
-        subBuilder: TikTokPlaylistSourceConfig.create)
+        subBuilder: TikTokPlaylistSourceConfig.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -9859,12 +10486,16 @@ class PlaylistSourceConfig extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use PlaylistSourceConfig() / PlaylistSourceConfig.new instead')
   static PlaylistSourceConfig create() => PlaylistSourceConfig._();
+  static $pb.GeneratedMessage $_createMessage() => PlaylistSourceConfig._();
   @$core.override
-  PlaylistSourceConfig createEmptyInstance() => create();
+  PlaylistSourceConfig createEmptyInstance() => PlaylistSourceConfig._();
   @$core.pragma('dart2js:noInline')
   static PlaylistSourceConfig getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<PlaylistSourceConfig>(create);
+      $pb.GeneratedMessage.$_defaultFor<PlaylistSourceConfig>(
+          PlaylistSourceConfig.$_createMessage);
   static PlaylistSourceConfig? _defaultInstance;
 
   @$pb.TagNumber(2)

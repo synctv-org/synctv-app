@@ -32,7 +32,7 @@ class GetSynologyResourceRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetSynologyResourceRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -49,16 +49,16 @@ class GetSynologyResourceRequest extends $pb.GeneratedMessage {
 
   factory GetSynologyResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetSynologyResourceRequest()..mergeFromBuffer(data, registry);
   factory GetSynologyResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetSynologyResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetSynologyResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetSynologyResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -83,12 +83,18 @@ class GetSynologyResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetSynologyResourceRequest() / GetSynologyResourceRequest.new instead')
   static GetSynologyResourceRequest create() => GetSynologyResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetSynologyResourceRequest._();
   @$core.override
-  GetSynologyResourceRequest createEmptyInstance() => create();
+  GetSynologyResourceRequest createEmptyInstance() =>
+      GetSynologyResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetSynologyResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetSynologyResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetSynologyResourceRequest>(
+          GetSynologyResourceRequest.$_createMessage);
   static GetSynologyResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -177,7 +183,7 @@ class SynologyResourceResponse extends $pb.GeneratedMessage {
   factory SynologyResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = SynologyResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -186,18 +192,18 @@ class SynologyResourceResponse extends $pb.GeneratedMessage {
 
   factory SynologyResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SynologyResourceResponse()..mergeFromBuffer(data, registry);
   factory SynologyResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SynologyResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SynologyResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: SynologyResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -212,12 +218,17 @@ class SynologyResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SynologyResourceResponse() / SynologyResourceResponse.new instead')
   static SynologyResourceResponse create() => SynologyResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() => SynologyResourceResponse._();
   @$core.override
-  SynologyResourceResponse createEmptyInstance() => create();
+  SynologyResourceResponse createEmptyInstance() =>
+      SynologyResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static SynologyResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<SynologyResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<SynologyResourceResponse>(
+          SynologyResourceResponse.$_createMessage);
   static SynologyResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -243,7 +254,7 @@ class GetSynologySegmentRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetSynologySegmentRequest._();
     if (version != null) result.version = version;
     if (targetUrl != null) result.targetUrl = targetUrl;
     if (sig != null) result.sig = sig;
@@ -259,16 +270,16 @@ class GetSynologySegmentRequest extends $pb.GeneratedMessage {
 
   factory GetSynologySegmentRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetSynologySegmentRequest()..mergeFromBuffer(data, registry);
   factory GetSynologySegmentRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetSynologySegmentRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetSynologySegmentRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetSynologySegmentRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'targetUrl')
     ..aOS(3, _omitFieldNames ? '' : 'sig')
@@ -291,12 +302,18 @@ class GetSynologySegmentRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetSynologySegmentRequest() / GetSynologySegmentRequest.new instead')
   static GetSynologySegmentRequest create() => GetSynologySegmentRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetSynologySegmentRequest._();
   @$core.override
-  GetSynologySegmentRequest createEmptyInstance() => create();
+  GetSynologySegmentRequest createEmptyInstance() =>
+      GetSynologySegmentRequest._();
   @$core.pragma('dart2js:noInline')
   static GetSynologySegmentRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetSynologySegmentRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetSynologySegmentRequest>(
+          GetSynologySegmentRequest.$_createMessage);
   static GetSynologySegmentRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -376,7 +393,7 @@ class SynologySegmentResponse extends $pb.GeneratedMessage {
   factory SynologySegmentResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = SynologySegmentResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -385,18 +402,18 @@ class SynologySegmentResponse extends $pb.GeneratedMessage {
 
   factory SynologySegmentResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SynologySegmentResponse()..mergeFromBuffer(data, registry);
   factory SynologySegmentResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SynologySegmentResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SynologySegmentResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: SynologySegmentResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -411,12 +428,16 @@ class SynologySegmentResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SynologySegmentResponse() / SynologySegmentResponse.new instead')
   static SynologySegmentResponse create() => SynologySegmentResponse._();
+  static $pb.GeneratedMessage $_createMessage() => SynologySegmentResponse._();
   @$core.override
-  SynologySegmentResponse createEmptyInstance() => create();
+  SynologySegmentResponse createEmptyInstance() => SynologySegmentResponse._();
   @$core.pragma('dart2js:noInline')
   static SynologySegmentResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<SynologySegmentResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<SynologySegmentResponse>(
+          SynologySegmentResponse.$_createMessage);
   static SynologySegmentResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -441,7 +462,7 @@ class GetSynologySubtitleRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetSynologySubtitleRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (subtitleIndex != null) result.subtitleIndex = subtitleIndex;
@@ -456,16 +477,16 @@ class GetSynologySubtitleRequest extends $pb.GeneratedMessage {
 
   factory GetSynologySubtitleRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetSynologySubtitleRequest()..mergeFromBuffer(data, registry);
   factory GetSynologySubtitleRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetSynologySubtitleRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetSynologySubtitleRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetSynologySubtitleRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'subtitleIndex',
@@ -489,12 +510,18 @@ class GetSynologySubtitleRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetSynologySubtitleRequest() / GetSynologySubtitleRequest.new instead')
   static GetSynologySubtitleRequest create() => GetSynologySubtitleRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetSynologySubtitleRequest._();
   @$core.override
-  GetSynologySubtitleRequest createEmptyInstance() => create();
+  GetSynologySubtitleRequest createEmptyInstance() =>
+      GetSynologySubtitleRequest._();
   @$core.pragma('dart2js:noInline')
   static GetSynologySubtitleRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetSynologySubtitleRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetSynologySubtitleRequest>(
+          GetSynologySubtitleRequest.$_createMessage);
   static GetSynologySubtitleRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -565,7 +592,7 @@ class SynologySubtitleResponse extends $pb.GeneratedMessage {
   factory SynologySubtitleResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = SynologySubtitleResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -574,18 +601,18 @@ class SynologySubtitleResponse extends $pb.GeneratedMessage {
 
   factory SynologySubtitleResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SynologySubtitleResponse()..mergeFromBuffer(data, registry);
   factory SynologySubtitleResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SynologySubtitleResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SynologySubtitleResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: SynologySubtitleResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -600,12 +627,17 @@ class SynologySubtitleResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SynologySubtitleResponse() / SynologySubtitleResponse.new instead')
   static SynologySubtitleResponse create() => SynologySubtitleResponse._();
+  static $pb.GeneratedMessage $_createMessage() => SynologySubtitleResponse._();
   @$core.override
-  SynologySubtitleResponse createEmptyInstance() => create();
+  SynologySubtitleResponse createEmptyInstance() =>
+      SynologySubtitleResponse._();
   @$core.pragma('dart2js:noInline')
   static SynologySubtitleResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<SynologySubtitleResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<SynologySubtitleResponse>(
+          SynologySubtitleResponse.$_createMessage);
   static SynologySubtitleResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

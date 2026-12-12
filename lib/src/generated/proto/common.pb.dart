@@ -39,7 +39,7 @@ class RoomMember extends $pb.GeneratedMessage {
     $core.String? remarkName,
     $core.String? displayTag,
   }) {
-    final result = create();
+    final result = RoomMember._();
     if (roomId != null) result.roomId = roomId;
     if (userId != null) result.userId = userId;
     if (username != null) result.username = username;
@@ -64,15 +64,15 @@ class RoomMember extends $pb.GeneratedMessage {
 
   factory RoomMember.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      RoomMember()..mergeFromBuffer(data, registry);
   factory RoomMember.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      RoomMember()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'RoomMember',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.common'),
-      createEmptyInstance: create)
+      createEmptyInstance: RoomMember.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'roomId')
     ..aOS(2, _omitFieldNames ? '' : 'userId')
     ..aOS(3, _omitFieldNames ? '' : 'username')
@@ -110,12 +110,14 @@ class RoomMember extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use RoomMember() / RoomMember.new instead')
   static RoomMember create() => RoomMember._();
+  static $pb.GeneratedMessage $_createMessage() => RoomMember._();
   @$core.override
-  RoomMember createEmptyInstance() => create();
+  RoomMember createEmptyInstance() => RoomMember._();
   @$core.pragma('dart2js:noInline')
   static RoomMember getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<RoomMember>(create);
+      $pb.GeneratedMessage.$_defaultFor<RoomMember>(RoomMember.$_createMessage);
   static RoomMember? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -254,7 +256,7 @@ class NodeConnectionCount extends $pb.GeneratedMessage {
     $core.String? nodeId,
     $core.int? connectionCount,
   }) {
-    final result = create();
+    final result = NodeConnectionCount._();
     if (nodeId != null) result.nodeId = nodeId;
     if (connectionCount != null) result.connectionCount = connectionCount;
     return result;
@@ -264,15 +266,15 @@ class NodeConnectionCount extends $pb.GeneratedMessage {
 
   factory NodeConnectionCount.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      NodeConnectionCount()..mergeFromBuffer(data, registry);
   factory NodeConnectionCount.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      NodeConnectionCount()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'NodeConnectionCount',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.common'),
-      createEmptyInstance: create)
+      createEmptyInstance: NodeConnectionCount.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'nodeId')
     ..aI(2, _omitFieldNames ? '' : 'connectionCount')
     ..hasRequiredFields = false;
@@ -288,12 +290,16 @@ class NodeConnectionCount extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core
+      .Deprecated('Use NodeConnectionCount() / NodeConnectionCount.new instead')
   static NodeConnectionCount create() => NodeConnectionCount._();
+  static $pb.GeneratedMessage $_createMessage() => NodeConnectionCount._();
   @$core.override
-  NodeConnectionCount createEmptyInstance() => create();
+  NodeConnectionCount createEmptyInstance() => NodeConnectionCount._();
   @$core.pragma('dart2js:noInline')
   static NodeConnectionCount getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<NodeConnectionCount>(create);
+      $pb.GeneratedMessage.$_defaultFor<NodeConnectionCount>(
+          NodeConnectionCount.$_createMessage);
   static NodeConnectionCount? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -324,7 +330,7 @@ class RoomPresenceStats extends $pb.GeneratedMessage {
     $fixnum.Int64? sampledAt,
     $fixnum.Int64? version,
   }) {
-    final result = create();
+    final result = RoomPresenceStats._();
     if (onlineMemberCount != null) result.onlineMemberCount = onlineMemberCount;
     if (onlineGuestCount != null) result.onlineGuestCount = onlineGuestCount;
     if (connectionCount != null) result.connectionCount = connectionCount;
@@ -339,20 +345,20 @@ class RoomPresenceStats extends $pb.GeneratedMessage {
 
   factory RoomPresenceStats.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      RoomPresenceStats()..mergeFromBuffer(data, registry);
   factory RoomPresenceStats.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      RoomPresenceStats()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'RoomPresenceStats',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.common'),
-      createEmptyInstance: create)
+      createEmptyInstance: RoomPresenceStats.$_createMessage)
     ..aI(1, _omitFieldNames ? '' : 'onlineMemberCount')
     ..aI(2, _omitFieldNames ? '' : 'onlineGuestCount')
     ..aI(3, _omitFieldNames ? '' : 'connectionCount')
     ..pPM<NodeConnectionCount>(4, _omitFieldNames ? '' : 'nodeConnectionCounts',
-        subBuilder: NodeConnectionCount.create)
+        subBuilder: NodeConnectionCount.$_createMessage)
     ..aInt64(5, _omitFieldNames ? '' : 'sampledAt')
     ..a<$fixnum.Int64>(6, _omitFieldNames ? '' : 'version', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
@@ -369,12 +375,15 @@ class RoomPresenceStats extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use RoomPresenceStats() / RoomPresenceStats.new instead')
   static RoomPresenceStats create() => RoomPresenceStats._();
+  static $pb.GeneratedMessage $_createMessage() => RoomPresenceStats._();
   @$core.override
-  RoomPresenceStats createEmptyInstance() => create();
+  RoomPresenceStats createEmptyInstance() => RoomPresenceStats._();
   @$core.pragma('dart2js:noInline')
-  static RoomPresenceStats getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<RoomPresenceStats>(create);
+  static RoomPresenceStats getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<RoomPresenceStats>(
+          RoomPresenceStats.$_createMessage);
   static RoomPresenceStats? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -435,7 +444,7 @@ class UserPresenceStats extends $pb.GeneratedMessage {
     $fixnum.Int64? sampledAt,
     $fixnum.Int64? version,
   }) {
-    final result = create();
+    final result = UserPresenceStats._();
     if (connectionCount != null) result.connectionCount = connectionCount;
     if (nodeConnectionCounts != null)
       result.nodeConnectionCounts.addAll(nodeConnectionCounts);
@@ -450,18 +459,18 @@ class UserPresenceStats extends $pb.GeneratedMessage {
 
   factory UserPresenceStats.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      UserPresenceStats()..mergeFromBuffer(data, registry);
   factory UserPresenceStats.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      UserPresenceStats()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'UserPresenceStats',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.common'),
-      createEmptyInstance: create)
+      createEmptyInstance: UserPresenceStats.$_createMessage)
     ..aI(1, _omitFieldNames ? '' : 'connectionCount')
     ..pPM<NodeConnectionCount>(2, _omitFieldNames ? '' : 'nodeConnectionCounts',
-        subBuilder: NodeConnectionCount.create)
+        subBuilder: NodeConnectionCount.$_createMessage)
     ..aI(3, _omitFieldNames ? '' : 'roomCount')
     ..pPS(4, _omitFieldNames ? '' : 'roomIds')
     ..aInt64(5, _omitFieldNames ? '' : 'sampledAt')
@@ -480,12 +489,15 @@ class UserPresenceStats extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use UserPresenceStats() / UserPresenceStats.new instead')
   static UserPresenceStats create() => UserPresenceStats._();
+  static $pb.GeneratedMessage $_createMessage() => UserPresenceStats._();
   @$core.override
-  UserPresenceStats createEmptyInstance() => create();
+  UserPresenceStats createEmptyInstance() => UserPresenceStats._();
   @$core.pragma('dart2js:noInline')
-  static UserPresenceStats getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<UserPresenceStats>(create);
+  static UserPresenceStats getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<UserPresenceStats>(
+          UserPresenceStats.$_createMessage);
   static UserPresenceStats? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -541,7 +553,7 @@ class NodePresenceStats extends $pb.GeneratedMessage {
     $fixnum.Int64? sampledAt,
     $fixnum.Int64? version,
   }) {
-    final result = create();
+    final result = NodePresenceStats._();
     if (nodeId != null) result.nodeId = nodeId;
     if (connectionCount != null) result.connectionCount = connectionCount;
     if (onlineMemberCount != null) result.onlineMemberCount = onlineMemberCount;
@@ -556,15 +568,15 @@ class NodePresenceStats extends $pb.GeneratedMessage {
 
   factory NodePresenceStats.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      NodePresenceStats()..mergeFromBuffer(data, registry);
   factory NodePresenceStats.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      NodePresenceStats()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'NodePresenceStats',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.common'),
-      createEmptyInstance: create)
+      createEmptyInstance: NodePresenceStats.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'nodeId')
     ..aI(2, _omitFieldNames ? '' : 'connectionCount')
     ..aI(3, _omitFieldNames ? '' : 'onlineMemberCount')
@@ -586,12 +598,15 @@ class NodePresenceStats extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use NodePresenceStats() / NodePresenceStats.new instead')
   static NodePresenceStats create() => NodePresenceStats._();
+  static $pb.GeneratedMessage $_createMessage() => NodePresenceStats._();
   @$core.override
-  NodePresenceStats createEmptyInstance() => create();
+  NodePresenceStats createEmptyInstance() => NodePresenceStats._();
   @$core.pragma('dart2js:noInline')
-  static NodePresenceStats getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<NodePresenceStats>(create);
+  static NodePresenceStats getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<NodePresenceStats>(
+          NodePresenceStats.$_createMessage);
   static NodePresenceStats? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -668,7 +683,7 @@ class PresenceOverview extends $pb.GeneratedMessage {
     $fixnum.Int64? sampledAt,
     $fixnum.Int64? version,
   }) {
-    final result = create();
+    final result = PresenceOverview._();
     if (onlineMemberCount != null) result.onlineMemberCount = onlineMemberCount;
     if (onlineGuestCount != null) result.onlineGuestCount = onlineGuestCount;
     if (connectionCount != null) result.connectionCount = connectionCount;
@@ -683,21 +698,21 @@ class PresenceOverview extends $pb.GeneratedMessage {
 
   factory PresenceOverview.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PresenceOverview()..mergeFromBuffer(data, registry);
   factory PresenceOverview.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PresenceOverview()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PresenceOverview',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'synctv.common'),
-      createEmptyInstance: create)
+      createEmptyInstance: PresenceOverview.$_createMessage)
     ..aI(1, _omitFieldNames ? '' : 'onlineMemberCount')
     ..aI(2, _omitFieldNames ? '' : 'onlineGuestCount')
     ..aI(3, _omitFieldNames ? '' : 'connectionCount')
     ..aI(4, _omitFieldNames ? '' : 'activeRoomCount')
     ..pPM<NodePresenceStats>(5, _omitFieldNames ? '' : 'nodes',
-        subBuilder: NodePresenceStats.create)
+        subBuilder: NodePresenceStats.$_createMessage)
     ..aInt64(6, _omitFieldNames ? '' : 'sampledAt')
     ..a<$fixnum.Int64>(7, _omitFieldNames ? '' : 'version', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
@@ -714,12 +729,15 @@ class PresenceOverview extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use PresenceOverview() / PresenceOverview.new instead')
   static PresenceOverview create() => PresenceOverview._();
+  static $pb.GeneratedMessage $_createMessage() => PresenceOverview._();
   @$core.override
-  PresenceOverview createEmptyInstance() => create();
+  PresenceOverview createEmptyInstance() => PresenceOverview._();
   @$core.pragma('dart2js:noInline')
-  static PresenceOverview getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<PresenceOverview>(create);
+  static PresenceOverview getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<PresenceOverview>(
+          PresenceOverview.$_createMessage);
   static PresenceOverview? _defaultInstance;
 
   @$pb.TagNumber(1)

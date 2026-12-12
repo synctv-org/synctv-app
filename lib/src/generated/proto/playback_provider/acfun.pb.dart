@@ -35,7 +35,7 @@ class GetAcFunResourceRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetAcFunResourceRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -52,16 +52,16 @@ class GetAcFunResourceRequest extends $pb.GeneratedMessage {
 
   factory GetAcFunResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetAcFunResourceRequest()..mergeFromBuffer(data, registry);
   factory GetAcFunResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetAcFunResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetAcFunResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.acfun'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetAcFunResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -85,12 +85,16 @@ class GetAcFunResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetAcFunResourceRequest() / GetAcFunResourceRequest.new instead')
   static GetAcFunResourceRequest create() => GetAcFunResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetAcFunResourceRequest._();
   @$core.override
-  GetAcFunResourceRequest createEmptyInstance() => create();
+  GetAcFunResourceRequest createEmptyInstance() => GetAcFunResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetAcFunResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetAcFunResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetAcFunResourceRequest>(
+          GetAcFunResourceRequest.$_createMessage);
   static GetAcFunResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -179,7 +183,7 @@ class AcFunResourceResponse extends $pb.GeneratedMessage {
   factory AcFunResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = AcFunResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -188,18 +192,18 @@ class AcFunResourceResponse extends $pb.GeneratedMessage {
 
   factory AcFunResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AcFunResourceResponse()..mergeFromBuffer(data, registry);
   factory AcFunResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AcFunResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'AcFunResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.acfun'),
-      createEmptyInstance: create)
+      createEmptyInstance: AcFunResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -214,12 +218,16 @@ class AcFunResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use AcFunResourceResponse() / AcFunResourceResponse.new instead')
   static AcFunResourceResponse create() => AcFunResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() => AcFunResourceResponse._();
   @$core.override
-  AcFunResourceResponse createEmptyInstance() => create();
+  AcFunResourceResponse createEmptyInstance() => AcFunResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static AcFunResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<AcFunResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<AcFunResourceResponse>(
+          AcFunResourceResponse.$_createMessage);
   static AcFunResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -248,7 +256,7 @@ class GetAcFunHlsResourceRequest extends $pb.GeneratedMessage {
     $core.int? mediaIndex,
     AcFunHlsResourceKind? resourceKind,
   }) {
-    final result = create();
+    final result = GetAcFunHlsResourceRequest._();
     if (version != null) result.version = version;
     if (targetUrl != null) result.targetUrl = targetUrl;
     if (sig != null) result.sig = sig;
@@ -267,16 +275,16 @@ class GetAcFunHlsResourceRequest extends $pb.GeneratedMessage {
 
   factory GetAcFunHlsResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetAcFunHlsResourceRequest()..mergeFromBuffer(data, registry);
   factory GetAcFunHlsResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetAcFunHlsResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetAcFunHlsResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.acfun'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetAcFunHlsResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'targetUrl')
     ..aOS(3, _omitFieldNames ? '' : 'sig')
@@ -305,12 +313,18 @@ class GetAcFunHlsResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetAcFunHlsResourceRequest() / GetAcFunHlsResourceRequest.new instead')
   static GetAcFunHlsResourceRequest create() => GetAcFunHlsResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetAcFunHlsResourceRequest._();
   @$core.override
-  GetAcFunHlsResourceRequest createEmptyInstance() => create();
+  GetAcFunHlsResourceRequest createEmptyInstance() =>
+      GetAcFunHlsResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetAcFunHlsResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetAcFunHlsResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetAcFunHlsResourceRequest>(
+          GetAcFunHlsResourceRequest.$_createMessage);
   static GetAcFunHlsResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -417,7 +431,7 @@ class AcFunHlsResourceResponse extends $pb.GeneratedMessage {
   factory AcFunHlsResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = AcFunHlsResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -426,18 +440,18 @@ class AcFunHlsResourceResponse extends $pb.GeneratedMessage {
 
   factory AcFunHlsResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AcFunHlsResourceResponse()..mergeFromBuffer(data, registry);
   factory AcFunHlsResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AcFunHlsResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'AcFunHlsResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.acfun'),
-      createEmptyInstance: create)
+      createEmptyInstance: AcFunHlsResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -452,12 +466,17 @@ class AcFunHlsResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use AcFunHlsResourceResponse() / AcFunHlsResourceResponse.new instead')
   static AcFunHlsResourceResponse create() => AcFunHlsResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() => AcFunHlsResourceResponse._();
   @$core.override
-  AcFunHlsResourceResponse createEmptyInstance() => create();
+  AcFunHlsResourceResponse createEmptyInstance() =>
+      AcFunHlsResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static AcFunHlsResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<AcFunHlsResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<AcFunHlsResourceResponse>(
+          AcFunHlsResourceResponse.$_createMessage);
   static AcFunHlsResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -483,7 +502,7 @@ class GetAcFunDanmakuFileRequest extends $pb.GeneratedMessage {
     $fixnum.Int64? exp,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetAcFunDanmakuFileRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -499,16 +518,16 @@ class GetAcFunDanmakuFileRequest extends $pb.GeneratedMessage {
 
   factory GetAcFunDanmakuFileRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetAcFunDanmakuFileRequest()..mergeFromBuffer(data, registry);
   factory GetAcFunDanmakuFileRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetAcFunDanmakuFileRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetAcFunDanmakuFileRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.acfun'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetAcFunDanmakuFileRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -532,12 +551,18 @@ class GetAcFunDanmakuFileRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetAcFunDanmakuFileRequest() / GetAcFunDanmakuFileRequest.new instead')
   static GetAcFunDanmakuFileRequest create() => GetAcFunDanmakuFileRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetAcFunDanmakuFileRequest._();
   @$core.override
-  GetAcFunDanmakuFileRequest createEmptyInstance() => create();
+  GetAcFunDanmakuFileRequest createEmptyInstance() =>
+      GetAcFunDanmakuFileRequest._();
   @$core.pragma('dart2js:noInline')
   static GetAcFunDanmakuFileRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetAcFunDanmakuFileRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetAcFunDanmakuFileRequest>(
+          GetAcFunDanmakuFileRequest.$_createMessage);
   static GetAcFunDanmakuFileRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -617,7 +642,7 @@ class AcFunDanmakuFileResponse extends $pb.GeneratedMessage {
   factory AcFunDanmakuFileResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = AcFunDanmakuFileResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -626,18 +651,18 @@ class AcFunDanmakuFileResponse extends $pb.GeneratedMessage {
 
   factory AcFunDanmakuFileResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AcFunDanmakuFileResponse()..mergeFromBuffer(data, registry);
   factory AcFunDanmakuFileResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AcFunDanmakuFileResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'AcFunDanmakuFileResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.acfun'),
-      createEmptyInstance: create)
+      createEmptyInstance: AcFunDanmakuFileResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -652,12 +677,17 @@ class AcFunDanmakuFileResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use AcFunDanmakuFileResponse() / AcFunDanmakuFileResponse.new instead')
   static AcFunDanmakuFileResponse create() => AcFunDanmakuFileResponse._();
+  static $pb.GeneratedMessage $_createMessage() => AcFunDanmakuFileResponse._();
   @$core.override
-  AcFunDanmakuFileResponse createEmptyInstance() => create();
+  AcFunDanmakuFileResponse createEmptyInstance() =>
+      AcFunDanmakuFileResponse._();
   @$core.pragma('dart2js:noInline')
   static AcFunDanmakuFileResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<AcFunDanmakuFileResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<AcFunDanmakuFileResponse>(
+          AcFunDanmakuFileResponse.$_createMessage);
   static AcFunDanmakuFileResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -682,7 +712,7 @@ class WatchAcFunDanmakuRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = WatchAcFunDanmakuRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -697,16 +727,16 @@ class WatchAcFunDanmakuRequest extends $pb.GeneratedMessage {
 
   factory WatchAcFunDanmakuRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      WatchAcFunDanmakuRequest()..mergeFromBuffer(data, registry);
   factory WatchAcFunDanmakuRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      WatchAcFunDanmakuRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'WatchAcFunDanmakuRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.acfun'),
-      createEmptyInstance: create)
+      createEmptyInstance: WatchAcFunDanmakuRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -728,12 +758,17 @@ class WatchAcFunDanmakuRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use WatchAcFunDanmakuRequest() / WatchAcFunDanmakuRequest.new instead')
   static WatchAcFunDanmakuRequest create() => WatchAcFunDanmakuRequest._();
+  static $pb.GeneratedMessage $_createMessage() => WatchAcFunDanmakuRequest._();
   @$core.override
-  WatchAcFunDanmakuRequest createEmptyInstance() => create();
+  WatchAcFunDanmakuRequest createEmptyInstance() =>
+      WatchAcFunDanmakuRequest._();
   @$core.pragma('dart2js:noInline')
   static WatchAcFunDanmakuRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<WatchAcFunDanmakuRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<WatchAcFunDanmakuRequest>(
+          WatchAcFunDanmakuRequest.$_createMessage);
   static WatchAcFunDanmakuRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -812,7 +847,7 @@ class AcFunDanmakuEvent extends $pb.GeneratedMessage {
     $core.int? badgeLevel,
     $fixnum.Int64? sentAtMs,
   }) {
-    final result = create();
+    final result = AcFunDanmakuEvent._();
     if (id != null) result.id = id;
     if (userId != null) result.userId = userId;
     if (userName != null) result.userName = userName;
@@ -829,16 +864,16 @@ class AcFunDanmakuEvent extends $pb.GeneratedMessage {
 
   factory AcFunDanmakuEvent.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AcFunDanmakuEvent()..mergeFromBuffer(data, registry);
   factory AcFunDanmakuEvent.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AcFunDanmakuEvent()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'AcFunDanmakuEvent',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.acfun'),
-      createEmptyInstance: create)
+      createEmptyInstance: AcFunDanmakuEvent.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'id')
     ..aOS(2, _omitFieldNames ? '' : 'userId')
     ..aOS(3, _omitFieldNames ? '' : 'userName')
@@ -863,12 +898,15 @@ class AcFunDanmakuEvent extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use AcFunDanmakuEvent() / AcFunDanmakuEvent.new instead')
   static AcFunDanmakuEvent create() => AcFunDanmakuEvent._();
+  static $pb.GeneratedMessage $_createMessage() => AcFunDanmakuEvent._();
   @$core.override
-  AcFunDanmakuEvent createEmptyInstance() => create();
+  AcFunDanmakuEvent createEmptyInstance() => AcFunDanmakuEvent._();
   @$core.pragma('dart2js:noInline')
-  static AcFunDanmakuEvent getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<AcFunDanmakuEvent>(create);
+  static AcFunDanmakuEvent getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<AcFunDanmakuEvent>(
+          AcFunDanmakuEvent.$_createMessage);
   static AcFunDanmakuEvent? _defaultInstance;
 
   @$pb.TagNumber(1)

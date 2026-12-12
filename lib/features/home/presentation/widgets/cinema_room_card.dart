@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:synctv_app/l10n/l10n.dart';
 import 'package:synctv_app/src/generated/proto/client.pbenum.dart'
     as client_enum;
+import 'package:synctv_app/core/presentation/motion_preference.dart';
 import 'package:synctv_app/core/presentation/widgets/app_form_controls.dart';
 import 'package:synctv_app/theme/app_colors.dart';
 
@@ -229,9 +230,7 @@ class CinemaRoomCard extends StatelessWidget {
         builder: (context) {
           final hasFocus = Focus.of(context).hasFocus;
           return AnimatedScale(
-            scale: hasFocus && !MediaQuery.disableAnimationsOf(context)
-                ? 1.02
-                : 1,
+            scale: hasFocus && !prefersReducedMotion(context) ? 1.02 : 1,
             duration: const Duration(milliseconds: 160),
             curve: Curves.easeOutCubic,
             child: AppAnimatedPanelSurface(

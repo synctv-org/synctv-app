@@ -35,7 +35,7 @@ class GetSeafileResourceRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetSeafileResourceRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -52,16 +52,16 @@ class GetSeafileResourceRequest extends $pb.GeneratedMessage {
 
   factory GetSeafileResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetSeafileResourceRequest()..mergeFromBuffer(data, registry);
   factory GetSeafileResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetSeafileResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetSeafileResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.seafile'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetSeafileResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -85,12 +85,18 @@ class GetSeafileResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetSeafileResourceRequest() / GetSeafileResourceRequest.new instead')
   static GetSeafileResourceRequest create() => GetSeafileResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetSeafileResourceRequest._();
   @$core.override
-  GetSeafileResourceRequest createEmptyInstance() => create();
+  GetSeafileResourceRequest createEmptyInstance() =>
+      GetSeafileResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetSeafileResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetSeafileResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetSeafileResourceRequest>(
+          GetSeafileResourceRequest.$_createMessage);
   static GetSeafileResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -179,7 +185,7 @@ class SeafileResourceResponse extends $pb.GeneratedMessage {
   factory SeafileResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = SeafileResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -188,18 +194,18 @@ class SeafileResourceResponse extends $pb.GeneratedMessage {
 
   factory SeafileResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SeafileResourceResponse()..mergeFromBuffer(data, registry);
   factory SeafileResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SeafileResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SeafileResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.seafile'),
-      createEmptyInstance: create)
+      createEmptyInstance: SeafileResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -214,12 +220,16 @@ class SeafileResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SeafileResourceResponse() / SeafileResourceResponse.new instead')
   static SeafileResourceResponse create() => SeafileResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() => SeafileResourceResponse._();
   @$core.override
-  SeafileResourceResponse createEmptyInstance() => create();
+  SeafileResourceResponse createEmptyInstance() => SeafileResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static SeafileResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<SeafileResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<SeafileResourceResponse>(
+          SeafileResourceResponse.$_createMessage);
   static SeafileResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -245,7 +255,7 @@ class GetSeafileHlsManifestRequest extends $pb.GeneratedMessage {
     $fixnum.Int64? exp,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetSeafileHlsManifestRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -261,16 +271,16 @@ class GetSeafileHlsManifestRequest extends $pb.GeneratedMessage {
 
   factory GetSeafileHlsManifestRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetSeafileHlsManifestRequest()..mergeFromBuffer(data, registry);
   factory GetSeafileHlsManifestRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetSeafileHlsManifestRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetSeafileHlsManifestRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.seafile'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetSeafileHlsManifestRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -294,13 +304,19 @@ class GetSeafileHlsManifestRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetSeafileHlsManifestRequest() / GetSeafileHlsManifestRequest.new instead')
   static GetSeafileHlsManifestRequest create() =>
       GetSeafileHlsManifestRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetSeafileHlsManifestRequest._();
   @$core.override
-  GetSeafileHlsManifestRequest createEmptyInstance() => create();
+  GetSeafileHlsManifestRequest createEmptyInstance() =>
+      GetSeafileHlsManifestRequest._();
   @$core.pragma('dart2js:noInline')
   static GetSeafileHlsManifestRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetSeafileHlsManifestRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetSeafileHlsManifestRequest>(
+          GetSeafileHlsManifestRequest.$_createMessage);
   static GetSeafileHlsManifestRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -380,7 +396,7 @@ class SeafileHlsManifestResponse extends $pb.GeneratedMessage {
   factory SeafileHlsManifestResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = SeafileHlsManifestResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -389,18 +405,18 @@ class SeafileHlsManifestResponse extends $pb.GeneratedMessage {
 
   factory SeafileHlsManifestResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SeafileHlsManifestResponse()..mergeFromBuffer(data, registry);
   factory SeafileHlsManifestResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SeafileHlsManifestResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SeafileHlsManifestResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.seafile'),
-      createEmptyInstance: create)
+      createEmptyInstance: SeafileHlsManifestResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -416,12 +432,18 @@ class SeafileHlsManifestResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SeafileHlsManifestResponse() / SeafileHlsManifestResponse.new instead')
   static SeafileHlsManifestResponse create() => SeafileHlsManifestResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      SeafileHlsManifestResponse._();
   @$core.override
-  SeafileHlsManifestResponse createEmptyInstance() => create();
+  SeafileHlsManifestResponse createEmptyInstance() =>
+      SeafileHlsManifestResponse._();
   @$core.pragma('dart2js:noInline')
   static SeafileHlsManifestResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<SeafileHlsManifestResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<SeafileHlsManifestResponse>(
+          SeafileHlsManifestResponse.$_createMessage);
   static SeafileHlsManifestResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -450,7 +472,7 @@ class GetSeafileHlsResourceRequest extends $pb.GeneratedMessage {
     $core.int? mediaIndex,
     SeafileHlsResourceKind? resourceKind,
   }) {
-    final result = create();
+    final result = GetSeafileHlsResourceRequest._();
     if (version != null) result.version = version;
     if (targetUrl != null) result.targetUrl = targetUrl;
     if (sig != null) result.sig = sig;
@@ -469,16 +491,16 @@ class GetSeafileHlsResourceRequest extends $pb.GeneratedMessage {
 
   factory GetSeafileHlsResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetSeafileHlsResourceRequest()..mergeFromBuffer(data, registry);
   factory GetSeafileHlsResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetSeafileHlsResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetSeafileHlsResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.seafile'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetSeafileHlsResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'targetUrl')
     ..aOS(3, _omitFieldNames ? '' : 'sig')
@@ -507,13 +529,19 @@ class GetSeafileHlsResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetSeafileHlsResourceRequest() / GetSeafileHlsResourceRequest.new instead')
   static GetSeafileHlsResourceRequest create() =>
       GetSeafileHlsResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetSeafileHlsResourceRequest._();
   @$core.override
-  GetSeafileHlsResourceRequest createEmptyInstance() => create();
+  GetSeafileHlsResourceRequest createEmptyInstance() =>
+      GetSeafileHlsResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetSeafileHlsResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetSeafileHlsResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetSeafileHlsResourceRequest>(
+          GetSeafileHlsResourceRequest.$_createMessage);
   static GetSeafileHlsResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -620,7 +648,7 @@ class SeafileHlsResourceResponse extends $pb.GeneratedMessage {
   factory SeafileHlsResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = SeafileHlsResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -629,18 +657,18 @@ class SeafileHlsResourceResponse extends $pb.GeneratedMessage {
 
   factory SeafileHlsResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SeafileHlsResourceResponse()..mergeFromBuffer(data, registry);
   factory SeafileHlsResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SeafileHlsResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SeafileHlsResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.seafile'),
-      createEmptyInstance: create)
+      createEmptyInstance: SeafileHlsResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -656,12 +684,18 @@ class SeafileHlsResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SeafileHlsResourceResponse() / SeafileHlsResourceResponse.new instead')
   static SeafileHlsResourceResponse create() => SeafileHlsResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      SeafileHlsResourceResponse._();
   @$core.override
-  SeafileHlsResourceResponse createEmptyInstance() => create();
+  SeafileHlsResourceResponse createEmptyInstance() =>
+      SeafileHlsResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static SeafileHlsResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<SeafileHlsResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<SeafileHlsResourceResponse>(
+          SeafileHlsResourceResponse.$_createMessage);
   static SeafileHlsResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -686,7 +720,7 @@ class GetSeafileSubtitleRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetSeafileSubtitleRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (subtitleIndex != null) result.subtitleIndex = subtitleIndex;
@@ -701,16 +735,16 @@ class GetSeafileSubtitleRequest extends $pb.GeneratedMessage {
 
   factory GetSeafileSubtitleRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetSeafileSubtitleRequest()..mergeFromBuffer(data, registry);
   factory GetSeafileSubtitleRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetSeafileSubtitleRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetSeafileSubtitleRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.seafile'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetSeafileSubtitleRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'subtitleIndex',
@@ -733,12 +767,18 @@ class GetSeafileSubtitleRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetSeafileSubtitleRequest() / GetSeafileSubtitleRequest.new instead')
   static GetSeafileSubtitleRequest create() => GetSeafileSubtitleRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetSeafileSubtitleRequest._();
   @$core.override
-  GetSeafileSubtitleRequest createEmptyInstance() => create();
+  GetSeafileSubtitleRequest createEmptyInstance() =>
+      GetSeafileSubtitleRequest._();
   @$core.pragma('dart2js:noInline')
   static GetSeafileSubtitleRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetSeafileSubtitleRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetSeafileSubtitleRequest>(
+          GetSeafileSubtitleRequest.$_createMessage);
   static GetSeafileSubtitleRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -809,7 +849,7 @@ class SeafileSubtitleResponse extends $pb.GeneratedMessage {
   factory SeafileSubtitleResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = SeafileSubtitleResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -818,18 +858,18 @@ class SeafileSubtitleResponse extends $pb.GeneratedMessage {
 
   factory SeafileSubtitleResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      SeafileSubtitleResponse()..mergeFromBuffer(data, registry);
   factory SeafileSubtitleResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      SeafileSubtitleResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'SeafileSubtitleResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.seafile'),
-      createEmptyInstance: create)
+      createEmptyInstance: SeafileSubtitleResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -844,12 +884,16 @@ class SeafileSubtitleResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use SeafileSubtitleResponse() / SeafileSubtitleResponse.new instead')
   static SeafileSubtitleResponse create() => SeafileSubtitleResponse._();
+  static $pb.GeneratedMessage $_createMessage() => SeafileSubtitleResponse._();
   @$core.override
-  SeafileSubtitleResponse createEmptyInstance() => create();
+  SeafileSubtitleResponse createEmptyInstance() => SeafileSubtitleResponse._();
   @$core.pragma('dart2js:noInline')
   static SeafileSubtitleResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<SeafileSubtitleResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<SeafileSubtitleResponse>(
+          SeafileSubtitleResponse.$_createMessage);
   static SeafileSubtitleResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

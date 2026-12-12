@@ -35,7 +35,7 @@ class GetDirectUrlStreamRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetDirectUrlStreamRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (urlIndex != null) result.urlIndex = urlIndex;
@@ -52,16 +52,16 @@ class GetDirectUrlStreamRequest extends $pb.GeneratedMessage {
 
   factory GetDirectUrlStreamRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetDirectUrlStreamRequest()..mergeFromBuffer(data, registry);
   factory GetDirectUrlStreamRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetDirectUrlStreamRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetDirectUrlStreamRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.direct_url'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetDirectUrlStreamRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'urlIndex', fieldType: $pb.PbFieldType.OU3)
@@ -85,12 +85,18 @@ class GetDirectUrlStreamRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetDirectUrlStreamRequest() / GetDirectUrlStreamRequest.new instead')
   static GetDirectUrlStreamRequest create() => GetDirectUrlStreamRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetDirectUrlStreamRequest._();
   @$core.override
-  GetDirectUrlStreamRequest createEmptyInstance() => create();
+  GetDirectUrlStreamRequest createEmptyInstance() =>
+      GetDirectUrlStreamRequest._();
   @$core.pragma('dart2js:noInline')
   static GetDirectUrlStreamRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetDirectUrlStreamRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetDirectUrlStreamRequest>(
+          GetDirectUrlStreamRequest.$_createMessage);
   static GetDirectUrlStreamRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -179,7 +185,7 @@ class DirectUrlStreamResponse extends $pb.GeneratedMessage {
   factory DirectUrlStreamResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = DirectUrlStreamResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -188,18 +194,18 @@ class DirectUrlStreamResponse extends $pb.GeneratedMessage {
 
   factory DirectUrlStreamResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      DirectUrlStreamResponse()..mergeFromBuffer(data, registry);
   factory DirectUrlStreamResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      DirectUrlStreamResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'DirectUrlStreamResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.direct_url'),
-      createEmptyInstance: create)
+      createEmptyInstance: DirectUrlStreamResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -214,12 +220,16 @@ class DirectUrlStreamResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use DirectUrlStreamResponse() / DirectUrlStreamResponse.new instead')
   static DirectUrlStreamResponse create() => DirectUrlStreamResponse._();
+  static $pb.GeneratedMessage $_createMessage() => DirectUrlStreamResponse._();
   @$core.override
-  DirectUrlStreamResponse createEmptyInstance() => create();
+  DirectUrlStreamResponse createEmptyInstance() => DirectUrlStreamResponse._();
   @$core.pragma('dart2js:noInline')
   static DirectUrlStreamResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<DirectUrlStreamResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<DirectUrlStreamResponse>(
+          DirectUrlStreamResponse.$_createMessage);
   static DirectUrlStreamResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -244,7 +254,7 @@ class GetDirectUrlHlsManifestRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetDirectUrlHlsManifestRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (urlIndex != null) result.urlIndex = urlIndex;
@@ -259,16 +269,16 @@ class GetDirectUrlHlsManifestRequest extends $pb.GeneratedMessage {
 
   factory GetDirectUrlHlsManifestRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetDirectUrlHlsManifestRequest()..mergeFromBuffer(data, registry);
   factory GetDirectUrlHlsManifestRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetDirectUrlHlsManifestRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetDirectUrlHlsManifestRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.direct_url'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetDirectUrlHlsManifestRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'urlIndex', fieldType: $pb.PbFieldType.OU3)
@@ -291,13 +301,19 @@ class GetDirectUrlHlsManifestRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetDirectUrlHlsManifestRequest() / GetDirectUrlHlsManifestRequest.new instead')
   static GetDirectUrlHlsManifestRequest create() =>
       GetDirectUrlHlsManifestRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetDirectUrlHlsManifestRequest._();
   @$core.override
-  GetDirectUrlHlsManifestRequest createEmptyInstance() => create();
+  GetDirectUrlHlsManifestRequest createEmptyInstance() =>
+      GetDirectUrlHlsManifestRequest._();
   @$core.pragma('dart2js:noInline')
   static GetDirectUrlHlsManifestRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetDirectUrlHlsManifestRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetDirectUrlHlsManifestRequest>(
+          GetDirectUrlHlsManifestRequest.$_createMessage);
   static GetDirectUrlHlsManifestRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -368,7 +384,7 @@ class DirectUrlHlsManifestResponse extends $pb.GeneratedMessage {
   factory DirectUrlHlsManifestResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = DirectUrlHlsManifestResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -377,18 +393,18 @@ class DirectUrlHlsManifestResponse extends $pb.GeneratedMessage {
 
   factory DirectUrlHlsManifestResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      DirectUrlHlsManifestResponse()..mergeFromBuffer(data, registry);
   factory DirectUrlHlsManifestResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      DirectUrlHlsManifestResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'DirectUrlHlsManifestResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.direct_url'),
-      createEmptyInstance: create)
+      createEmptyInstance: DirectUrlHlsManifestResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -404,13 +420,19 @@ class DirectUrlHlsManifestResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use DirectUrlHlsManifestResponse() / DirectUrlHlsManifestResponse.new instead')
   static DirectUrlHlsManifestResponse create() =>
       DirectUrlHlsManifestResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      DirectUrlHlsManifestResponse._();
   @$core.override
-  DirectUrlHlsManifestResponse createEmptyInstance() => create();
+  DirectUrlHlsManifestResponse createEmptyInstance() =>
+      DirectUrlHlsManifestResponse._();
   @$core.pragma('dart2js:noInline')
   static DirectUrlHlsManifestResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<DirectUrlHlsManifestResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<DirectUrlHlsManifestResponse>(
+          DirectUrlHlsManifestResponse.$_createMessage);
   static DirectUrlHlsManifestResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -439,7 +461,7 @@ class GetDirectUrlHlsResourceRequest extends $pb.GeneratedMessage {
     $core.int? urlIndex,
     DirectUrlManifestResourceKind? resourceKind,
   }) {
-    final result = create();
+    final result = GetDirectUrlHlsResourceRequest._();
     if (version != null) result.version = version;
     if (targetUrl != null) result.targetUrl = targetUrl;
     if (sig != null) result.sig = sig;
@@ -458,16 +480,16 @@ class GetDirectUrlHlsResourceRequest extends $pb.GeneratedMessage {
 
   factory GetDirectUrlHlsResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetDirectUrlHlsResourceRequest()..mergeFromBuffer(data, registry);
   factory GetDirectUrlHlsResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetDirectUrlHlsResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetDirectUrlHlsResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.direct_url'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetDirectUrlHlsResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'targetUrl')
     ..aOS(3, _omitFieldNames ? '' : 'sig')
@@ -496,13 +518,19 @@ class GetDirectUrlHlsResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetDirectUrlHlsResourceRequest() / GetDirectUrlHlsResourceRequest.new instead')
   static GetDirectUrlHlsResourceRequest create() =>
       GetDirectUrlHlsResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetDirectUrlHlsResourceRequest._();
   @$core.override
-  GetDirectUrlHlsResourceRequest createEmptyInstance() => create();
+  GetDirectUrlHlsResourceRequest createEmptyInstance() =>
+      GetDirectUrlHlsResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetDirectUrlHlsResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetDirectUrlHlsResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetDirectUrlHlsResourceRequest>(
+          GetDirectUrlHlsResourceRequest.$_createMessage);
   static GetDirectUrlHlsResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -610,7 +638,7 @@ class DirectUrlHlsResourceResponse extends $pb.GeneratedMessage {
   factory DirectUrlHlsResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = DirectUrlHlsResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -619,18 +647,18 @@ class DirectUrlHlsResourceResponse extends $pb.GeneratedMessage {
 
   factory DirectUrlHlsResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      DirectUrlHlsResourceResponse()..mergeFromBuffer(data, registry);
   factory DirectUrlHlsResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      DirectUrlHlsResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'DirectUrlHlsResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.direct_url'),
-      createEmptyInstance: create)
+      createEmptyInstance: DirectUrlHlsResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -646,13 +674,19 @@ class DirectUrlHlsResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use DirectUrlHlsResourceResponse() / DirectUrlHlsResourceResponse.new instead')
   static DirectUrlHlsResourceResponse create() =>
       DirectUrlHlsResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      DirectUrlHlsResourceResponse._();
   @$core.override
-  DirectUrlHlsResourceResponse createEmptyInstance() => create();
+  DirectUrlHlsResourceResponse createEmptyInstance() =>
+      DirectUrlHlsResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static DirectUrlHlsResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<DirectUrlHlsResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<DirectUrlHlsResourceResponse>(
+          DirectUrlHlsResourceResponse.$_createMessage);
   static DirectUrlHlsResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -677,7 +711,7 @@ class GetDirectUrlDashManifestRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetDirectUrlDashManifestRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (urlIndex != null) result.urlIndex = urlIndex;
@@ -692,16 +726,16 @@ class GetDirectUrlDashManifestRequest extends $pb.GeneratedMessage {
 
   factory GetDirectUrlDashManifestRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetDirectUrlDashManifestRequest()..mergeFromBuffer(data, registry);
   factory GetDirectUrlDashManifestRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetDirectUrlDashManifestRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetDirectUrlDashManifestRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.direct_url'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetDirectUrlDashManifestRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'urlIndex', fieldType: $pb.PbFieldType.OU3)
@@ -724,14 +758,19 @@ class GetDirectUrlDashManifestRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetDirectUrlDashManifestRequest() / GetDirectUrlDashManifestRequest.new instead')
   static GetDirectUrlDashManifestRequest create() =>
       GetDirectUrlDashManifestRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetDirectUrlDashManifestRequest._();
   @$core.override
-  GetDirectUrlDashManifestRequest createEmptyInstance() => create();
+  GetDirectUrlDashManifestRequest createEmptyInstance() =>
+      GetDirectUrlDashManifestRequest._();
   @$core.pragma('dart2js:noInline')
   static GetDirectUrlDashManifestRequest getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<GetDirectUrlDashManifestRequest>(
-          create);
+          GetDirectUrlDashManifestRequest.$_createMessage);
   static GetDirectUrlDashManifestRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -802,7 +841,7 @@ class DirectUrlDashManifestResponse extends $pb.GeneratedMessage {
   factory DirectUrlDashManifestResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = DirectUrlDashManifestResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -811,18 +850,18 @@ class DirectUrlDashManifestResponse extends $pb.GeneratedMessage {
 
   factory DirectUrlDashManifestResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      DirectUrlDashManifestResponse()..mergeFromBuffer(data, registry);
   factory DirectUrlDashManifestResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      DirectUrlDashManifestResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'DirectUrlDashManifestResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.direct_url'),
-      createEmptyInstance: create)
+      createEmptyInstance: DirectUrlDashManifestResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -838,13 +877,19 @@ class DirectUrlDashManifestResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use DirectUrlDashManifestResponse() / DirectUrlDashManifestResponse.new instead')
   static DirectUrlDashManifestResponse create() =>
       DirectUrlDashManifestResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      DirectUrlDashManifestResponse._();
   @$core.override
-  DirectUrlDashManifestResponse createEmptyInstance() => create();
+  DirectUrlDashManifestResponse createEmptyInstance() =>
+      DirectUrlDashManifestResponse._();
   @$core.pragma('dart2js:noInline')
   static DirectUrlDashManifestResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<DirectUrlDashManifestResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<DirectUrlDashManifestResponse>(
+          DirectUrlDashManifestResponse.$_createMessage);
   static DirectUrlDashManifestResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -875,7 +920,7 @@ class GetDirectUrlDashResourceRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetDirectUrlDashResourceRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (urlIndex != null) result.urlIndex = urlIndex;
@@ -896,16 +941,16 @@ class GetDirectUrlDashResourceRequest extends $pb.GeneratedMessage {
 
   factory GetDirectUrlDashResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetDirectUrlDashResourceRequest()..mergeFromBuffer(data, registry);
   factory GetDirectUrlDashResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetDirectUrlDashResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetDirectUrlDashResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.direct_url'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetDirectUrlDashResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'urlIndex', fieldType: $pb.PbFieldType.OU3)
@@ -936,14 +981,19 @@ class GetDirectUrlDashResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetDirectUrlDashResourceRequest() / GetDirectUrlDashResourceRequest.new instead')
   static GetDirectUrlDashResourceRequest create() =>
       GetDirectUrlDashResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetDirectUrlDashResourceRequest._();
   @$core.override
-  GetDirectUrlDashResourceRequest createEmptyInstance() => create();
+  GetDirectUrlDashResourceRequest createEmptyInstance() =>
+      GetDirectUrlDashResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetDirectUrlDashResourceRequest getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<GetDirectUrlDashResourceRequest>(
-          create);
+          GetDirectUrlDashResourceRequest.$_createMessage);
   static GetDirectUrlDashResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1068,7 +1118,7 @@ class DirectUrlDashResourceResponse extends $pb.GeneratedMessage {
   factory DirectUrlDashResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = DirectUrlDashResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -1077,18 +1127,18 @@ class DirectUrlDashResourceResponse extends $pb.GeneratedMessage {
 
   factory DirectUrlDashResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      DirectUrlDashResourceResponse()..mergeFromBuffer(data, registry);
   factory DirectUrlDashResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      DirectUrlDashResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'DirectUrlDashResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.direct_url'),
-      createEmptyInstance: create)
+      createEmptyInstance: DirectUrlDashResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1104,13 +1154,19 @@ class DirectUrlDashResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use DirectUrlDashResourceResponse() / DirectUrlDashResourceResponse.new instead')
   static DirectUrlDashResourceResponse create() =>
       DirectUrlDashResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      DirectUrlDashResourceResponse._();
   @$core.override
-  DirectUrlDashResourceResponse createEmptyInstance() => create();
+  DirectUrlDashResourceResponse createEmptyInstance() =>
+      DirectUrlDashResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static DirectUrlDashResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<DirectUrlDashResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<DirectUrlDashResourceResponse>(
+          DirectUrlDashResourceResponse.$_createMessage);
   static DirectUrlDashResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1135,7 +1191,7 @@ class GetDirectUrlSubtitleRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetDirectUrlSubtitleRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (subtitleIndex != null) result.subtitleIndex = subtitleIndex;
@@ -1150,16 +1206,16 @@ class GetDirectUrlSubtitleRequest extends $pb.GeneratedMessage {
 
   factory GetDirectUrlSubtitleRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetDirectUrlSubtitleRequest()..mergeFromBuffer(data, registry);
   factory GetDirectUrlSubtitleRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetDirectUrlSubtitleRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetDirectUrlSubtitleRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.direct_url'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetDirectUrlSubtitleRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'subtitleIndex',
@@ -1183,13 +1239,19 @@ class GetDirectUrlSubtitleRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetDirectUrlSubtitleRequest() / GetDirectUrlSubtitleRequest.new instead')
   static GetDirectUrlSubtitleRequest create() =>
       GetDirectUrlSubtitleRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetDirectUrlSubtitleRequest._();
   @$core.override
-  GetDirectUrlSubtitleRequest createEmptyInstance() => create();
+  GetDirectUrlSubtitleRequest createEmptyInstance() =>
+      GetDirectUrlSubtitleRequest._();
   @$core.pragma('dart2js:noInline')
   static GetDirectUrlSubtitleRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetDirectUrlSubtitleRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetDirectUrlSubtitleRequest>(
+          GetDirectUrlSubtitleRequest.$_createMessage);
   static GetDirectUrlSubtitleRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1260,7 +1322,7 @@ class DirectUrlSubtitleResponse extends $pb.GeneratedMessage {
   factory DirectUrlSubtitleResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = DirectUrlSubtitleResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -1269,18 +1331,18 @@ class DirectUrlSubtitleResponse extends $pb.GeneratedMessage {
 
   factory DirectUrlSubtitleResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      DirectUrlSubtitleResponse()..mergeFromBuffer(data, registry);
   factory DirectUrlSubtitleResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      DirectUrlSubtitleResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'DirectUrlSubtitleResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.direct_url'),
-      createEmptyInstance: create)
+      createEmptyInstance: DirectUrlSubtitleResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1295,12 +1357,18 @@ class DirectUrlSubtitleResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use DirectUrlSubtitleResponse() / DirectUrlSubtitleResponse.new instead')
   static DirectUrlSubtitleResponse create() => DirectUrlSubtitleResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      DirectUrlSubtitleResponse._();
   @$core.override
-  DirectUrlSubtitleResponse createEmptyInstance() => create();
+  DirectUrlSubtitleResponse createEmptyInstance() =>
+      DirectUrlSubtitleResponse._();
   @$core.pragma('dart2js:noInline')
   static DirectUrlSubtitleResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<DirectUrlSubtitleResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<DirectUrlSubtitleResponse>(
+          DirectUrlSubtitleResponse.$_createMessage);
   static DirectUrlSubtitleResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

@@ -35,7 +35,7 @@ class GetQnapResourceRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetQnapResourceRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -52,16 +52,16 @@ class GetQnapResourceRequest extends $pb.GeneratedMessage {
 
   factory GetQnapResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetQnapResourceRequest()..mergeFromBuffer(data, registry);
   factory GetQnapResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetQnapResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetQnapResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.qnap'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetQnapResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -85,12 +85,16 @@ class GetQnapResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetQnapResourceRequest() / GetQnapResourceRequest.new instead')
   static GetQnapResourceRequest create() => GetQnapResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetQnapResourceRequest._();
   @$core.override
-  GetQnapResourceRequest createEmptyInstance() => create();
+  GetQnapResourceRequest createEmptyInstance() => GetQnapResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetQnapResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetQnapResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetQnapResourceRequest>(
+          GetQnapResourceRequest.$_createMessage);
   static GetQnapResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -179,7 +183,7 @@ class QnapResourceResponse extends $pb.GeneratedMessage {
   factory QnapResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = QnapResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -188,18 +192,18 @@ class QnapResourceResponse extends $pb.GeneratedMessage {
 
   factory QnapResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      QnapResourceResponse()..mergeFromBuffer(data, registry);
   factory QnapResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      QnapResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'QnapResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.qnap'),
-      createEmptyInstance: create)
+      createEmptyInstance: QnapResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -213,12 +217,16 @@ class QnapResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use QnapResourceResponse() / QnapResourceResponse.new instead')
   static QnapResourceResponse create() => QnapResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() => QnapResourceResponse._();
   @$core.override
-  QnapResourceResponse createEmptyInstance() => create();
+  QnapResourceResponse createEmptyInstance() => QnapResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static QnapResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<QnapResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<QnapResourceResponse>(
+          QnapResourceResponse.$_createMessage);
   static QnapResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -244,7 +252,7 @@ class GetQnapHlsManifestRequest extends $pb.GeneratedMessage {
     $fixnum.Int64? exp,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetQnapHlsManifestRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -260,16 +268,16 @@ class GetQnapHlsManifestRequest extends $pb.GeneratedMessage {
 
   factory GetQnapHlsManifestRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetQnapHlsManifestRequest()..mergeFromBuffer(data, registry);
   factory GetQnapHlsManifestRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetQnapHlsManifestRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetQnapHlsManifestRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.qnap'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetQnapHlsManifestRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -292,12 +300,18 @@ class GetQnapHlsManifestRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetQnapHlsManifestRequest() / GetQnapHlsManifestRequest.new instead')
   static GetQnapHlsManifestRequest create() => GetQnapHlsManifestRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetQnapHlsManifestRequest._();
   @$core.override
-  GetQnapHlsManifestRequest createEmptyInstance() => create();
+  GetQnapHlsManifestRequest createEmptyInstance() =>
+      GetQnapHlsManifestRequest._();
   @$core.pragma('dart2js:noInline')
   static GetQnapHlsManifestRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetQnapHlsManifestRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetQnapHlsManifestRequest>(
+          GetQnapHlsManifestRequest.$_createMessage);
   static GetQnapHlsManifestRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -377,7 +391,7 @@ class QnapHlsManifestResponse extends $pb.GeneratedMessage {
   factory QnapHlsManifestResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = QnapHlsManifestResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -386,18 +400,18 @@ class QnapHlsManifestResponse extends $pb.GeneratedMessage {
 
   factory QnapHlsManifestResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      QnapHlsManifestResponse()..mergeFromBuffer(data, registry);
   factory QnapHlsManifestResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      QnapHlsManifestResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'QnapHlsManifestResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.qnap'),
-      createEmptyInstance: create)
+      createEmptyInstance: QnapHlsManifestResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -412,12 +426,16 @@ class QnapHlsManifestResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use QnapHlsManifestResponse() / QnapHlsManifestResponse.new instead')
   static QnapHlsManifestResponse create() => QnapHlsManifestResponse._();
+  static $pb.GeneratedMessage $_createMessage() => QnapHlsManifestResponse._();
   @$core.override
-  QnapHlsManifestResponse createEmptyInstance() => create();
+  QnapHlsManifestResponse createEmptyInstance() => QnapHlsManifestResponse._();
   @$core.pragma('dart2js:noInline')
   static QnapHlsManifestResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<QnapHlsManifestResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<QnapHlsManifestResponse>(
+          QnapHlsManifestResponse.$_createMessage);
   static QnapHlsManifestResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -446,7 +464,7 @@ class GetQnapHlsResourceRequest extends $pb.GeneratedMessage {
     $core.int? mediaIndex,
     QnapHlsResourceKind? resourceKind,
   }) {
-    final result = create();
+    final result = GetQnapHlsResourceRequest._();
     if (version != null) result.version = version;
     if (targetUrl != null) result.targetUrl = targetUrl;
     if (sig != null) result.sig = sig;
@@ -465,16 +483,16 @@ class GetQnapHlsResourceRequest extends $pb.GeneratedMessage {
 
   factory GetQnapHlsResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetQnapHlsResourceRequest()..mergeFromBuffer(data, registry);
   factory GetQnapHlsResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetQnapHlsResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetQnapHlsResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.qnap'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetQnapHlsResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'targetUrl')
     ..aOS(3, _omitFieldNames ? '' : 'sig')
@@ -502,12 +520,18 @@ class GetQnapHlsResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetQnapHlsResourceRequest() / GetQnapHlsResourceRequest.new instead')
   static GetQnapHlsResourceRequest create() => GetQnapHlsResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetQnapHlsResourceRequest._();
   @$core.override
-  GetQnapHlsResourceRequest createEmptyInstance() => create();
+  GetQnapHlsResourceRequest createEmptyInstance() =>
+      GetQnapHlsResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetQnapHlsResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetQnapHlsResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetQnapHlsResourceRequest>(
+          GetQnapHlsResourceRequest.$_createMessage);
   static GetQnapHlsResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -614,7 +638,7 @@ class QnapHlsResourceResponse extends $pb.GeneratedMessage {
   factory QnapHlsResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = QnapHlsResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -623,18 +647,18 @@ class QnapHlsResourceResponse extends $pb.GeneratedMessage {
 
   factory QnapHlsResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      QnapHlsResourceResponse()..mergeFromBuffer(data, registry);
   factory QnapHlsResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      QnapHlsResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'QnapHlsResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.qnap'),
-      createEmptyInstance: create)
+      createEmptyInstance: QnapHlsResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -649,12 +673,16 @@ class QnapHlsResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use QnapHlsResourceResponse() / QnapHlsResourceResponse.new instead')
   static QnapHlsResourceResponse create() => QnapHlsResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() => QnapHlsResourceResponse._();
   @$core.override
-  QnapHlsResourceResponse createEmptyInstance() => create();
+  QnapHlsResourceResponse createEmptyInstance() => QnapHlsResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static QnapHlsResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<QnapHlsResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<QnapHlsResourceResponse>(
+          QnapHlsResourceResponse.$_createMessage);
   static QnapHlsResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -679,7 +707,7 @@ class GetQnapSubtitleRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetQnapSubtitleRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (subtitleIndex != null) result.subtitleIndex = subtitleIndex;
@@ -694,16 +722,16 @@ class GetQnapSubtitleRequest extends $pb.GeneratedMessage {
 
   factory GetQnapSubtitleRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetQnapSubtitleRequest()..mergeFromBuffer(data, registry);
   factory GetQnapSubtitleRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetQnapSubtitleRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetQnapSubtitleRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.qnap'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetQnapSubtitleRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'subtitleIndex',
@@ -726,12 +754,16 @@ class GetQnapSubtitleRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetQnapSubtitleRequest() / GetQnapSubtitleRequest.new instead')
   static GetQnapSubtitleRequest create() => GetQnapSubtitleRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetQnapSubtitleRequest._();
   @$core.override
-  GetQnapSubtitleRequest createEmptyInstance() => create();
+  GetQnapSubtitleRequest createEmptyInstance() => GetQnapSubtitleRequest._();
   @$core.pragma('dart2js:noInline')
   static GetQnapSubtitleRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetQnapSubtitleRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetQnapSubtitleRequest>(
+          GetQnapSubtitleRequest.$_createMessage);
   static GetQnapSubtitleRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -802,7 +834,7 @@ class QnapSubtitleResponse extends $pb.GeneratedMessage {
   factory QnapSubtitleResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = QnapSubtitleResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -811,18 +843,18 @@ class QnapSubtitleResponse extends $pb.GeneratedMessage {
 
   factory QnapSubtitleResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      QnapSubtitleResponse()..mergeFromBuffer(data, registry);
   factory QnapSubtitleResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      QnapSubtitleResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'QnapSubtitleResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.qnap'),
-      createEmptyInstance: create)
+      createEmptyInstance: QnapSubtitleResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -836,12 +868,16 @@ class QnapSubtitleResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use QnapSubtitleResponse() / QnapSubtitleResponse.new instead')
   static QnapSubtitleResponse create() => QnapSubtitleResponse._();
+  static $pb.GeneratedMessage $_createMessage() => QnapSubtitleResponse._();
   @$core.override
-  QnapSubtitleResponse createEmptyInstance() => create();
+  QnapSubtitleResponse createEmptyInstance() => QnapSubtitleResponse._();
   @$core.pragma('dart2js:noInline')
   static QnapSubtitleResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<QnapSubtitleResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<QnapSubtitleResponse>(
+          QnapSubtitleResponse.$_createMessage);
   static QnapSubtitleResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -864,7 +900,7 @@ class GetQnapThumbnailRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetQnapThumbnailRequest._();
     if (version != null) result.version = version;
     if (sig != null) result.sig = sig;
     if (uid != null) result.uid = uid;
@@ -877,16 +913,16 @@ class GetQnapThumbnailRequest extends $pb.GeneratedMessage {
 
   factory GetQnapThumbnailRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetQnapThumbnailRequest()..mergeFromBuffer(data, registry);
   factory GetQnapThumbnailRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetQnapThumbnailRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetQnapThumbnailRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.qnap'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetQnapThumbnailRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'sig')
     ..aOS(3, _omitFieldNames ? '' : 'uid')
@@ -906,12 +942,16 @@ class GetQnapThumbnailRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetQnapThumbnailRequest() / GetQnapThumbnailRequest.new instead')
   static GetQnapThumbnailRequest create() => GetQnapThumbnailRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetQnapThumbnailRequest._();
   @$core.override
-  GetQnapThumbnailRequest createEmptyInstance() => create();
+  GetQnapThumbnailRequest createEmptyInstance() => GetQnapThumbnailRequest._();
   @$core.pragma('dart2js:noInline')
   static GetQnapThumbnailRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetQnapThumbnailRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetQnapThumbnailRequest>(
+          GetQnapThumbnailRequest.$_createMessage);
   static GetQnapThumbnailRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -964,7 +1004,7 @@ class QnapThumbnailResponse extends $pb.GeneratedMessage {
   factory QnapThumbnailResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = QnapThumbnailResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -973,18 +1013,18 @@ class QnapThumbnailResponse extends $pb.GeneratedMessage {
 
   factory QnapThumbnailResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      QnapThumbnailResponse()..mergeFromBuffer(data, registry);
   factory QnapThumbnailResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      QnapThumbnailResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'QnapThumbnailResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.qnap'),
-      createEmptyInstance: create)
+      createEmptyInstance: QnapThumbnailResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -999,12 +1039,16 @@ class QnapThumbnailResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use QnapThumbnailResponse() / QnapThumbnailResponse.new instead')
   static QnapThumbnailResponse create() => QnapThumbnailResponse._();
+  static $pb.GeneratedMessage $_createMessage() => QnapThumbnailResponse._();
   @$core.override
-  QnapThumbnailResponse createEmptyInstance() => create();
+  QnapThumbnailResponse createEmptyInstance() => QnapThumbnailResponse._();
   @$core.pragma('dart2js:noInline')
   static QnapThumbnailResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<QnapThumbnailResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<QnapThumbnailResponse>(
+          QnapThumbnailResponse.$_createMessage);
   static QnapThumbnailResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
