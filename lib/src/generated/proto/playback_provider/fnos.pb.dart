@@ -32,7 +32,7 @@ class GetFnosResourceRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetFnosResourceRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -49,16 +49,16 @@ class GetFnosResourceRequest extends $pb.GeneratedMessage {
 
   factory GetFnosResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetFnosResourceRequest()..mergeFromBuffer(data, registry);
   factory GetFnosResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetFnosResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetFnosResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.fnos'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetFnosResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -82,12 +82,16 @@ class GetFnosResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetFnosResourceRequest() / GetFnosResourceRequest.new instead')
   static GetFnosResourceRequest create() => GetFnosResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetFnosResourceRequest._();
   @$core.override
-  GetFnosResourceRequest createEmptyInstance() => create();
+  GetFnosResourceRequest createEmptyInstance() => GetFnosResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetFnosResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetFnosResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetFnosResourceRequest>(
+          GetFnosResourceRequest.$_createMessage);
   static GetFnosResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -176,7 +180,7 @@ class FnosResourceResponse extends $pb.GeneratedMessage {
   factory FnosResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = FnosResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -185,18 +189,18 @@ class FnosResourceResponse extends $pb.GeneratedMessage {
 
   factory FnosResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      FnosResourceResponse()..mergeFromBuffer(data, registry);
   factory FnosResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      FnosResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'FnosResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.fnos'),
-      createEmptyInstance: create)
+      createEmptyInstance: FnosResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -210,12 +214,16 @@ class FnosResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use FnosResourceResponse() / FnosResourceResponse.new instead')
   static FnosResourceResponse create() => FnosResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() => FnosResourceResponse._();
   @$core.override
-  FnosResourceResponse createEmptyInstance() => create();
+  FnosResourceResponse createEmptyInstance() => FnosResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static FnosResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<FnosResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<FnosResourceResponse>(
+          FnosResourceResponse.$_createMessage);
   static FnosResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -241,7 +249,7 @@ class GetFnosSegmentRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetFnosSegmentRequest._();
     if (version != null) result.version = version;
     if (targetUrl != null) result.targetUrl = targetUrl;
     if (sig != null) result.sig = sig;
@@ -257,16 +265,16 @@ class GetFnosSegmentRequest extends $pb.GeneratedMessage {
 
   factory GetFnosSegmentRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetFnosSegmentRequest()..mergeFromBuffer(data, registry);
   factory GetFnosSegmentRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetFnosSegmentRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetFnosSegmentRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.fnos'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetFnosSegmentRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'targetUrl')
     ..aOS(3, _omitFieldNames ? '' : 'sig')
@@ -289,12 +297,16 @@ class GetFnosSegmentRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetFnosSegmentRequest() / GetFnosSegmentRequest.new instead')
   static GetFnosSegmentRequest create() => GetFnosSegmentRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetFnosSegmentRequest._();
   @$core.override
-  GetFnosSegmentRequest createEmptyInstance() => create();
+  GetFnosSegmentRequest createEmptyInstance() => GetFnosSegmentRequest._();
   @$core.pragma('dart2js:noInline')
   static GetFnosSegmentRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetFnosSegmentRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetFnosSegmentRequest>(
+          GetFnosSegmentRequest.$_createMessage);
   static GetFnosSegmentRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -374,7 +386,7 @@ class FnosSegmentResponse extends $pb.GeneratedMessage {
   factory FnosSegmentResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = FnosSegmentResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -383,18 +395,18 @@ class FnosSegmentResponse extends $pb.GeneratedMessage {
 
   factory FnosSegmentResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      FnosSegmentResponse()..mergeFromBuffer(data, registry);
   factory FnosSegmentResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      FnosSegmentResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'FnosSegmentResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.fnos'),
-      createEmptyInstance: create)
+      createEmptyInstance: FnosSegmentResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -408,12 +420,16 @@ class FnosSegmentResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core
+      .Deprecated('Use FnosSegmentResponse() / FnosSegmentResponse.new instead')
   static FnosSegmentResponse create() => FnosSegmentResponse._();
+  static $pb.GeneratedMessage $_createMessage() => FnosSegmentResponse._();
   @$core.override
-  FnosSegmentResponse createEmptyInstance() => create();
+  FnosSegmentResponse createEmptyInstance() => FnosSegmentResponse._();
   @$core.pragma('dart2js:noInline')
   static FnosSegmentResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<FnosSegmentResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<FnosSegmentResponse>(
+          FnosSegmentResponse.$_createMessage);
   static FnosSegmentResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -438,7 +454,7 @@ class GetFnosSubtitleRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetFnosSubtitleRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (subtitleIndex != null) result.subtitleIndex = subtitleIndex;
@@ -453,16 +469,16 @@ class GetFnosSubtitleRequest extends $pb.GeneratedMessage {
 
   factory GetFnosSubtitleRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetFnosSubtitleRequest()..mergeFromBuffer(data, registry);
   factory GetFnosSubtitleRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetFnosSubtitleRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetFnosSubtitleRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.fnos'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetFnosSubtitleRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'subtitleIndex',
@@ -485,12 +501,16 @@ class GetFnosSubtitleRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetFnosSubtitleRequest() / GetFnosSubtitleRequest.new instead')
   static GetFnosSubtitleRequest create() => GetFnosSubtitleRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetFnosSubtitleRequest._();
   @$core.override
-  GetFnosSubtitleRequest createEmptyInstance() => create();
+  GetFnosSubtitleRequest createEmptyInstance() => GetFnosSubtitleRequest._();
   @$core.pragma('dart2js:noInline')
   static GetFnosSubtitleRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetFnosSubtitleRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetFnosSubtitleRequest>(
+          GetFnosSubtitleRequest.$_createMessage);
   static GetFnosSubtitleRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -561,7 +581,7 @@ class FnosSubtitleResponse extends $pb.GeneratedMessage {
   factory FnosSubtitleResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = FnosSubtitleResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -570,18 +590,18 @@ class FnosSubtitleResponse extends $pb.GeneratedMessage {
 
   factory FnosSubtitleResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      FnosSubtitleResponse()..mergeFromBuffer(data, registry);
   factory FnosSubtitleResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      FnosSubtitleResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'FnosSubtitleResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.fnos'),
-      createEmptyInstance: create)
+      createEmptyInstance: FnosSubtitleResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -595,12 +615,16 @@ class FnosSubtitleResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use FnosSubtitleResponse() / FnosSubtitleResponse.new instead')
   static FnosSubtitleResponse create() => FnosSubtitleResponse._();
+  static $pb.GeneratedMessage $_createMessage() => FnosSubtitleResponse._();
   @$core.override
-  FnosSubtitleResponse createEmptyInstance() => create();
+  FnosSubtitleResponse createEmptyInstance() => FnosSubtitleResponse._();
   @$core.pragma('dart2js:noInline')
   static FnosSubtitleResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<FnosSubtitleResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<FnosSubtitleResponse>(
+          FnosSubtitleResponse.$_createMessage);
   static FnosSubtitleResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -623,7 +647,7 @@ class GetFnosThumbnailRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetFnosThumbnailRequest._();
     if (version != null) result.version = version;
     if (sig != null) result.sig = sig;
     if (uid != null) result.uid = uid;
@@ -636,16 +660,16 @@ class GetFnosThumbnailRequest extends $pb.GeneratedMessage {
 
   factory GetFnosThumbnailRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetFnosThumbnailRequest()..mergeFromBuffer(data, registry);
   factory GetFnosThumbnailRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetFnosThumbnailRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetFnosThumbnailRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.fnos'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetFnosThumbnailRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'sig')
     ..aOS(3, _omitFieldNames ? '' : 'uid')
@@ -665,12 +689,16 @@ class GetFnosThumbnailRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetFnosThumbnailRequest() / GetFnosThumbnailRequest.new instead')
   static GetFnosThumbnailRequest create() => GetFnosThumbnailRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetFnosThumbnailRequest._();
   @$core.override
-  GetFnosThumbnailRequest createEmptyInstance() => create();
+  GetFnosThumbnailRequest createEmptyInstance() => GetFnosThumbnailRequest._();
   @$core.pragma('dart2js:noInline')
   static GetFnosThumbnailRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetFnosThumbnailRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetFnosThumbnailRequest>(
+          GetFnosThumbnailRequest.$_createMessage);
   static GetFnosThumbnailRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -723,7 +751,7 @@ class FnosThumbnailResponse extends $pb.GeneratedMessage {
   factory FnosThumbnailResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = FnosThumbnailResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -732,18 +760,18 @@ class FnosThumbnailResponse extends $pb.GeneratedMessage {
 
   factory FnosThumbnailResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      FnosThumbnailResponse()..mergeFromBuffer(data, registry);
   factory FnosThumbnailResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      FnosThumbnailResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'FnosThumbnailResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.fnos'),
-      createEmptyInstance: create)
+      createEmptyInstance: FnosThumbnailResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -758,12 +786,16 @@ class FnosThumbnailResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use FnosThumbnailResponse() / FnosThumbnailResponse.new instead')
   static FnosThumbnailResponse create() => FnosThumbnailResponse._();
+  static $pb.GeneratedMessage $_createMessage() => FnosThumbnailResponse._();
   @$core.override
-  FnosThumbnailResponse createEmptyInstance() => create();
+  FnosThumbnailResponse createEmptyInstance() => FnosThumbnailResponse._();
   @$core.pragma('dart2js:noInline')
   static FnosThumbnailResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<FnosThumbnailResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<FnosThumbnailResponse>(
+          FnosThumbnailResponse.$_createMessage);
   static FnosThumbnailResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

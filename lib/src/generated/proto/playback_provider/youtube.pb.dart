@@ -32,7 +32,7 @@ class GetYoutubeResourceRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetYoutubeResourceRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -49,16 +49,16 @@ class GetYoutubeResourceRequest extends $pb.GeneratedMessage {
 
   factory GetYoutubeResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetYoutubeResourceRequest()..mergeFromBuffer(data, registry);
   factory GetYoutubeResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetYoutubeResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetYoutubeResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetYoutubeResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -82,12 +82,18 @@ class GetYoutubeResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetYoutubeResourceRequest() / GetYoutubeResourceRequest.new instead')
   static GetYoutubeResourceRequest create() => GetYoutubeResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetYoutubeResourceRequest._();
   @$core.override
-  GetYoutubeResourceRequest createEmptyInstance() => create();
+  GetYoutubeResourceRequest createEmptyInstance() =>
+      GetYoutubeResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetYoutubeResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetYoutubeResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetYoutubeResourceRequest>(
+          GetYoutubeResourceRequest.$_createMessage);
   static GetYoutubeResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -176,7 +182,7 @@ class YoutubeResourceResponse extends $pb.GeneratedMessage {
   factory YoutubeResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = YoutubeResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -185,18 +191,18 @@ class YoutubeResourceResponse extends $pb.GeneratedMessage {
 
   factory YoutubeResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      YoutubeResourceResponse()..mergeFromBuffer(data, registry);
   factory YoutubeResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      YoutubeResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'YoutubeResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: YoutubeResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -211,12 +217,16 @@ class YoutubeResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use YoutubeResourceResponse() / YoutubeResourceResponse.new instead')
   static YoutubeResourceResponse create() => YoutubeResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() => YoutubeResourceResponse._();
   @$core.override
-  YoutubeResourceResponse createEmptyInstance() => create();
+  YoutubeResourceResponse createEmptyInstance() => YoutubeResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static YoutubeResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<YoutubeResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<YoutubeResourceResponse>(
+          YoutubeResourceResponse.$_createMessage);
   static YoutubeResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -242,7 +252,7 @@ class GetYoutubeSegmentRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetYoutubeSegmentRequest._();
     if (version != null) result.version = version;
     if (targetUrl != null) result.targetUrl = targetUrl;
     if (sig != null) result.sig = sig;
@@ -258,16 +268,16 @@ class GetYoutubeSegmentRequest extends $pb.GeneratedMessage {
 
   factory GetYoutubeSegmentRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetYoutubeSegmentRequest()..mergeFromBuffer(data, registry);
   factory GetYoutubeSegmentRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetYoutubeSegmentRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetYoutubeSegmentRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetYoutubeSegmentRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'targetUrl')
     ..aOS(3, _omitFieldNames ? '' : 'sig')
@@ -290,12 +300,17 @@ class GetYoutubeSegmentRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetYoutubeSegmentRequest() / GetYoutubeSegmentRequest.new instead')
   static GetYoutubeSegmentRequest create() => GetYoutubeSegmentRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetYoutubeSegmentRequest._();
   @$core.override
-  GetYoutubeSegmentRequest createEmptyInstance() => create();
+  GetYoutubeSegmentRequest createEmptyInstance() =>
+      GetYoutubeSegmentRequest._();
   @$core.pragma('dart2js:noInline')
   static GetYoutubeSegmentRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetYoutubeSegmentRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetYoutubeSegmentRequest>(
+          GetYoutubeSegmentRequest.$_createMessage);
   static GetYoutubeSegmentRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -375,7 +390,7 @@ class YoutubeSegmentResponse extends $pb.GeneratedMessage {
   factory YoutubeSegmentResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = YoutubeSegmentResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -384,18 +399,18 @@ class YoutubeSegmentResponse extends $pb.GeneratedMessage {
 
   factory YoutubeSegmentResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      YoutubeSegmentResponse()..mergeFromBuffer(data, registry);
   factory YoutubeSegmentResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      YoutubeSegmentResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'YoutubeSegmentResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: YoutubeSegmentResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -410,12 +425,16 @@ class YoutubeSegmentResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use YoutubeSegmentResponse() / YoutubeSegmentResponse.new instead')
   static YoutubeSegmentResponse create() => YoutubeSegmentResponse._();
+  static $pb.GeneratedMessage $_createMessage() => YoutubeSegmentResponse._();
   @$core.override
-  YoutubeSegmentResponse createEmptyInstance() => create();
+  YoutubeSegmentResponse createEmptyInstance() => YoutubeSegmentResponse._();
   @$core.pragma('dart2js:noInline')
   static YoutubeSegmentResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<YoutubeSegmentResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<YoutubeSegmentResponse>(
+          YoutubeSegmentResponse.$_createMessage);
   static YoutubeSegmentResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -442,7 +461,7 @@ class GetYoutubeSubtitleRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetYoutubeSubtitleRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (subtitleIndex != null) result.subtitleIndex = subtitleIndex;
@@ -459,16 +478,16 @@ class GetYoutubeSubtitleRequest extends $pb.GeneratedMessage {
 
   factory GetYoutubeSubtitleRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetYoutubeSubtitleRequest()..mergeFromBuffer(data, registry);
   factory GetYoutubeSubtitleRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetYoutubeSubtitleRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetYoutubeSubtitleRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetYoutubeSubtitleRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'subtitleIndex',
@@ -493,12 +512,18 @@ class GetYoutubeSubtitleRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetYoutubeSubtitleRequest() / GetYoutubeSubtitleRequest.new instead')
   static GetYoutubeSubtitleRequest create() => GetYoutubeSubtitleRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetYoutubeSubtitleRequest._();
   @$core.override
-  GetYoutubeSubtitleRequest createEmptyInstance() => create();
+  GetYoutubeSubtitleRequest createEmptyInstance() =>
+      GetYoutubeSubtitleRequest._();
   @$core.pragma('dart2js:noInline')
   static GetYoutubeSubtitleRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetYoutubeSubtitleRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetYoutubeSubtitleRequest>(
+          GetYoutubeSubtitleRequest.$_createMessage);
   static GetYoutubeSubtitleRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -587,7 +612,7 @@ class YoutubeSubtitleResponse extends $pb.GeneratedMessage {
   factory YoutubeSubtitleResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = YoutubeSubtitleResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -596,18 +621,18 @@ class YoutubeSubtitleResponse extends $pb.GeneratedMessage {
 
   factory YoutubeSubtitleResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      YoutubeSubtitleResponse()..mergeFromBuffer(data, registry);
   factory YoutubeSubtitleResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      YoutubeSubtitleResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'YoutubeSubtitleResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: YoutubeSubtitleResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -622,12 +647,16 @@ class YoutubeSubtitleResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use YoutubeSubtitleResponse() / YoutubeSubtitleResponse.new instead')
   static YoutubeSubtitleResponse create() => YoutubeSubtitleResponse._();
+  static $pb.GeneratedMessage $_createMessage() => YoutubeSubtitleResponse._();
   @$core.override
-  YoutubeSubtitleResponse createEmptyInstance() => create();
+  YoutubeSubtitleResponse createEmptyInstance() => YoutubeSubtitleResponse._();
   @$core.pragma('dart2js:noInline')
   static YoutubeSubtitleResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<YoutubeSubtitleResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<YoutubeSubtitleResponse>(
+          YoutubeSubtitleResponse.$_createMessage);
   static YoutubeSubtitleResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

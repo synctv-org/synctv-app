@@ -32,7 +32,7 @@ class StreamChunk extends $pb.GeneratedMessage {
     $core.String? contentDisposition,
     $core.String? location,
   }) {
-    final result = create();
+    final result = StreamChunk._();
     if (data != null) result.data = data;
     if (status != null) result.status = status;
     if (contentType != null) result.contentType = contentType;
@@ -53,16 +53,16 @@ class StreamChunk extends $pb.GeneratedMessage {
 
   factory StreamChunk.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      StreamChunk()..mergeFromBuffer(data, registry);
   factory StreamChunk.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      StreamChunk()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'StreamChunk',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.common'),
-      createEmptyInstance: create)
+      createEmptyInstance: StreamChunk.$_createMessage)
     ..a<$core.List<$core.int>>(
         1, _omitFieldNames ? '' : 'data', $pb.PbFieldType.OY)
     ..aI(2, _omitFieldNames ? '' : 'status', fieldType: $pb.PbFieldType.OU3)
@@ -91,12 +91,15 @@ class StreamChunk extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use StreamChunk() / StreamChunk.new instead')
   static StreamChunk create() => StreamChunk._();
+  static $pb.GeneratedMessage $_createMessage() => StreamChunk._();
   @$core.override
-  StreamChunk createEmptyInstance() => create();
+  StreamChunk createEmptyInstance() => StreamChunk._();
   @$core.pragma('dart2js:noInline')
-  static StreamChunk getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<StreamChunk>(create);
+  static StreamChunk getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<StreamChunk>(
+          StreamChunk.$_createMessage);
   static StreamChunk? _defaultInstance;
 
   @$pb.TagNumber(1)

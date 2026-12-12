@@ -14,7 +14,7 @@ Regenerate after adding characters to Chinese messages:
 
 ```sh
 python3 -m venv build/font-tools
-build/font-tools/bin/pip install fonttools==4.61.1
+build/font-tools/bin/pip install fonttools==4.69.1
 curl -fsSL 'https://raw.githubusercontent.com/google/fonts/a85815a42757630ce188fdad368c2dfc444d4773/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf' -o build/NotoSansSC.ttf
 build/font-tools/bin/python tool/subset_ui_font.py --source build/NotoSansSC.ttf
 build/font-tools/bin/python tool/subset_ui_font.py --check

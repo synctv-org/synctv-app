@@ -35,7 +35,7 @@ class GetNextcloudResourceRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetNextcloudResourceRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -52,16 +52,16 @@ class GetNextcloudResourceRequest extends $pb.GeneratedMessage {
 
   factory GetNextcloudResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetNextcloudResourceRequest()..mergeFromBuffer(data, registry);
   factory GetNextcloudResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetNextcloudResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetNextcloudResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.nextcloud'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetNextcloudResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -86,13 +86,19 @@ class GetNextcloudResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetNextcloudResourceRequest() / GetNextcloudResourceRequest.new instead')
   static GetNextcloudResourceRequest create() =>
       GetNextcloudResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetNextcloudResourceRequest._();
   @$core.override
-  GetNextcloudResourceRequest createEmptyInstance() => create();
+  GetNextcloudResourceRequest createEmptyInstance() =>
+      GetNextcloudResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetNextcloudResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetNextcloudResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetNextcloudResourceRequest>(
+          GetNextcloudResourceRequest.$_createMessage);
   static GetNextcloudResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -181,7 +187,7 @@ class NextcloudResourceResponse extends $pb.GeneratedMessage {
   factory NextcloudResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = NextcloudResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -190,18 +196,18 @@ class NextcloudResourceResponse extends $pb.GeneratedMessage {
 
   factory NextcloudResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      NextcloudResourceResponse()..mergeFromBuffer(data, registry);
   factory NextcloudResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      NextcloudResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'NextcloudResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.nextcloud'),
-      createEmptyInstance: create)
+      createEmptyInstance: NextcloudResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -216,12 +222,18 @@ class NextcloudResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use NextcloudResourceResponse() / NextcloudResourceResponse.new instead')
   static NextcloudResourceResponse create() => NextcloudResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      NextcloudResourceResponse._();
   @$core.override
-  NextcloudResourceResponse createEmptyInstance() => create();
+  NextcloudResourceResponse createEmptyInstance() =>
+      NextcloudResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static NextcloudResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<NextcloudResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<NextcloudResourceResponse>(
+          NextcloudResourceResponse.$_createMessage);
   static NextcloudResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -247,7 +259,7 @@ class GetNextcloudHlsManifestRequest extends $pb.GeneratedMessage {
     $fixnum.Int64? exp,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetNextcloudHlsManifestRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -263,16 +275,16 @@ class GetNextcloudHlsManifestRequest extends $pb.GeneratedMessage {
 
   factory GetNextcloudHlsManifestRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetNextcloudHlsManifestRequest()..mergeFromBuffer(data, registry);
   factory GetNextcloudHlsManifestRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetNextcloudHlsManifestRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetNextcloudHlsManifestRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.nextcloud'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetNextcloudHlsManifestRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -296,13 +308,19 @@ class GetNextcloudHlsManifestRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetNextcloudHlsManifestRequest() / GetNextcloudHlsManifestRequest.new instead')
   static GetNextcloudHlsManifestRequest create() =>
       GetNextcloudHlsManifestRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetNextcloudHlsManifestRequest._();
   @$core.override
-  GetNextcloudHlsManifestRequest createEmptyInstance() => create();
+  GetNextcloudHlsManifestRequest createEmptyInstance() =>
+      GetNextcloudHlsManifestRequest._();
   @$core.pragma('dart2js:noInline')
   static GetNextcloudHlsManifestRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetNextcloudHlsManifestRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetNextcloudHlsManifestRequest>(
+          GetNextcloudHlsManifestRequest.$_createMessage);
   static GetNextcloudHlsManifestRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -382,7 +400,7 @@ class NextcloudHlsManifestResponse extends $pb.GeneratedMessage {
   factory NextcloudHlsManifestResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = NextcloudHlsManifestResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -391,18 +409,18 @@ class NextcloudHlsManifestResponse extends $pb.GeneratedMessage {
 
   factory NextcloudHlsManifestResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      NextcloudHlsManifestResponse()..mergeFromBuffer(data, registry);
   factory NextcloudHlsManifestResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      NextcloudHlsManifestResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'NextcloudHlsManifestResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.nextcloud'),
-      createEmptyInstance: create)
+      createEmptyInstance: NextcloudHlsManifestResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -418,13 +436,19 @@ class NextcloudHlsManifestResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use NextcloudHlsManifestResponse() / NextcloudHlsManifestResponse.new instead')
   static NextcloudHlsManifestResponse create() =>
       NextcloudHlsManifestResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      NextcloudHlsManifestResponse._();
   @$core.override
-  NextcloudHlsManifestResponse createEmptyInstance() => create();
+  NextcloudHlsManifestResponse createEmptyInstance() =>
+      NextcloudHlsManifestResponse._();
   @$core.pragma('dart2js:noInline')
   static NextcloudHlsManifestResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<NextcloudHlsManifestResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<NextcloudHlsManifestResponse>(
+          NextcloudHlsManifestResponse.$_createMessage);
   static NextcloudHlsManifestResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -453,7 +477,7 @@ class GetNextcloudHlsResourceRequest extends $pb.GeneratedMessage {
     $core.int? mediaIndex,
     NextcloudHlsResourceKind? resourceKind,
   }) {
-    final result = create();
+    final result = GetNextcloudHlsResourceRequest._();
     if (version != null) result.version = version;
     if (targetUrl != null) result.targetUrl = targetUrl;
     if (sig != null) result.sig = sig;
@@ -472,16 +496,16 @@ class GetNextcloudHlsResourceRequest extends $pb.GeneratedMessage {
 
   factory GetNextcloudHlsResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetNextcloudHlsResourceRequest()..mergeFromBuffer(data, registry);
   factory GetNextcloudHlsResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetNextcloudHlsResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetNextcloudHlsResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.nextcloud'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetNextcloudHlsResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'targetUrl')
     ..aOS(3, _omitFieldNames ? '' : 'sig')
@@ -510,13 +534,19 @@ class GetNextcloudHlsResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetNextcloudHlsResourceRequest() / GetNextcloudHlsResourceRequest.new instead')
   static GetNextcloudHlsResourceRequest create() =>
       GetNextcloudHlsResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetNextcloudHlsResourceRequest._();
   @$core.override
-  GetNextcloudHlsResourceRequest createEmptyInstance() => create();
+  GetNextcloudHlsResourceRequest createEmptyInstance() =>
+      GetNextcloudHlsResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetNextcloudHlsResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetNextcloudHlsResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetNextcloudHlsResourceRequest>(
+          GetNextcloudHlsResourceRequest.$_createMessage);
   static GetNextcloudHlsResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -623,7 +653,7 @@ class NextcloudHlsResourceResponse extends $pb.GeneratedMessage {
   factory NextcloudHlsResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = NextcloudHlsResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -632,18 +662,18 @@ class NextcloudHlsResourceResponse extends $pb.GeneratedMessage {
 
   factory NextcloudHlsResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      NextcloudHlsResourceResponse()..mergeFromBuffer(data, registry);
   factory NextcloudHlsResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      NextcloudHlsResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'NextcloudHlsResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.nextcloud'),
-      createEmptyInstance: create)
+      createEmptyInstance: NextcloudHlsResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -659,13 +689,19 @@ class NextcloudHlsResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use NextcloudHlsResourceResponse() / NextcloudHlsResourceResponse.new instead')
   static NextcloudHlsResourceResponse create() =>
       NextcloudHlsResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      NextcloudHlsResourceResponse._();
   @$core.override
-  NextcloudHlsResourceResponse createEmptyInstance() => create();
+  NextcloudHlsResourceResponse createEmptyInstance() =>
+      NextcloudHlsResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static NextcloudHlsResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<NextcloudHlsResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<NextcloudHlsResourceResponse>(
+          NextcloudHlsResourceResponse.$_createMessage);
   static NextcloudHlsResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -690,7 +726,7 @@ class GetNextcloudSubtitleRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetNextcloudSubtitleRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (subtitleIndex != null) result.subtitleIndex = subtitleIndex;
@@ -705,16 +741,16 @@ class GetNextcloudSubtitleRequest extends $pb.GeneratedMessage {
 
   factory GetNextcloudSubtitleRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetNextcloudSubtitleRequest()..mergeFromBuffer(data, registry);
   factory GetNextcloudSubtitleRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetNextcloudSubtitleRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetNextcloudSubtitleRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.nextcloud'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetNextcloudSubtitleRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'subtitleIndex',
@@ -738,13 +774,19 @@ class GetNextcloudSubtitleRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetNextcloudSubtitleRequest() / GetNextcloudSubtitleRequest.new instead')
   static GetNextcloudSubtitleRequest create() =>
       GetNextcloudSubtitleRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetNextcloudSubtitleRequest._();
   @$core.override
-  GetNextcloudSubtitleRequest createEmptyInstance() => create();
+  GetNextcloudSubtitleRequest createEmptyInstance() =>
+      GetNextcloudSubtitleRequest._();
   @$core.pragma('dart2js:noInline')
   static GetNextcloudSubtitleRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetNextcloudSubtitleRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetNextcloudSubtitleRequest>(
+          GetNextcloudSubtitleRequest.$_createMessage);
   static GetNextcloudSubtitleRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -815,7 +857,7 @@ class NextcloudSubtitleResponse extends $pb.GeneratedMessage {
   factory NextcloudSubtitleResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = NextcloudSubtitleResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -824,18 +866,18 @@ class NextcloudSubtitleResponse extends $pb.GeneratedMessage {
 
   factory NextcloudSubtitleResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      NextcloudSubtitleResponse()..mergeFromBuffer(data, registry);
   factory NextcloudSubtitleResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      NextcloudSubtitleResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'NextcloudSubtitleResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.nextcloud'),
-      createEmptyInstance: create)
+      createEmptyInstance: NextcloudSubtitleResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -850,12 +892,18 @@ class NextcloudSubtitleResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use NextcloudSubtitleResponse() / NextcloudSubtitleResponse.new instead')
   static NextcloudSubtitleResponse create() => NextcloudSubtitleResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      NextcloudSubtitleResponse._();
   @$core.override
-  NextcloudSubtitleResponse createEmptyInstance() => create();
+  NextcloudSubtitleResponse createEmptyInstance() =>
+      NextcloudSubtitleResponse._();
   @$core.pragma('dart2js:noInline')
   static NextcloudSubtitleResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<NextcloudSubtitleResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<NextcloudSubtitleResponse>(
+          NextcloudSubtitleResponse.$_createMessage);
   static NextcloudSubtitleResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

@@ -5,11 +5,11 @@ inputs:
   flutter-version:
     description: Flutter SDK version.
     required: false
-    default: "3.47.9"
+    default: "3.50.3"
   flutter-revision:
     description: Immutable Flutter framework revision for source installations.
     required: false
-    default: "c197ca5199e9ee5661e865596c9c07294dfab51c"
+    default: "493b58a7f990b9f69491a0116208c713946ece77"
   flutter-architecture:
     description: Flutter SDK host architecture.
     required: false
@@ -17,7 +17,7 @@ inputs:
   rust-version:
     description: Rust toolchain version used by the OPAQUE native asset.
     required: false
-    default: "1.99.1"
+    default: "1.100.1"
   rust-targets:
     description: Optional comma-separated Rust compilation targets.
     required: false
@@ -77,7 +77,7 @@ runs:
         "$FLUTTER_ROOT/bin/flutter" --version
 
     - name: Set up Rust
-      uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # stable
+      uses: dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1 # stable
       with:
         toolchain: ${{ inputs.rust-version }}
         targets: ${{ inputs.rust-targets }}

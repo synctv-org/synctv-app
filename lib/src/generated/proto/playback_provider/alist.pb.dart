@@ -35,7 +35,7 @@ class GetAlistFileStreamRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetAlistFileStreamRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (urlIndex != null) result.urlIndex = urlIndex;
@@ -52,16 +52,16 @@ class GetAlistFileStreamRequest extends $pb.GeneratedMessage {
 
   factory GetAlistFileStreamRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetAlistFileStreamRequest()..mergeFromBuffer(data, registry);
   factory GetAlistFileStreamRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetAlistFileStreamRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetAlistFileStreamRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.alist'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetAlistFileStreamRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'urlIndex', fieldType: $pb.PbFieldType.OU3)
@@ -85,12 +85,18 @@ class GetAlistFileStreamRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetAlistFileStreamRequest() / GetAlistFileStreamRequest.new instead')
   static GetAlistFileStreamRequest create() => GetAlistFileStreamRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetAlistFileStreamRequest._();
   @$core.override
-  GetAlistFileStreamRequest createEmptyInstance() => create();
+  GetAlistFileStreamRequest createEmptyInstance() =>
+      GetAlistFileStreamRequest._();
   @$core.pragma('dart2js:noInline')
   static GetAlistFileStreamRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetAlistFileStreamRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetAlistFileStreamRequest>(
+          GetAlistFileStreamRequest.$_createMessage);
   static GetAlistFileStreamRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -179,7 +185,7 @@ class AlistFileStreamResponse extends $pb.GeneratedMessage {
   factory AlistFileStreamResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = AlistFileStreamResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -188,18 +194,18 @@ class AlistFileStreamResponse extends $pb.GeneratedMessage {
 
   factory AlistFileStreamResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AlistFileStreamResponse()..mergeFromBuffer(data, registry);
   factory AlistFileStreamResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AlistFileStreamResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'AlistFileStreamResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.alist'),
-      createEmptyInstance: create)
+      createEmptyInstance: AlistFileStreamResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -214,12 +220,16 @@ class AlistFileStreamResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use AlistFileStreamResponse() / AlistFileStreamResponse.new instead')
   static AlistFileStreamResponse create() => AlistFileStreamResponse._();
+  static $pb.GeneratedMessage $_createMessage() => AlistFileStreamResponse._();
   @$core.override
-  AlistFileStreamResponse createEmptyInstance() => create();
+  AlistFileStreamResponse createEmptyInstance() => AlistFileStreamResponse._();
   @$core.pragma('dart2js:noInline')
   static AlistFileStreamResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<AlistFileStreamResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<AlistFileStreamResponse>(
+          AlistFileStreamResponse.$_createMessage);
   static AlistFileStreamResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -244,7 +254,7 @@ class GetAlistTranscodedHlsManifestRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetAlistTranscodedHlsManifestRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (urlIndex != null) result.urlIndex = urlIndex;
@@ -260,16 +270,16 @@ class GetAlistTranscodedHlsManifestRequest extends $pb.GeneratedMessage {
   factory GetAlistTranscodedHlsManifestRequest.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetAlistTranscodedHlsManifestRequest()..mergeFromBuffer(data, registry);
   factory GetAlistTranscodedHlsManifestRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetAlistTranscodedHlsManifestRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetAlistTranscodedHlsManifestRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.alist'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetAlistTranscodedHlsManifestRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'urlIndex', fieldType: $pb.PbFieldType.OU3)
@@ -292,14 +302,20 @@ class GetAlistTranscodedHlsManifestRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetAlistTranscodedHlsManifestRequest() / GetAlistTranscodedHlsManifestRequest.new instead')
   static GetAlistTranscodedHlsManifestRequest create() =>
       GetAlistTranscodedHlsManifestRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetAlistTranscodedHlsManifestRequest._();
   @$core.override
-  GetAlistTranscodedHlsManifestRequest createEmptyInstance() => create();
+  GetAlistTranscodedHlsManifestRequest createEmptyInstance() =>
+      GetAlistTranscodedHlsManifestRequest._();
   @$core.pragma('dart2js:noInline')
   static GetAlistTranscodedHlsManifestRequest getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          GetAlistTranscodedHlsManifestRequest>(create);
+              GetAlistTranscodedHlsManifestRequest>(
+          GetAlistTranscodedHlsManifestRequest.$_createMessage);
   static GetAlistTranscodedHlsManifestRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -370,7 +386,7 @@ class AlistTranscodedHlsManifestResponse extends $pb.GeneratedMessage {
   factory AlistTranscodedHlsManifestResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = AlistTranscodedHlsManifestResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -380,18 +396,18 @@ class AlistTranscodedHlsManifestResponse extends $pb.GeneratedMessage {
   factory AlistTranscodedHlsManifestResponse.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AlistTranscodedHlsManifestResponse()..mergeFromBuffer(data, registry);
   factory AlistTranscodedHlsManifestResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AlistTranscodedHlsManifestResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'AlistTranscodedHlsManifestResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.alist'),
-      createEmptyInstance: create)
+      createEmptyInstance: AlistTranscodedHlsManifestResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -407,14 +423,19 @@ class AlistTranscodedHlsManifestResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use AlistTranscodedHlsManifestResponse() / AlistTranscodedHlsManifestResponse.new instead')
   static AlistTranscodedHlsManifestResponse create() =>
       AlistTranscodedHlsManifestResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      AlistTranscodedHlsManifestResponse._();
   @$core.override
-  AlistTranscodedHlsManifestResponse createEmptyInstance() => create();
+  AlistTranscodedHlsManifestResponse createEmptyInstance() =>
+      AlistTranscodedHlsManifestResponse._();
   @$core.pragma('dart2js:noInline')
   static AlistTranscodedHlsManifestResponse getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<AlistTranscodedHlsManifestResponse>(
-          create);
+          AlistTranscodedHlsManifestResponse.$_createMessage);
   static AlistTranscodedHlsManifestResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -443,7 +464,7 @@ class GetAlistTranscodedHlsResourceRequest extends $pb.GeneratedMessage {
     $core.int? mediaIndex,
     AlistHlsResourceKind? resourceKind,
   }) {
-    final result = create();
+    final result = GetAlistTranscodedHlsResourceRequest._();
     if (version != null) result.version = version;
     if (targetUrl != null) result.targetUrl = targetUrl;
     if (sig != null) result.sig = sig;
@@ -463,16 +484,16 @@ class GetAlistTranscodedHlsResourceRequest extends $pb.GeneratedMessage {
   factory GetAlistTranscodedHlsResourceRequest.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetAlistTranscodedHlsResourceRequest()..mergeFromBuffer(data, registry);
   factory GetAlistTranscodedHlsResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetAlistTranscodedHlsResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetAlistTranscodedHlsResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.alist'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetAlistTranscodedHlsResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'targetUrl')
     ..aOS(3, _omitFieldNames ? '' : 'sig')
@@ -501,14 +522,20 @@ class GetAlistTranscodedHlsResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetAlistTranscodedHlsResourceRequest() / GetAlistTranscodedHlsResourceRequest.new instead')
   static GetAlistTranscodedHlsResourceRequest create() =>
       GetAlistTranscodedHlsResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetAlistTranscodedHlsResourceRequest._();
   @$core.override
-  GetAlistTranscodedHlsResourceRequest createEmptyInstance() => create();
+  GetAlistTranscodedHlsResourceRequest createEmptyInstance() =>
+      GetAlistTranscodedHlsResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetAlistTranscodedHlsResourceRequest getDefault() =>
       _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<
-          GetAlistTranscodedHlsResourceRequest>(create);
+              GetAlistTranscodedHlsResourceRequest>(
+          GetAlistTranscodedHlsResourceRequest.$_createMessage);
   static GetAlistTranscodedHlsResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -615,7 +642,7 @@ class AlistTranscodedHlsResourceResponse extends $pb.GeneratedMessage {
   factory AlistTranscodedHlsResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = AlistTranscodedHlsResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -625,18 +652,18 @@ class AlistTranscodedHlsResourceResponse extends $pb.GeneratedMessage {
   factory AlistTranscodedHlsResourceResponse.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AlistTranscodedHlsResourceResponse()..mergeFromBuffer(data, registry);
   factory AlistTranscodedHlsResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AlistTranscodedHlsResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'AlistTranscodedHlsResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.alist'),
-      createEmptyInstance: create)
+      createEmptyInstance: AlistTranscodedHlsResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -652,14 +679,19 @@ class AlistTranscodedHlsResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use AlistTranscodedHlsResourceResponse() / AlistTranscodedHlsResourceResponse.new instead')
   static AlistTranscodedHlsResourceResponse create() =>
       AlistTranscodedHlsResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      AlistTranscodedHlsResourceResponse._();
   @$core.override
-  AlistTranscodedHlsResourceResponse createEmptyInstance() => create();
+  AlistTranscodedHlsResourceResponse createEmptyInstance() =>
+      AlistTranscodedHlsResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static AlistTranscodedHlsResourceResponse getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<AlistTranscodedHlsResourceResponse>(
-          create);
+          AlistTranscodedHlsResourceResponse.$_createMessage);
   static AlistTranscodedHlsResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -684,7 +716,7 @@ class GetAlistSubtitleRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetAlistSubtitleRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (subtitleIndex != null) result.subtitleIndex = subtitleIndex;
@@ -699,16 +731,16 @@ class GetAlistSubtitleRequest extends $pb.GeneratedMessage {
 
   factory GetAlistSubtitleRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetAlistSubtitleRequest()..mergeFromBuffer(data, registry);
   factory GetAlistSubtitleRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetAlistSubtitleRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetAlistSubtitleRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.alist'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetAlistSubtitleRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'subtitleIndex',
@@ -731,12 +763,16 @@ class GetAlistSubtitleRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetAlistSubtitleRequest() / GetAlistSubtitleRequest.new instead')
   static GetAlistSubtitleRequest create() => GetAlistSubtitleRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetAlistSubtitleRequest._();
   @$core.override
-  GetAlistSubtitleRequest createEmptyInstance() => create();
+  GetAlistSubtitleRequest createEmptyInstance() => GetAlistSubtitleRequest._();
   @$core.pragma('dart2js:noInline')
   static GetAlistSubtitleRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetAlistSubtitleRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetAlistSubtitleRequest>(
+          GetAlistSubtitleRequest.$_createMessage);
   static GetAlistSubtitleRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -807,7 +843,7 @@ class AlistSubtitleResponse extends $pb.GeneratedMessage {
   factory AlistSubtitleResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = AlistSubtitleResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -816,18 +852,18 @@ class AlistSubtitleResponse extends $pb.GeneratedMessage {
 
   factory AlistSubtitleResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AlistSubtitleResponse()..mergeFromBuffer(data, registry);
   factory AlistSubtitleResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AlistSubtitleResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'AlistSubtitleResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.alist'),
-      createEmptyInstance: create)
+      createEmptyInstance: AlistSubtitleResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -842,12 +878,16 @@ class AlistSubtitleResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use AlistSubtitleResponse() / AlistSubtitleResponse.new instead')
   static AlistSubtitleResponse create() => AlistSubtitleResponse._();
+  static $pb.GeneratedMessage $_createMessage() => AlistSubtitleResponse._();
   @$core.override
-  AlistSubtitleResponse createEmptyInstance() => create();
+  AlistSubtitleResponse createEmptyInstance() => AlistSubtitleResponse._();
   @$core.pragma('dart2js:noInline')
   static AlistSubtitleResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<AlistSubtitleResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<AlistSubtitleResponse>(
+          AlistSubtitleResponse.$_createMessage);
   static AlistSubtitleResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -870,7 +910,7 @@ class GetAlistThumbnailRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetAlistThumbnailRequest._();
     if (version != null) result.version = version;
     if (sig != null) result.sig = sig;
     if (uid != null) result.uid = uid;
@@ -883,16 +923,16 @@ class GetAlistThumbnailRequest extends $pb.GeneratedMessage {
 
   factory GetAlistThumbnailRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetAlistThumbnailRequest()..mergeFromBuffer(data, registry);
   factory GetAlistThumbnailRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetAlistThumbnailRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetAlistThumbnailRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.alist'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetAlistThumbnailRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'sig')
     ..aOS(3, _omitFieldNames ? '' : 'uid')
@@ -912,12 +952,17 @@ class GetAlistThumbnailRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetAlistThumbnailRequest() / GetAlistThumbnailRequest.new instead')
   static GetAlistThumbnailRequest create() => GetAlistThumbnailRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetAlistThumbnailRequest._();
   @$core.override
-  GetAlistThumbnailRequest createEmptyInstance() => create();
+  GetAlistThumbnailRequest createEmptyInstance() =>
+      GetAlistThumbnailRequest._();
   @$core.pragma('dart2js:noInline')
   static GetAlistThumbnailRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetAlistThumbnailRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetAlistThumbnailRequest>(
+          GetAlistThumbnailRequest.$_createMessage);
   static GetAlistThumbnailRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -970,7 +1015,7 @@ class AlistThumbnailResponse extends $pb.GeneratedMessage {
   factory AlistThumbnailResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = AlistThumbnailResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -979,18 +1024,18 @@ class AlistThumbnailResponse extends $pb.GeneratedMessage {
 
   factory AlistThumbnailResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AlistThumbnailResponse()..mergeFromBuffer(data, registry);
   factory AlistThumbnailResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AlistThumbnailResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'AlistThumbnailResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.alist'),
-      createEmptyInstance: create)
+      createEmptyInstance: AlistThumbnailResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1005,12 +1050,16 @@ class AlistThumbnailResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use AlistThumbnailResponse() / AlistThumbnailResponse.new instead')
   static AlistThumbnailResponse create() => AlistThumbnailResponse._();
+  static $pb.GeneratedMessage $_createMessage() => AlistThumbnailResponse._();
   @$core.override
-  AlistThumbnailResponse createEmptyInstance() => create();
+  AlistThumbnailResponse createEmptyInstance() => AlistThumbnailResponse._();
   @$core.pragma('dart2js:noInline')
   static AlistThumbnailResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<AlistThumbnailResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<AlistThumbnailResponse>(
+          AlistThumbnailResponse.$_createMessage);
   static AlistThumbnailResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

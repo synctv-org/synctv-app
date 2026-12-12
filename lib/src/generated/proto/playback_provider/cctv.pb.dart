@@ -32,7 +32,7 @@ class GetCctvResourceRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetCctvResourceRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -49,16 +49,16 @@ class GetCctvResourceRequest extends $pb.GeneratedMessage {
 
   factory GetCctvResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetCctvResourceRequest()..mergeFromBuffer(data, registry);
   factory GetCctvResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetCctvResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetCctvResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.cctv'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetCctvResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -82,12 +82,16 @@ class GetCctvResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetCctvResourceRequest() / GetCctvResourceRequest.new instead')
   static GetCctvResourceRequest create() => GetCctvResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetCctvResourceRequest._();
   @$core.override
-  GetCctvResourceRequest createEmptyInstance() => create();
+  GetCctvResourceRequest createEmptyInstance() => GetCctvResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetCctvResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetCctvResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetCctvResourceRequest>(
+          GetCctvResourceRequest.$_createMessage);
   static GetCctvResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -176,7 +180,7 @@ class CctvResourceResponse extends $pb.GeneratedMessage {
   factory CctvResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = CctvResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -185,18 +189,18 @@ class CctvResourceResponse extends $pb.GeneratedMessage {
 
   factory CctvResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      CctvResourceResponse()..mergeFromBuffer(data, registry);
   factory CctvResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      CctvResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'CctvResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.cctv'),
-      createEmptyInstance: create)
+      createEmptyInstance: CctvResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -210,12 +214,16 @@ class CctvResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use CctvResourceResponse() / CctvResourceResponse.new instead')
   static CctvResourceResponse create() => CctvResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() => CctvResourceResponse._();
   @$core.override
-  CctvResourceResponse createEmptyInstance() => create();
+  CctvResourceResponse createEmptyInstance() => CctvResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static CctvResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<CctvResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<CctvResourceResponse>(
+          CctvResourceResponse.$_createMessage);
   static CctvResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -241,7 +249,7 @@ class GetCctvSegmentRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetCctvSegmentRequest._();
     if (version != null) result.version = version;
     if (targetUrl != null) result.targetUrl = targetUrl;
     if (sig != null) result.sig = sig;
@@ -257,16 +265,16 @@ class GetCctvSegmentRequest extends $pb.GeneratedMessage {
 
   factory GetCctvSegmentRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetCctvSegmentRequest()..mergeFromBuffer(data, registry);
   factory GetCctvSegmentRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetCctvSegmentRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetCctvSegmentRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.cctv'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetCctvSegmentRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'targetUrl')
     ..aOS(3, _omitFieldNames ? '' : 'sig')
@@ -289,12 +297,16 @@ class GetCctvSegmentRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetCctvSegmentRequest() / GetCctvSegmentRequest.new instead')
   static GetCctvSegmentRequest create() => GetCctvSegmentRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetCctvSegmentRequest._();
   @$core.override
-  GetCctvSegmentRequest createEmptyInstance() => create();
+  GetCctvSegmentRequest createEmptyInstance() => GetCctvSegmentRequest._();
   @$core.pragma('dart2js:noInline')
   static GetCctvSegmentRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetCctvSegmentRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetCctvSegmentRequest>(
+          GetCctvSegmentRequest.$_createMessage);
   static GetCctvSegmentRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -374,7 +386,7 @@ class CctvSegmentResponse extends $pb.GeneratedMessage {
   factory CctvSegmentResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = CctvSegmentResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -383,18 +395,18 @@ class CctvSegmentResponse extends $pb.GeneratedMessage {
 
   factory CctvSegmentResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      CctvSegmentResponse()..mergeFromBuffer(data, registry);
   factory CctvSegmentResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      CctvSegmentResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'CctvSegmentResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.cctv'),
-      createEmptyInstance: create)
+      createEmptyInstance: CctvSegmentResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -408,12 +420,16 @@ class CctvSegmentResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core
+      .Deprecated('Use CctvSegmentResponse() / CctvSegmentResponse.new instead')
   static CctvSegmentResponse create() => CctvSegmentResponse._();
+  static $pb.GeneratedMessage $_createMessage() => CctvSegmentResponse._();
   @$core.override
-  CctvSegmentResponse createEmptyInstance() => create();
+  CctvSegmentResponse createEmptyInstance() => CctvSegmentResponse._();
   @$core.pragma('dart2js:noInline')
   static CctvSegmentResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<CctvSegmentResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<CctvSegmentResponse>(
+          CctvSegmentResponse.$_createMessage);
   static CctvSegmentResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

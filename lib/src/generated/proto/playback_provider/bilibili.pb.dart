@@ -28,7 +28,7 @@ class BilibiliDynamicLiveDanmakuTarget extends $pb.GeneratedMessage {
     $core.String? playlistId,
     $fixnum.Int64? liveRoomId,
   }) {
-    final result = create();
+    final result = BilibiliDynamicLiveDanmakuTarget._();
     if (playlistId != null) result.playlistId = playlistId;
     if (liveRoomId != null) result.liveRoomId = liveRoomId;
     return result;
@@ -39,16 +39,16 @@ class BilibiliDynamicLiveDanmakuTarget extends $pb.GeneratedMessage {
   factory BilibiliDynamicLiveDanmakuTarget.fromBuffer(
           $core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliDynamicLiveDanmakuTarget()..mergeFromBuffer(data, registry);
   factory BilibiliDynamicLiveDanmakuTarget.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliDynamicLiveDanmakuTarget()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliDynamicLiveDanmakuTarget',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliDynamicLiveDanmakuTarget.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'playlistId')
     ..a<$fixnum.Int64>(
         2, _omitFieldNames ? '' : 'liveRoomId', $pb.PbFieldType.OU6,
@@ -68,14 +68,19 @@ class BilibiliDynamicLiveDanmakuTarget extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliDynamicLiveDanmakuTarget() / BilibiliDynamicLiveDanmakuTarget.new instead')
   static BilibiliDynamicLiveDanmakuTarget create() =>
       BilibiliDynamicLiveDanmakuTarget._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliDynamicLiveDanmakuTarget._();
   @$core.override
-  BilibiliDynamicLiveDanmakuTarget createEmptyInstance() => create();
+  BilibiliDynamicLiveDanmakuTarget createEmptyInstance() =>
+      BilibiliDynamicLiveDanmakuTarget._();
   @$core.pragma('dart2js:noInline')
   static BilibiliDynamicLiveDanmakuTarget getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<BilibiliDynamicLiveDanmakuTarget>(
-          create);
+          BilibiliDynamicLiveDanmakuTarget.$_createMessage);
   static BilibiliDynamicLiveDanmakuTarget? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -104,7 +109,7 @@ class WatchBilibiliLiveDanmakuRequest extends $pb.GeneratedMessage {
     $core.String? mediaId,
     BilibiliDynamicLiveDanmakuTarget? dynamic,
   }) {
-    final result = create();
+    final result = WatchBilibiliLiveDanmakuRequest._();
     if (mediaId != null) result.mediaId = mediaId;
     if (dynamic != null) result.dynamic = dynamic;
     return result;
@@ -114,10 +119,10 @@ class WatchBilibiliLiveDanmakuRequest extends $pb.GeneratedMessage {
 
   factory WatchBilibiliLiveDanmakuRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      WatchBilibiliLiveDanmakuRequest()..mergeFromBuffer(data, registry);
   factory WatchBilibiliLiveDanmakuRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      WatchBilibiliLiveDanmakuRequest()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, WatchBilibiliLiveDanmakuRequest_Target>
       _WatchBilibiliLiveDanmakuRequest_TargetByTag = {
@@ -129,11 +134,11 @@ class WatchBilibiliLiveDanmakuRequest extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'WatchBilibiliLiveDanmakuRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: WatchBilibiliLiveDanmakuRequest.$_createMessage)
     ..oo(0, [1, 2])
     ..aOS(1, _omitFieldNames ? '' : 'mediaId')
     ..aOM<BilibiliDynamicLiveDanmakuTarget>(2, _omitFieldNames ? '' : 'dynamic',
-        subBuilder: BilibiliDynamicLiveDanmakuTarget.create)
+        subBuilder: BilibiliDynamicLiveDanmakuTarget.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -149,14 +154,19 @@ class WatchBilibiliLiveDanmakuRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use WatchBilibiliLiveDanmakuRequest() / WatchBilibiliLiveDanmakuRequest.new instead')
   static WatchBilibiliLiveDanmakuRequest create() =>
       WatchBilibiliLiveDanmakuRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      WatchBilibiliLiveDanmakuRequest._();
   @$core.override
-  WatchBilibiliLiveDanmakuRequest createEmptyInstance() => create();
+  WatchBilibiliLiveDanmakuRequest createEmptyInstance() =>
+      WatchBilibiliLiveDanmakuRequest._();
   @$core.pragma('dart2js:noInline')
   static WatchBilibiliLiveDanmakuRequest getDefault() => _defaultInstance ??=
       $pb.GeneratedMessage.$_defaultFor<WatchBilibiliLiveDanmakuRequest>(
-          create);
+          WatchBilibiliLiveDanmakuRequest.$_createMessage);
   static WatchBilibiliLiveDanmakuRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -200,7 +210,7 @@ class BilibiliLiveDanmakuEvent extends $pb.GeneratedMessage {
     $core.int? onlineCount,
     BilibiliLiveDanmakuEventType? type,
   }) {
-    final result = create();
+    final result = BilibiliLiveDanmakuEvent._();
     if (format != null) result.format = format;
     if (eventType != null) result.eventType = eventType;
     if (user != null) result.user = user;
@@ -217,16 +227,16 @@ class BilibiliLiveDanmakuEvent extends $pb.GeneratedMessage {
 
   factory BilibiliLiveDanmakuEvent.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliLiveDanmakuEvent()..mergeFromBuffer(data, registry);
   factory BilibiliLiveDanmakuEvent.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliLiveDanmakuEvent()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliLiveDanmakuEvent',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliLiveDanmakuEvent.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'format')
     ..aOS(2, _omitFieldNames ? '' : 'eventType')
     ..aOS(3, _omitFieldNames ? '' : 'user')
@@ -254,12 +264,17 @@ class BilibiliLiveDanmakuEvent extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliLiveDanmakuEvent() / BilibiliLiveDanmakuEvent.new instead')
   static BilibiliLiveDanmakuEvent create() => BilibiliLiveDanmakuEvent._();
+  static $pb.GeneratedMessage $_createMessage() => BilibiliLiveDanmakuEvent._();
   @$core.override
-  BilibiliLiveDanmakuEvent createEmptyInstance() => create();
+  BilibiliLiveDanmakuEvent createEmptyInstance() =>
+      BilibiliLiveDanmakuEvent._();
   @$core.pragma('dart2js:noInline')
   static BilibiliLiveDanmakuEvent getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BilibiliLiveDanmakuEvent>(create);
+      $pb.GeneratedMessage.$_defaultFor<BilibiliLiveDanmakuEvent>(
+          BilibiliLiveDanmakuEvent.$_createMessage);
   static BilibiliLiveDanmakuEvent? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -356,7 +371,7 @@ class GetBilibiliMediaStreamRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetBilibiliMediaStreamRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (urlIndex != null) result.urlIndex = urlIndex;
@@ -373,16 +388,16 @@ class GetBilibiliMediaStreamRequest extends $pb.GeneratedMessage {
 
   factory GetBilibiliMediaStreamRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetBilibiliMediaStreamRequest()..mergeFromBuffer(data, registry);
   factory GetBilibiliMediaStreamRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetBilibiliMediaStreamRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetBilibiliMediaStreamRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetBilibiliMediaStreamRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'urlIndex', fieldType: $pb.PbFieldType.OU3)
@@ -407,13 +422,19 @@ class GetBilibiliMediaStreamRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetBilibiliMediaStreamRequest() / GetBilibiliMediaStreamRequest.new instead')
   static GetBilibiliMediaStreamRequest create() =>
       GetBilibiliMediaStreamRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetBilibiliMediaStreamRequest._();
   @$core.override
-  GetBilibiliMediaStreamRequest createEmptyInstance() => create();
+  GetBilibiliMediaStreamRequest createEmptyInstance() =>
+      GetBilibiliMediaStreamRequest._();
   @$core.pragma('dart2js:noInline')
   static GetBilibiliMediaStreamRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetBilibiliMediaStreamRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetBilibiliMediaStreamRequest>(
+          GetBilibiliMediaStreamRequest.$_createMessage);
   static GetBilibiliMediaStreamRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -502,7 +523,7 @@ class BilibiliMediaStreamResponse extends $pb.GeneratedMessage {
   factory BilibiliMediaStreamResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = BilibiliMediaStreamResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -511,18 +532,18 @@ class BilibiliMediaStreamResponse extends $pb.GeneratedMessage {
 
   factory BilibiliMediaStreamResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliMediaStreamResponse()..mergeFromBuffer(data, registry);
   factory BilibiliMediaStreamResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliMediaStreamResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliMediaStreamResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliMediaStreamResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -538,13 +559,19 @@ class BilibiliMediaStreamResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliMediaStreamResponse() / BilibiliMediaStreamResponse.new instead')
   static BilibiliMediaStreamResponse create() =>
       BilibiliMediaStreamResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliMediaStreamResponse._();
   @$core.override
-  BilibiliMediaStreamResponse createEmptyInstance() => create();
+  BilibiliMediaStreamResponse createEmptyInstance() =>
+      BilibiliMediaStreamResponse._();
   @$core.pragma('dart2js:noInline')
   static BilibiliMediaStreamResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BilibiliMediaStreamResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<BilibiliMediaStreamResponse>(
+          BilibiliMediaStreamResponse.$_createMessage);
   static BilibiliMediaStreamResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -569,7 +596,7 @@ class GetBilibiliHlsManifestRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetBilibiliHlsManifestRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (urlIndex != null) result.urlIndex = urlIndex;
@@ -584,16 +611,16 @@ class GetBilibiliHlsManifestRequest extends $pb.GeneratedMessage {
 
   factory GetBilibiliHlsManifestRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetBilibiliHlsManifestRequest()..mergeFromBuffer(data, registry);
   factory GetBilibiliHlsManifestRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetBilibiliHlsManifestRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetBilibiliHlsManifestRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetBilibiliHlsManifestRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'urlIndex', fieldType: $pb.PbFieldType.OU3)
@@ -616,13 +643,19 @@ class GetBilibiliHlsManifestRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetBilibiliHlsManifestRequest() / GetBilibiliHlsManifestRequest.new instead')
   static GetBilibiliHlsManifestRequest create() =>
       GetBilibiliHlsManifestRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetBilibiliHlsManifestRequest._();
   @$core.override
-  GetBilibiliHlsManifestRequest createEmptyInstance() => create();
+  GetBilibiliHlsManifestRequest createEmptyInstance() =>
+      GetBilibiliHlsManifestRequest._();
   @$core.pragma('dart2js:noInline')
   static GetBilibiliHlsManifestRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetBilibiliHlsManifestRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetBilibiliHlsManifestRequest>(
+          GetBilibiliHlsManifestRequest.$_createMessage);
   static GetBilibiliHlsManifestRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -693,7 +726,7 @@ class BilibiliHlsManifestResponse extends $pb.GeneratedMessage {
   factory BilibiliHlsManifestResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = BilibiliHlsManifestResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -702,18 +735,18 @@ class BilibiliHlsManifestResponse extends $pb.GeneratedMessage {
 
   factory BilibiliHlsManifestResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliHlsManifestResponse()..mergeFromBuffer(data, registry);
   factory BilibiliHlsManifestResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliHlsManifestResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliHlsManifestResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliHlsManifestResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -729,13 +762,19 @@ class BilibiliHlsManifestResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliHlsManifestResponse() / BilibiliHlsManifestResponse.new instead')
   static BilibiliHlsManifestResponse create() =>
       BilibiliHlsManifestResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliHlsManifestResponse._();
   @$core.override
-  BilibiliHlsManifestResponse createEmptyInstance() => create();
+  BilibiliHlsManifestResponse createEmptyInstance() =>
+      BilibiliHlsManifestResponse._();
   @$core.pragma('dart2js:noInline')
   static BilibiliHlsManifestResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BilibiliHlsManifestResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<BilibiliHlsManifestResponse>(
+          BilibiliHlsManifestResponse.$_createMessage);
   static BilibiliHlsManifestResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -764,7 +803,7 @@ class GetBilibiliHlsResourceRequest extends $pb.GeneratedMessage {
     $core.int? mediaIndex,
     BilibiliHlsResourceKind? resourceKind,
   }) {
-    final result = create();
+    final result = GetBilibiliHlsResourceRequest._();
     if (version != null) result.version = version;
     if (targetUrl != null) result.targetUrl = targetUrl;
     if (sig != null) result.sig = sig;
@@ -783,16 +822,16 @@ class GetBilibiliHlsResourceRequest extends $pb.GeneratedMessage {
 
   factory GetBilibiliHlsResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetBilibiliHlsResourceRequest()..mergeFromBuffer(data, registry);
   factory GetBilibiliHlsResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetBilibiliHlsResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetBilibiliHlsResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetBilibiliHlsResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'targetUrl')
     ..aOS(3, _omitFieldNames ? '' : 'sig')
@@ -821,13 +860,19 @@ class GetBilibiliHlsResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetBilibiliHlsResourceRequest() / GetBilibiliHlsResourceRequest.new instead')
   static GetBilibiliHlsResourceRequest create() =>
       GetBilibiliHlsResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetBilibiliHlsResourceRequest._();
   @$core.override
-  GetBilibiliHlsResourceRequest createEmptyInstance() => create();
+  GetBilibiliHlsResourceRequest createEmptyInstance() =>
+      GetBilibiliHlsResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetBilibiliHlsResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetBilibiliHlsResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetBilibiliHlsResourceRequest>(
+          GetBilibiliHlsResourceRequest.$_createMessage);
   static GetBilibiliHlsResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -934,7 +979,7 @@ class BilibiliHlsResourceResponse extends $pb.GeneratedMessage {
   factory BilibiliHlsResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = BilibiliHlsResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -943,18 +988,18 @@ class BilibiliHlsResourceResponse extends $pb.GeneratedMessage {
 
   factory BilibiliHlsResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliHlsResourceResponse()..mergeFromBuffer(data, registry);
   factory BilibiliHlsResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliHlsResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliHlsResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliHlsResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -970,13 +1015,19 @@ class BilibiliHlsResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliHlsResourceResponse() / BilibiliHlsResourceResponse.new instead')
   static BilibiliHlsResourceResponse create() =>
       BilibiliHlsResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliHlsResourceResponse._();
   @$core.override
-  BilibiliHlsResourceResponse createEmptyInstance() => create();
+  BilibiliHlsResourceResponse createEmptyInstance() =>
+      BilibiliHlsResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static BilibiliHlsResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BilibiliHlsResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<BilibiliHlsResourceResponse>(
+          BilibiliHlsResourceResponse.$_createMessage);
   static BilibiliHlsResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1001,7 +1052,7 @@ class GetBilibiliDashManifestRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetBilibiliDashManifestRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mode != null) result.mode = mode;
@@ -1016,16 +1067,16 @@ class GetBilibiliDashManifestRequest extends $pb.GeneratedMessage {
 
   factory GetBilibiliDashManifestRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetBilibiliDashManifestRequest()..mergeFromBuffer(data, registry);
   factory GetBilibiliDashManifestRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetBilibiliDashManifestRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetBilibiliDashManifestRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetBilibiliDashManifestRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aE<BilibiliDashManifestMode>(3, _omitFieldNames ? '' : 'mode',
@@ -1049,13 +1100,19 @@ class GetBilibiliDashManifestRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetBilibiliDashManifestRequest() / GetBilibiliDashManifestRequest.new instead')
   static GetBilibiliDashManifestRequest create() =>
       GetBilibiliDashManifestRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetBilibiliDashManifestRequest._();
   @$core.override
-  GetBilibiliDashManifestRequest createEmptyInstance() => create();
+  GetBilibiliDashManifestRequest createEmptyInstance() =>
+      GetBilibiliDashManifestRequest._();
   @$core.pragma('dart2js:noInline')
   static GetBilibiliDashManifestRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetBilibiliDashManifestRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetBilibiliDashManifestRequest>(
+          GetBilibiliDashManifestRequest.$_createMessage);
   static GetBilibiliDashManifestRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1126,7 +1183,7 @@ class BilibiliDashManifestResponse extends $pb.GeneratedMessage {
   factory BilibiliDashManifestResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = BilibiliDashManifestResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -1135,18 +1192,18 @@ class BilibiliDashManifestResponse extends $pb.GeneratedMessage {
 
   factory BilibiliDashManifestResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliDashManifestResponse()..mergeFromBuffer(data, registry);
   factory BilibiliDashManifestResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliDashManifestResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliDashManifestResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliDashManifestResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1162,13 +1219,19 @@ class BilibiliDashManifestResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliDashManifestResponse() / BilibiliDashManifestResponse.new instead')
   static BilibiliDashManifestResponse create() =>
       BilibiliDashManifestResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliDashManifestResponse._();
   @$core.override
-  BilibiliDashManifestResponse createEmptyInstance() => create();
+  BilibiliDashManifestResponse createEmptyInstance() =>
+      BilibiliDashManifestResponse._();
   @$core.pragma('dart2js:noInline')
   static BilibiliDashManifestResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BilibiliDashManifestResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<BilibiliDashManifestResponse>(
+          BilibiliDashManifestResponse.$_createMessage);
   static BilibiliDashManifestResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1198,7 +1261,7 @@ class GetBilibiliDashResourceRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetBilibiliDashResourceRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (scopeUrl != null) result.scopeUrl = scopeUrl;
@@ -1218,16 +1281,16 @@ class GetBilibiliDashResourceRequest extends $pb.GeneratedMessage {
 
   factory GetBilibiliDashResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetBilibiliDashResourceRequest()..mergeFromBuffer(data, registry);
   factory GetBilibiliDashResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetBilibiliDashResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetBilibiliDashResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetBilibiliDashResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aOS(3, _omitFieldNames ? '' : 'scopeUrl')
@@ -1256,13 +1319,19 @@ class GetBilibiliDashResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetBilibiliDashResourceRequest() / GetBilibiliDashResourceRequest.new instead')
   static GetBilibiliDashResourceRequest create() =>
       GetBilibiliDashResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetBilibiliDashResourceRequest._();
   @$core.override
-  GetBilibiliDashResourceRequest createEmptyInstance() => create();
+  GetBilibiliDashResourceRequest createEmptyInstance() =>
+      GetBilibiliDashResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetBilibiliDashResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetBilibiliDashResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetBilibiliDashResourceRequest>(
+          GetBilibiliDashResourceRequest.$_createMessage);
   static GetBilibiliDashResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1378,7 +1447,7 @@ class BilibiliDashResourceResponse extends $pb.GeneratedMessage {
   factory BilibiliDashResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = BilibiliDashResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -1387,18 +1456,18 @@ class BilibiliDashResourceResponse extends $pb.GeneratedMessage {
 
   factory BilibiliDashResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliDashResourceResponse()..mergeFromBuffer(data, registry);
   factory BilibiliDashResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliDashResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliDashResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliDashResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1414,13 +1483,19 @@ class BilibiliDashResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliDashResourceResponse() / BilibiliDashResourceResponse.new instead')
   static BilibiliDashResourceResponse create() =>
       BilibiliDashResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliDashResourceResponse._();
   @$core.override
-  BilibiliDashResourceResponse createEmptyInstance() => create();
+  BilibiliDashResourceResponse createEmptyInstance() =>
+      BilibiliDashResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static BilibiliDashResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BilibiliDashResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<BilibiliDashResourceResponse>(
+          BilibiliDashResourceResponse.$_createMessage);
   static BilibiliDashResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1445,7 +1520,7 @@ class GetBilibiliSubtitleRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetBilibiliSubtitleRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (subtitleIndex != null) result.subtitleIndex = subtitleIndex;
@@ -1460,16 +1535,16 @@ class GetBilibiliSubtitleRequest extends $pb.GeneratedMessage {
 
   factory GetBilibiliSubtitleRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetBilibiliSubtitleRequest()..mergeFromBuffer(data, registry);
   factory GetBilibiliSubtitleRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetBilibiliSubtitleRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetBilibiliSubtitleRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetBilibiliSubtitleRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'subtitleIndex',
@@ -1493,12 +1568,18 @@ class GetBilibiliSubtitleRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetBilibiliSubtitleRequest() / GetBilibiliSubtitleRequest.new instead')
   static GetBilibiliSubtitleRequest create() => GetBilibiliSubtitleRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetBilibiliSubtitleRequest._();
   @$core.override
-  GetBilibiliSubtitleRequest createEmptyInstance() => create();
+  GetBilibiliSubtitleRequest createEmptyInstance() =>
+      GetBilibiliSubtitleRequest._();
   @$core.pragma('dart2js:noInline')
   static GetBilibiliSubtitleRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetBilibiliSubtitleRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetBilibiliSubtitleRequest>(
+          GetBilibiliSubtitleRequest.$_createMessage);
   static GetBilibiliSubtitleRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1569,7 +1650,7 @@ class BilibiliSubtitleResponse extends $pb.GeneratedMessage {
   factory BilibiliSubtitleResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = BilibiliSubtitleResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -1578,18 +1659,18 @@ class BilibiliSubtitleResponse extends $pb.GeneratedMessage {
 
   factory BilibiliSubtitleResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliSubtitleResponse()..mergeFromBuffer(data, registry);
   factory BilibiliSubtitleResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliSubtitleResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliSubtitleResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliSubtitleResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1604,12 +1685,17 @@ class BilibiliSubtitleResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliSubtitleResponse() / BilibiliSubtitleResponse.new instead')
   static BilibiliSubtitleResponse create() => BilibiliSubtitleResponse._();
+  static $pb.GeneratedMessage $_createMessage() => BilibiliSubtitleResponse._();
   @$core.override
-  BilibiliSubtitleResponse createEmptyInstance() => create();
+  BilibiliSubtitleResponse createEmptyInstance() =>
+      BilibiliSubtitleResponse._();
   @$core.pragma('dart2js:noInline')
   static BilibiliSubtitleResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BilibiliSubtitleResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<BilibiliSubtitleResponse>(
+          BilibiliSubtitleResponse.$_createMessage);
   static BilibiliSubtitleResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1633,7 +1719,7 @@ class GetBilibiliDanmakuFileRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetBilibiliDanmakuFileRequest._();
     if (version != null) result.version = version;
     if (danmakuIndex != null) result.danmakuIndex = danmakuIndex;
     if (sig != null) result.sig = sig;
@@ -1647,16 +1733,16 @@ class GetBilibiliDanmakuFileRequest extends $pb.GeneratedMessage {
 
   factory GetBilibiliDanmakuFileRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetBilibiliDanmakuFileRequest()..mergeFromBuffer(data, registry);
   factory GetBilibiliDanmakuFileRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetBilibiliDanmakuFileRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetBilibiliDanmakuFileRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetBilibiliDanmakuFileRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aI(2, _omitFieldNames ? '' : 'danmakuIndex',
         fieldType: $pb.PbFieldType.OU3)
@@ -1679,13 +1765,19 @@ class GetBilibiliDanmakuFileRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetBilibiliDanmakuFileRequest() / GetBilibiliDanmakuFileRequest.new instead')
   static GetBilibiliDanmakuFileRequest create() =>
       GetBilibiliDanmakuFileRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetBilibiliDanmakuFileRequest._();
   @$core.override
-  GetBilibiliDanmakuFileRequest createEmptyInstance() => create();
+  GetBilibiliDanmakuFileRequest createEmptyInstance() =>
+      GetBilibiliDanmakuFileRequest._();
   @$core.pragma('dart2js:noInline')
   static GetBilibiliDanmakuFileRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetBilibiliDanmakuFileRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetBilibiliDanmakuFileRequest>(
+          GetBilibiliDanmakuFileRequest.$_createMessage);
   static GetBilibiliDanmakuFileRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1747,7 +1839,7 @@ class BilibiliDanmakuFileResponse extends $pb.GeneratedMessage {
   factory BilibiliDanmakuFileResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = BilibiliDanmakuFileResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -1756,18 +1848,18 @@ class BilibiliDanmakuFileResponse extends $pb.GeneratedMessage {
 
   factory BilibiliDanmakuFileResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BilibiliDanmakuFileResponse()..mergeFromBuffer(data, registry);
   factory BilibiliDanmakuFileResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BilibiliDanmakuFileResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BilibiliDanmakuFileResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.bilibili'),
-      createEmptyInstance: create)
+      createEmptyInstance: BilibiliDanmakuFileResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1783,13 +1875,19 @@ class BilibiliDanmakuFileResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use BilibiliDanmakuFileResponse() / BilibiliDanmakuFileResponse.new instead')
   static BilibiliDanmakuFileResponse create() =>
       BilibiliDanmakuFileResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      BilibiliDanmakuFileResponse._();
   @$core.override
-  BilibiliDanmakuFileResponse createEmptyInstance() => create();
+  BilibiliDanmakuFileResponse createEmptyInstance() =>
+      BilibiliDanmakuFileResponse._();
   @$core.pragma('dart2js:noInline')
   static BilibiliDanmakuFileResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BilibiliDanmakuFileResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<BilibiliDanmakuFileResponse>(
+          BilibiliDanmakuFileResponse.$_createMessage);
   static BilibiliDanmakuFileResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

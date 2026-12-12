@@ -32,7 +32,7 @@ class GetDouyuResourceRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetDouyuResourceRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -49,16 +49,16 @@ class GetDouyuResourceRequest extends $pb.GeneratedMessage {
 
   factory GetDouyuResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetDouyuResourceRequest()..mergeFromBuffer(data, registry);
   factory GetDouyuResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetDouyuResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetDouyuResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.douyu'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetDouyuResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -82,12 +82,16 @@ class GetDouyuResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetDouyuResourceRequest() / GetDouyuResourceRequest.new instead')
   static GetDouyuResourceRequest create() => GetDouyuResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetDouyuResourceRequest._();
   @$core.override
-  GetDouyuResourceRequest createEmptyInstance() => create();
+  GetDouyuResourceRequest createEmptyInstance() => GetDouyuResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetDouyuResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetDouyuResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetDouyuResourceRequest>(
+          GetDouyuResourceRequest.$_createMessage);
   static GetDouyuResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -176,7 +180,7 @@ class DouyuResourceResponse extends $pb.GeneratedMessage {
   factory DouyuResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = DouyuResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -185,18 +189,18 @@ class DouyuResourceResponse extends $pb.GeneratedMessage {
 
   factory DouyuResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      DouyuResourceResponse()..mergeFromBuffer(data, registry);
   factory DouyuResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      DouyuResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'DouyuResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.douyu'),
-      createEmptyInstance: create)
+      createEmptyInstance: DouyuResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -211,12 +215,16 @@ class DouyuResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use DouyuResourceResponse() / DouyuResourceResponse.new instead')
   static DouyuResourceResponse create() => DouyuResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() => DouyuResourceResponse._();
   @$core.override
-  DouyuResourceResponse createEmptyInstance() => create();
+  DouyuResourceResponse createEmptyInstance() => DouyuResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static DouyuResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<DouyuResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<DouyuResourceResponse>(
+          DouyuResourceResponse.$_createMessage);
   static DouyuResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -242,7 +250,7 @@ class GetDouyuSegmentRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetDouyuSegmentRequest._();
     if (version != null) result.version = version;
     if (targetUrl != null) result.targetUrl = targetUrl;
     if (sig != null) result.sig = sig;
@@ -258,16 +266,16 @@ class GetDouyuSegmentRequest extends $pb.GeneratedMessage {
 
   factory GetDouyuSegmentRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetDouyuSegmentRequest()..mergeFromBuffer(data, registry);
   factory GetDouyuSegmentRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetDouyuSegmentRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetDouyuSegmentRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.douyu'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetDouyuSegmentRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'targetUrl')
     ..aOS(3, _omitFieldNames ? '' : 'sig')
@@ -290,12 +298,16 @@ class GetDouyuSegmentRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetDouyuSegmentRequest() / GetDouyuSegmentRequest.new instead')
   static GetDouyuSegmentRequest create() => GetDouyuSegmentRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetDouyuSegmentRequest._();
   @$core.override
-  GetDouyuSegmentRequest createEmptyInstance() => create();
+  GetDouyuSegmentRequest createEmptyInstance() => GetDouyuSegmentRequest._();
   @$core.pragma('dart2js:noInline')
   static GetDouyuSegmentRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetDouyuSegmentRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetDouyuSegmentRequest>(
+          GetDouyuSegmentRequest.$_createMessage);
   static GetDouyuSegmentRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -375,7 +387,7 @@ class DouyuSegmentResponse extends $pb.GeneratedMessage {
   factory DouyuSegmentResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = DouyuSegmentResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -384,18 +396,18 @@ class DouyuSegmentResponse extends $pb.GeneratedMessage {
 
   factory DouyuSegmentResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      DouyuSegmentResponse()..mergeFromBuffer(data, registry);
   factory DouyuSegmentResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      DouyuSegmentResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'DouyuSegmentResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.douyu'),
-      createEmptyInstance: create)
+      createEmptyInstance: DouyuSegmentResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -409,12 +421,16 @@ class DouyuSegmentResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use DouyuSegmentResponse() / DouyuSegmentResponse.new instead')
   static DouyuSegmentResponse create() => DouyuSegmentResponse._();
+  static $pb.GeneratedMessage $_createMessage() => DouyuSegmentResponse._();
   @$core.override
-  DouyuSegmentResponse createEmptyInstance() => create();
+  DouyuSegmentResponse createEmptyInstance() => DouyuSegmentResponse._();
   @$core.pragma('dart2js:noInline')
   static DouyuSegmentResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<DouyuSegmentResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<DouyuSegmentResponse>(
+          DouyuSegmentResponse.$_createMessage);
   static DouyuSegmentResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -439,7 +455,7 @@ class WatchDouyuDanmakuRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = WatchDouyuDanmakuRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -454,16 +470,16 @@ class WatchDouyuDanmakuRequest extends $pb.GeneratedMessage {
 
   factory WatchDouyuDanmakuRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      WatchDouyuDanmakuRequest()..mergeFromBuffer(data, registry);
   factory WatchDouyuDanmakuRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      WatchDouyuDanmakuRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'WatchDouyuDanmakuRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.douyu'),
-      createEmptyInstance: create)
+      createEmptyInstance: WatchDouyuDanmakuRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -485,12 +501,17 @@ class WatchDouyuDanmakuRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use WatchDouyuDanmakuRequest() / WatchDouyuDanmakuRequest.new instead')
   static WatchDouyuDanmakuRequest create() => WatchDouyuDanmakuRequest._();
+  static $pb.GeneratedMessage $_createMessage() => WatchDouyuDanmakuRequest._();
   @$core.override
-  WatchDouyuDanmakuRequest createEmptyInstance() => create();
+  WatchDouyuDanmakuRequest createEmptyInstance() =>
+      WatchDouyuDanmakuRequest._();
   @$core.pragma('dart2js:noInline')
   static WatchDouyuDanmakuRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<WatchDouyuDanmakuRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<WatchDouyuDanmakuRequest>(
+          WatchDouyuDanmakuRequest.$_createMessage);
   static WatchDouyuDanmakuRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -569,7 +590,7 @@ class DouyuDanmakuEvent extends $pb.GeneratedMessage {
     $core.int? badgeLevel,
     $fixnum.Int64? sentAtMs,
   }) {
-    final result = create();
+    final result = DouyuDanmakuEvent._();
     if (id != null) result.id = id;
     if (userId != null) result.userId = userId;
     if (userName != null) result.userName = userName;
@@ -586,16 +607,16 @@ class DouyuDanmakuEvent extends $pb.GeneratedMessage {
 
   factory DouyuDanmakuEvent.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      DouyuDanmakuEvent()..mergeFromBuffer(data, registry);
   factory DouyuDanmakuEvent.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      DouyuDanmakuEvent()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'DouyuDanmakuEvent',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.douyu'),
-      createEmptyInstance: create)
+      createEmptyInstance: DouyuDanmakuEvent.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'id')
     ..aOS(2, _omitFieldNames ? '' : 'userId')
     ..aOS(3, _omitFieldNames ? '' : 'userName')
@@ -620,12 +641,15 @@ class DouyuDanmakuEvent extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use DouyuDanmakuEvent() / DouyuDanmakuEvent.new instead')
   static DouyuDanmakuEvent create() => DouyuDanmakuEvent._();
+  static $pb.GeneratedMessage $_createMessage() => DouyuDanmakuEvent._();
   @$core.override
-  DouyuDanmakuEvent createEmptyInstance() => create();
+  DouyuDanmakuEvent createEmptyInstance() => DouyuDanmakuEvent._();
   @$core.pragma('dart2js:noInline')
-  static DouyuDanmakuEvent getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<DouyuDanmakuEvent>(create);
+  static DouyuDanmakuEvent getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<DouyuDanmakuEvent>(
+          DouyuDanmakuEvent.$_createMessage);
   static DouyuDanmakuEvent? _defaultInstance;
 
   @$pb.TagNumber(1)

@@ -28,7 +28,7 @@ class BindRequest extends $pb.GeneratedMessage {
     $core.String? cookie,
     $core.String? instanceName,
   }) {
-    final result = create();
+    final result = BindRequest._();
     if (label != null) result.label = label;
     if (visitorData != null) result.visitorData = visitorData;
     if (poToken != null) result.poToken = poToken;
@@ -41,16 +41,16 @@ class BindRequest extends $pb.GeneratedMessage {
 
   factory BindRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BindRequest()..mergeFromBuffer(data, registry);
   factory BindRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BindRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BindRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: BindRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'label')
     ..aOS(2, _omitFieldNames ? '' : 'visitorData')
     ..aOS(3, _omitFieldNames ? '' : 'poToken')
@@ -69,12 +69,15 @@ class BindRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use BindRequest() / BindRequest.new instead')
   static BindRequest create() => BindRequest._();
+  static $pb.GeneratedMessage $_createMessage() => BindRequest._();
   @$core.override
-  BindRequest createEmptyInstance() => create();
+  BindRequest createEmptyInstance() => BindRequest._();
   @$core.pragma('dart2js:noInline')
-  static BindRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BindRequest>(create);
+  static BindRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<BindRequest>(
+          BindRequest.$_createMessage);
   static BindRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -127,7 +130,7 @@ class BindResponse extends $pb.GeneratedMessage {
   factory BindResponse({
     $core.String? serverId,
   }) {
-    final result = create();
+    final result = BindResponse._();
     if (serverId != null) result.serverId = serverId;
     return result;
   }
@@ -136,16 +139,16 @@ class BindResponse extends $pb.GeneratedMessage {
 
   factory BindResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BindResponse()..mergeFromBuffer(data, registry);
   factory BindResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BindResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BindResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: BindResponse.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..hasRequiredFields = false;
 
@@ -160,12 +163,15 @@ class BindResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use BindResponse() / BindResponse.new instead')
   static BindResponse create() => BindResponse._();
+  static $pb.GeneratedMessage $_createMessage() => BindResponse._();
   @$core.override
-  BindResponse createEmptyInstance() => create();
+  BindResponse createEmptyInstance() => BindResponse._();
   @$core.pragma('dart2js:noInline')
-  static BindResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<BindResponse>(create);
+  static BindResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<BindResponse>(
+          BindResponse.$_createMessage);
   static BindResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -182,7 +188,7 @@ class GetBindsRequest extends $pb.GeneratedMessage {
   factory GetBindsRequest({
     $core.String? instanceName,
   }) {
-    final result = create();
+    final result = GetBindsRequest._();
     if (instanceName != null) result.instanceName = instanceName;
     return result;
   }
@@ -191,16 +197,16 @@ class GetBindsRequest extends $pb.GeneratedMessage {
 
   factory GetBindsRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetBindsRequest()..mergeFromBuffer(data, registry);
   factory GetBindsRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetBindsRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetBindsRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetBindsRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'instanceName')
     ..hasRequiredFields = false;
 
@@ -215,12 +221,15 @@ class GetBindsRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use GetBindsRequest() / GetBindsRequest.new instead')
   static GetBindsRequest create() => GetBindsRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetBindsRequest._();
   @$core.override
-  GetBindsRequest createEmptyInstance() => create();
+  GetBindsRequest createEmptyInstance() => GetBindsRequest._();
   @$core.pragma('dart2js:noInline')
-  static GetBindsRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetBindsRequest>(create);
+  static GetBindsRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<GetBindsRequest>(
+          GetBindsRequest.$_createMessage);
   static GetBindsRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -237,7 +246,7 @@ class GetBindsResponse extends $pb.GeneratedMessage {
   factory GetBindsResponse({
     $core.Iterable<BindInfo>? binds,
   }) {
-    final result = create();
+    final result = GetBindsResponse._();
     if (binds != null) result.binds.addAll(binds);
     return result;
   }
@@ -246,18 +255,18 @@ class GetBindsResponse extends $pb.GeneratedMessage {
 
   factory GetBindsResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetBindsResponse()..mergeFromBuffer(data, registry);
   factory GetBindsResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetBindsResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetBindsResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetBindsResponse.$_createMessage)
     ..pPM<BindInfo>(1, _omitFieldNames ? '' : 'binds',
-        subBuilder: BindInfo.create)
+        subBuilder: BindInfo.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -271,12 +280,15 @@ class GetBindsResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use GetBindsResponse() / GetBindsResponse.new instead')
   static GetBindsResponse create() => GetBindsResponse._();
+  static $pb.GeneratedMessage $_createMessage() => GetBindsResponse._();
   @$core.override
-  GetBindsResponse createEmptyInstance() => create();
+  GetBindsResponse createEmptyInstance() => GetBindsResponse._();
   @$core.pragma('dart2js:noInline')
-  static GetBindsResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetBindsResponse>(create);
+  static GetBindsResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<GetBindsResponse>(
+          GetBindsResponse.$_createMessage);
   static GetBindsResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -294,7 +306,7 @@ class BindInfo extends $pb.GeneratedMessage {
     $fixnum.Int64? createdAt,
     $core.String? providerInstanceName,
   }) {
-    final result = create();
+    final result = BindInfo._();
     if (id != null) result.id = id;
     if (serverId != null) result.serverId = serverId;
     if (label != null) result.label = label;
@@ -311,16 +323,16 @@ class BindInfo extends $pb.GeneratedMessage {
 
   factory BindInfo.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BindInfo()..mergeFromBuffer(data, registry);
   factory BindInfo.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BindInfo()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BindInfo',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: BindInfo.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'id')
     ..aOS(2, _omitFieldNames ? '' : 'serverId')
     ..aOS(3, _omitFieldNames ? '' : 'label')
@@ -341,12 +353,14 @@ class BindInfo extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use BindInfo() / BindInfo.new instead')
   static BindInfo create() => BindInfo._();
+  static $pb.GeneratedMessage $_createMessage() => BindInfo._();
   @$core.override
-  BindInfo createEmptyInstance() => create();
+  BindInfo createEmptyInstance() => BindInfo._();
   @$core.pragma('dart2js:noInline')
-  static BindInfo getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<BindInfo>(create);
+  static BindInfo getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<BindInfo>(BindInfo.$_createMessage);
   static BindInfo? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -426,7 +440,7 @@ class UnbindRequest extends $pb.GeneratedMessage {
   factory UnbindRequest({
     $core.String? serverId,
   }) {
-    final result = create();
+    final result = UnbindRequest._();
     if (serverId != null) result.serverId = serverId;
     return result;
   }
@@ -435,16 +449,16 @@ class UnbindRequest extends $pb.GeneratedMessage {
 
   factory UnbindRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      UnbindRequest()..mergeFromBuffer(data, registry);
   factory UnbindRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      UnbindRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'UnbindRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: UnbindRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..hasRequiredFields = false;
 
@@ -459,12 +473,15 @@ class UnbindRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use UnbindRequest() / UnbindRequest.new instead')
   static UnbindRequest create() => UnbindRequest._();
+  static $pb.GeneratedMessage $_createMessage() => UnbindRequest._();
   @$core.override
-  UnbindRequest createEmptyInstance() => create();
+  UnbindRequest createEmptyInstance() => UnbindRequest._();
   @$core.pragma('dart2js:noInline')
-  static UnbindRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<UnbindRequest>(create);
+  static UnbindRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<UnbindRequest>(
+          UnbindRequest.$_createMessage);
   static UnbindRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -481,7 +498,7 @@ class UnbindResponse extends $pb.GeneratedMessage {
   factory UnbindResponse({
     $core.bool? removed,
   }) {
-    final result = create();
+    final result = UnbindResponse._();
     if (removed != null) result.removed = removed;
     return result;
   }
@@ -490,16 +507,16 @@ class UnbindResponse extends $pb.GeneratedMessage {
 
   factory UnbindResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      UnbindResponse()..mergeFromBuffer(data, registry);
   factory UnbindResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      UnbindResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'UnbindResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: UnbindResponse.$_createMessage)
     ..aOB(1, _omitFieldNames ? '' : 'removed')
     ..hasRequiredFields = false;
 
@@ -514,12 +531,15 @@ class UnbindResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use UnbindResponse() / UnbindResponse.new instead')
   static UnbindResponse create() => UnbindResponse._();
+  static $pb.GeneratedMessage $_createMessage() => UnbindResponse._();
   @$core.override
-  UnbindResponse createEmptyInstance() => create();
+  UnbindResponse createEmptyInstance() => UnbindResponse._();
   @$core.pragma('dart2js:noInline')
-  static UnbindResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<UnbindResponse>(create);
+  static UnbindResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<UnbindResponse>(
+          UnbindResponse.$_createMessage);
   static UnbindResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -538,7 +558,7 @@ class ResolveRequest extends $pb.GeneratedMessage {
     $core.String? instanceName,
     $core.bool? shared,
   }) {
-    final result = create();
+    final result = ResolveRequest._();
     if (resource != null) result.resource = resource;
     if (instanceName != null) result.instanceName = instanceName;
     if (shared != null) result.shared = shared;
@@ -549,16 +569,16 @@ class ResolveRequest extends $pb.GeneratedMessage {
 
   factory ResolveRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ResolveRequest()..mergeFromBuffer(data, registry);
   factory ResolveRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ResolveRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ResolveRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: ResolveRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'resource')
     ..aOS(2, _omitFieldNames ? '' : 'instanceName')
     ..aOB(3, _omitFieldNames ? '' : 'shared')
@@ -575,12 +595,15 @@ class ResolveRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ResolveRequest() / ResolveRequest.new instead')
   static ResolveRequest create() => ResolveRequest._();
+  static $pb.GeneratedMessage $_createMessage() => ResolveRequest._();
   @$core.override
-  ResolveRequest createEmptyInstance() => create();
+  ResolveRequest createEmptyInstance() => ResolveRequest._();
   @$core.pragma('dart2js:noInline')
-  static ResolveRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ResolveRequest>(create);
+  static ResolveRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ResolveRequest>(
+          ResolveRequest.$_createMessage);
   static ResolveRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -630,7 +653,7 @@ class Metadata extends $pb.GeneratedMessage {
     $core.String? liveStart,
     $core.String? liveEnd,
   }) {
-    final result = create();
+    final result = Metadata._();
     if (videoId != null) result.videoId = videoId;
     if (title != null) result.title = title;
     if (channelId != null) result.channelId = channelId;
@@ -654,16 +677,16 @@ class Metadata extends $pb.GeneratedMessage {
 
   factory Metadata.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Metadata()..mergeFromBuffer(data, registry);
   factory Metadata.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Metadata()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Metadata',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: Metadata.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'videoId')
     ..aOS(2, _omitFieldNames ? '' : 'title')
     ..aOS(3, _omitFieldNames ? '' : 'channelId')
@@ -696,12 +719,14 @@ class Metadata extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Metadata() / Metadata.new instead')
   static Metadata create() => Metadata._();
+  static $pb.GeneratedMessage $_createMessage() => Metadata._();
   @$core.override
-  Metadata createEmptyInstance() => create();
+  Metadata createEmptyInstance() => Metadata._();
   @$core.pragma('dart2js:noInline')
-  static Metadata getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Metadata>(create);
+  static Metadata getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<Metadata>(Metadata.$_createMessage);
   static Metadata? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -856,7 +881,7 @@ class Format extends $pb.GeneratedMessage {
     $core.bool? adaptive,
     $core.bool? audioOnly,
   }) {
-    final result = create();
+    final result = Format._();
     if (itag != null) result.itag = itag;
     if (name != null) result.name = name;
     if (container != null) result.container = container;
@@ -874,16 +899,16 @@ class Format extends $pb.GeneratedMessage {
 
   factory Format.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Format()..mergeFromBuffer(data, registry);
   factory Format.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Format()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Format',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: Format.$_createMessage)
     ..aI(1, _omitFieldNames ? '' : 'itag', fieldType: $pb.PbFieldType.OU3)
     ..aOS(2, _omitFieldNames ? '' : 'name')
     ..aOS(3, _omitFieldNames ? '' : 'container')
@@ -907,12 +932,14 @@ class Format extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Format() / Format.new instead')
   static Format create() => Format._();
+  static $pb.GeneratedMessage $_createMessage() => Format._();
   @$core.override
-  Format createEmptyInstance() => create();
+  Format createEmptyInstance() => Format._();
   @$core.pragma('dart2js:noInline')
-  static Format getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Format>(create);
+  static Format getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<Format>(Format.$_createMessage);
   static Format? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1007,7 +1034,7 @@ class ResolveResponse extends $pb.GeneratedMessage {
     $core.int? subtitleCount,
     $0.DiscoveredSource? source,
   }) {
-    final result = create();
+    final result = ResolveResponse._();
     if (metadata != null) result.metadata = metadata;
     if (formats != null) result.formats.addAll(formats);
     if (subtitleCount != null) result.subtitleCount = subtitleCount;
@@ -1019,24 +1046,24 @@ class ResolveResponse extends $pb.GeneratedMessage {
 
   factory ResolveResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ResolveResponse()..mergeFromBuffer(data, registry);
   factory ResolveResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ResolveResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ResolveResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: ResolveResponse.$_createMessage)
     ..aOM<Metadata>(1, _omitFieldNames ? '' : 'metadata',
-        subBuilder: Metadata.create)
+        subBuilder: Metadata.$_createMessage)
     ..pPM<Format>(2, _omitFieldNames ? '' : 'formats',
-        subBuilder: Format.create)
+        subBuilder: Format.$_createMessage)
     ..aI(3, _omitFieldNames ? '' : 'subtitleCount',
         fieldType: $pb.PbFieldType.OU3)
     ..aOM<$0.DiscoveredSource>(4, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1050,12 +1077,15 @@ class ResolveResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ResolveResponse() / ResolveResponse.new instead')
   static ResolveResponse create() => ResolveResponse._();
+  static $pb.GeneratedMessage $_createMessage() => ResolveResponse._();
   @$core.override
-  ResolveResponse createEmptyInstance() => create();
+  ResolveResponse createEmptyInstance() => ResolveResponse._();
   @$core.pragma('dart2js:noInline')
-  static ResolveResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ResolveResponse>(create);
+  static ResolveResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ResolveResponse>(
+          ResolveResponse.$_createMessage);
   static ResolveResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1097,7 +1127,7 @@ class ListRequest_Playlist extends $pb.GeneratedMessage {
   factory ListRequest_Playlist({
     $core.String? resource,
   }) {
-    final result = create();
+    final result = ListRequest_Playlist._();
     if (resource != null) result.resource = resource;
     return result;
   }
@@ -1106,16 +1136,16 @@ class ListRequest_Playlist extends $pb.GeneratedMessage {
 
   factory ListRequest_Playlist.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListRequest_Playlist()..mergeFromBuffer(data, registry);
   factory ListRequest_Playlist.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListRequest_Playlist()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListRequest.Playlist',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListRequest_Playlist.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'resource')
     ..hasRequiredFields = false;
 
@@ -1130,12 +1160,16 @@ class ListRequest_Playlist extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListRequest_Playlist() / ListRequest_Playlist.new instead')
   static ListRequest_Playlist create() => ListRequest_Playlist._();
+  static $pb.GeneratedMessage $_createMessage() => ListRequest_Playlist._();
   @$core.override
-  ListRequest_Playlist createEmptyInstance() => create();
+  ListRequest_Playlist createEmptyInstance() => ListRequest_Playlist._();
   @$core.pragma('dart2js:noInline')
   static ListRequest_Playlist getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListRequest_Playlist>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListRequest_Playlist>(
+          ListRequest_Playlist.$_createMessage);
   static ListRequest_Playlist? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1153,7 +1187,7 @@ class ListRequest_Channel extends $pb.GeneratedMessage {
     $core.String? resource,
     $1.YoutubeChannelContent? content,
   }) {
-    final result = create();
+    final result = ListRequest_Channel._();
     if (resource != null) result.resource = resource;
     if (content != null) result.content = content;
     return result;
@@ -1163,16 +1197,16 @@ class ListRequest_Channel extends $pb.GeneratedMessage {
 
   factory ListRequest_Channel.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListRequest_Channel()..mergeFromBuffer(data, registry);
   factory ListRequest_Channel.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListRequest_Channel()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListRequest.Channel',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListRequest_Channel.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'resource')
     ..aE<$1.YoutubeChannelContent>(2, _omitFieldNames ? '' : 'content',
         enumValues: $1.YoutubeChannelContent.values)
@@ -1189,12 +1223,16 @@ class ListRequest_Channel extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core
+      .Deprecated('Use ListRequest_Channel() / ListRequest_Channel.new instead')
   static ListRequest_Channel create() => ListRequest_Channel._();
+  static $pb.GeneratedMessage $_createMessage() => ListRequest_Channel._();
   @$core.override
-  ListRequest_Channel createEmptyInstance() => create();
+  ListRequest_Channel createEmptyInstance() => ListRequest_Channel._();
   @$core.pragma('dart2js:noInline')
   static ListRequest_Channel getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListRequest_Channel>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListRequest_Channel>(
+          ListRequest_Channel.$_createMessage);
   static ListRequest_Channel? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1220,7 +1258,7 @@ class ListRequest_Search extends $pb.GeneratedMessage {
   factory ListRequest_Search({
     $core.String? query,
   }) {
-    final result = create();
+    final result = ListRequest_Search._();
     if (query != null) result.query = query;
     return result;
   }
@@ -1229,16 +1267,16 @@ class ListRequest_Search extends $pb.GeneratedMessage {
 
   factory ListRequest_Search.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListRequest_Search()..mergeFromBuffer(data, registry);
   factory ListRequest_Search.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListRequest_Search()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListRequest.Search',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListRequest_Search.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'query')
     ..hasRequiredFields = false;
 
@@ -1253,12 +1291,15 @@ class ListRequest_Search extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ListRequest_Search() / ListRequest_Search.new instead')
   static ListRequest_Search create() => ListRequest_Search._();
+  static $pb.GeneratedMessage $_createMessage() => ListRequest_Search._();
   @$core.override
-  ListRequest_Search createEmptyInstance() => create();
+  ListRequest_Search createEmptyInstance() => ListRequest_Search._();
   @$core.pragma('dart2js:noInline')
   static ListRequest_Search getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListRequest_Search>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListRequest_Search>(
+          ListRequest_Search.$_createMessage);
   static ListRequest_Search? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1272,22 +1313,22 @@ class ListRequest_Search extends $pb.GeneratedMessage {
 }
 
 class ListRequest_Subscriptions extends $pb.GeneratedMessage {
-  factory ListRequest_Subscriptions() => create();
+  factory ListRequest_Subscriptions() => ListRequest_Subscriptions._();
 
   ListRequest_Subscriptions._();
 
   factory ListRequest_Subscriptions.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListRequest_Subscriptions()..mergeFromBuffer(data, registry);
   factory ListRequest_Subscriptions.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListRequest_Subscriptions()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListRequest.Subscriptions',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListRequest_Subscriptions.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1302,32 +1343,38 @@ class ListRequest_Subscriptions extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListRequest_Subscriptions() / ListRequest_Subscriptions.new instead')
   static ListRequest_Subscriptions create() => ListRequest_Subscriptions._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      ListRequest_Subscriptions._();
   @$core.override
-  ListRequest_Subscriptions createEmptyInstance() => create();
+  ListRequest_Subscriptions createEmptyInstance() =>
+      ListRequest_Subscriptions._();
   @$core.pragma('dart2js:noInline')
   static ListRequest_Subscriptions getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListRequest_Subscriptions>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListRequest_Subscriptions>(
+          ListRequest_Subscriptions.$_createMessage);
   static ListRequest_Subscriptions? _defaultInstance;
 }
 
 class ListRequest_LikedVideos extends $pb.GeneratedMessage {
-  factory ListRequest_LikedVideos() => create();
+  factory ListRequest_LikedVideos() => ListRequest_LikedVideos._();
 
   ListRequest_LikedVideos._();
 
   factory ListRequest_LikedVideos.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListRequest_LikedVideos()..mergeFromBuffer(data, registry);
   factory ListRequest_LikedVideos.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListRequest_LikedVideos()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListRequest.LikedVideos',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListRequest_LikedVideos.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1342,32 +1389,36 @@ class ListRequest_LikedVideos extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListRequest_LikedVideos() / ListRequest_LikedVideos.new instead')
   static ListRequest_LikedVideos create() => ListRequest_LikedVideos._();
+  static $pb.GeneratedMessage $_createMessage() => ListRequest_LikedVideos._();
   @$core.override
-  ListRequest_LikedVideos createEmptyInstance() => create();
+  ListRequest_LikedVideos createEmptyInstance() => ListRequest_LikedVideos._();
   @$core.pragma('dart2js:noInline')
   static ListRequest_LikedVideos getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListRequest_LikedVideos>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListRequest_LikedVideos>(
+          ListRequest_LikedVideos.$_createMessage);
   static ListRequest_LikedVideos? _defaultInstance;
 }
 
 class ListRequest_WatchLater extends $pb.GeneratedMessage {
-  factory ListRequest_WatchLater() => create();
+  factory ListRequest_WatchLater() => ListRequest_WatchLater._();
 
   ListRequest_WatchLater._();
 
   factory ListRequest_WatchLater.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListRequest_WatchLater()..mergeFromBuffer(data, registry);
   factory ListRequest_WatchLater.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListRequest_WatchLater()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListRequest.WatchLater',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListRequest_WatchLater.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1382,12 +1433,16 @@ class ListRequest_WatchLater extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListRequest_WatchLater() / ListRequest_WatchLater.new instead')
   static ListRequest_WatchLater create() => ListRequest_WatchLater._();
+  static $pb.GeneratedMessage $_createMessage() => ListRequest_WatchLater._();
   @$core.override
-  ListRequest_WatchLater createEmptyInstance() => create();
+  ListRequest_WatchLater createEmptyInstance() => ListRequest_WatchLater._();
   @$core.pragma('dart2js:noInline')
   static ListRequest_WatchLater getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListRequest_WatchLater>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListRequest_WatchLater>(
+          ListRequest_WatchLater.$_createMessage);
   static ListRequest_WatchLater? _defaultInstance;
 }
 
@@ -1413,7 +1468,7 @@ class ListRequest extends $pb.GeneratedMessage {
     ListRequest_LikedVideos? likedVideos,
     ListRequest_WatchLater? watchLater,
   }) {
-    final result = create();
+    final result = ListRequest._();
     if (shared != null) result.shared = shared;
     if (cursor != null) result.cursor = cursor;
     if (instanceName != null) result.instanceName = instanceName;
@@ -1430,10 +1485,10 @@ class ListRequest extends $pb.GeneratedMessage {
 
   factory ListRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListRequest()..mergeFromBuffer(data, registry);
   factory ListRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListRequest()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, ListRequest_Source>
       _ListRequest_SourceByTag = {
@@ -1449,23 +1504,23 @@ class ListRequest extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'ListRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListRequest.$_createMessage)
     ..oo(0, [4, 5, 6, 7, 8, 9])
     ..aOB(1, _omitFieldNames ? '' : 'shared')
     ..aOS(2, _omitFieldNames ? '' : 'cursor')
     ..aOS(3, _omitFieldNames ? '' : 'instanceName')
     ..aOM<ListRequest_Playlist>(4, _omitFieldNames ? '' : 'playlist',
-        subBuilder: ListRequest_Playlist.create)
+        subBuilder: ListRequest_Playlist.$_createMessage)
     ..aOM<ListRequest_Channel>(5, _omitFieldNames ? '' : 'channel',
-        subBuilder: ListRequest_Channel.create)
+        subBuilder: ListRequest_Channel.$_createMessage)
     ..aOM<ListRequest_Search>(6, _omitFieldNames ? '' : 'search',
-        subBuilder: ListRequest_Search.create)
+        subBuilder: ListRequest_Search.$_createMessage)
     ..aOM<ListRequest_Subscriptions>(7, _omitFieldNames ? '' : 'subscriptions',
-        subBuilder: ListRequest_Subscriptions.create)
+        subBuilder: ListRequest_Subscriptions.$_createMessage)
     ..aOM<ListRequest_LikedVideos>(8, _omitFieldNames ? '' : 'likedVideos',
-        subBuilder: ListRequest_LikedVideos.create)
+        subBuilder: ListRequest_LikedVideos.$_createMessage)
     ..aOM<ListRequest_WatchLater>(9, _omitFieldNames ? '' : 'watchLater',
-        subBuilder: ListRequest_WatchLater.create)
+        subBuilder: ListRequest_WatchLater.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1479,12 +1534,15 @@ class ListRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ListRequest() / ListRequest.new instead')
   static ListRequest create() => ListRequest._();
+  static $pb.GeneratedMessage $_createMessage() => ListRequest._();
   @$core.override
-  ListRequest createEmptyInstance() => create();
+  ListRequest createEmptyInstance() => ListRequest._();
   @$core.pragma('dart2js:noInline')
-  static ListRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListRequest>(create);
+  static ListRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ListRequest>(
+          ListRequest.$_createMessage);
   static ListRequest? _defaultInstance;
 
   @$pb.TagNumber(4)
@@ -1611,7 +1669,7 @@ class ListItem extends $pb.GeneratedMessage {
     $core.bool? isShort,
     $0.DiscoveredSource? source,
   }) {
-    final result = create();
+    final result = ListItem._();
     if (videoId != null) result.videoId = videoId;
     if (title != null) result.title = title;
     if (channelName != null) result.channelName = channelName;
@@ -1630,16 +1688,16 @@ class ListItem extends $pb.GeneratedMessage {
 
   factory ListItem.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListItem()..mergeFromBuffer(data, registry);
   factory ListItem.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListItem()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListItem',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListItem.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'videoId')
     ..aOS(2, _omitFieldNames ? '' : 'title')
     ..aOS(3, _omitFieldNames ? '' : 'channelName')
@@ -1653,7 +1711,7 @@ class ListItem extends $pb.GeneratedMessage {
     ..aOB(9, _omitFieldNames ? '' : 'isLive')
     ..aOB(10, _omitFieldNames ? '' : 'isShort')
     ..aOM<$0.DiscoveredSource>(11, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1666,12 +1724,14 @@ class ListItem extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ListItem() / ListItem.new instead')
   static ListItem create() => ListItem._();
+  static $pb.GeneratedMessage $_createMessage() => ListItem._();
   @$core.override
-  ListItem createEmptyInstance() => create();
+  ListItem createEmptyInstance() => ListItem._();
   @$core.pragma('dart2js:noInline')
-  static ListItem getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ListItem>(create);
+  static ListItem getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<ListItem>(ListItem.$_createMessage);
   static ListItem? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1783,7 +1843,7 @@ class ListResponse extends $pb.GeneratedMessage {
     $core.bool? hasMore,
     $0.DiscoveredSource? source,
   }) {
-    final result = create();
+    final result = ListResponse._();
     if (items != null) result.items.addAll(items);
     if (cursor != null) result.cursor = cursor;
     if (hasMore != null) result.hasMore = hasMore;
@@ -1795,22 +1855,22 @@ class ListResponse extends $pb.GeneratedMessage {
 
   factory ListResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListResponse()..mergeFromBuffer(data, registry);
   factory ListResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.youtube'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListResponse.$_createMessage)
     ..pPM<ListItem>(1, _omitFieldNames ? '' : 'items',
-        subBuilder: ListItem.create)
+        subBuilder: ListItem.$_createMessage)
     ..aOS(2, _omitFieldNames ? '' : 'cursor')
     ..aOB(3, _omitFieldNames ? '' : 'hasMore')
     ..aOM<$0.DiscoveredSource>(4, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1824,12 +1884,15 @@ class ListResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ListResponse() / ListResponse.new instead')
   static ListResponse create() => ListResponse._();
+  static $pb.GeneratedMessage $_createMessage() => ListResponse._();
   @$core.override
-  ListResponse createEmptyInstance() => create();
+  ListResponse createEmptyInstance() => ListResponse._();
   @$core.pragma('dart2js:noInline')
-  static ListResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListResponse>(create);
+  static ListResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ListResponse>(
+          ListResponse.$_createMessage);
   static ListResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

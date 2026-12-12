@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:synctv_app/core/presentation/motion_preference.dart';
 import 'package:synctv_app/core/presentation/widgets/app_controls_shared.dart';
 import 'package:synctv_app/core/presentation/widgets/app_surfaces.dart';
 import 'package:synctv_app/l10n/l10n.dart';
@@ -649,7 +650,7 @@ class _AppGlassIconButtonState extends State<AppGlassIconButton>
   }
 
   void _handleTapDown(TapDownDetails details) {
-    if (widget.onPressed == null || MediaQuery.disableAnimationsOf(context)) {
+    if (widget.onPressed == null || prefersReducedMotion(context)) {
       return;
     }
     _scaleController.forward();
@@ -665,7 +666,7 @@ class _AppGlassIconButtonState extends State<AppGlassIconButton>
 
   void _handleTap() {
     if (widget.onPressed == null) return;
-    if (widget.rotateOnPressed && !MediaQuery.disableAnimationsOf(context)) {
+    if (widget.rotateOnPressed && !prefersReducedMotion(context)) {
       _rotationController
         ?..reset()
         ..forward();

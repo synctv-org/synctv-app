@@ -35,7 +35,7 @@ class GetTrueNasResourceRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetTrueNasResourceRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -52,16 +52,16 @@ class GetTrueNasResourceRequest extends $pb.GeneratedMessage {
 
   factory GetTrueNasResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetTrueNasResourceRequest()..mergeFromBuffer(data, registry);
   factory GetTrueNasResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetTrueNasResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetTrueNasResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.truenas'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetTrueNasResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -85,12 +85,18 @@ class GetTrueNasResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetTrueNasResourceRequest() / GetTrueNasResourceRequest.new instead')
   static GetTrueNasResourceRequest create() => GetTrueNasResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetTrueNasResourceRequest._();
   @$core.override
-  GetTrueNasResourceRequest createEmptyInstance() => create();
+  GetTrueNasResourceRequest createEmptyInstance() =>
+      GetTrueNasResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetTrueNasResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetTrueNasResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetTrueNasResourceRequest>(
+          GetTrueNasResourceRequest.$_createMessage);
   static GetTrueNasResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -179,7 +185,7 @@ class TrueNasResourceResponse extends $pb.GeneratedMessage {
   factory TrueNasResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = TrueNasResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -188,18 +194,18 @@ class TrueNasResourceResponse extends $pb.GeneratedMessage {
 
   factory TrueNasResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TrueNasResourceResponse()..mergeFromBuffer(data, registry);
   factory TrueNasResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TrueNasResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TrueNasResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.truenas'),
-      createEmptyInstance: create)
+      createEmptyInstance: TrueNasResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -214,12 +220,16 @@ class TrueNasResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TrueNasResourceResponse() / TrueNasResourceResponse.new instead')
   static TrueNasResourceResponse create() => TrueNasResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() => TrueNasResourceResponse._();
   @$core.override
-  TrueNasResourceResponse createEmptyInstance() => create();
+  TrueNasResourceResponse createEmptyInstance() => TrueNasResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static TrueNasResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TrueNasResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<TrueNasResourceResponse>(
+          TrueNasResourceResponse.$_createMessage);
   static TrueNasResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -245,7 +255,7 @@ class GetTrueNasHlsManifestRequest extends $pb.GeneratedMessage {
     $fixnum.Int64? exp,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetTrueNasHlsManifestRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -261,16 +271,16 @@ class GetTrueNasHlsManifestRequest extends $pb.GeneratedMessage {
 
   factory GetTrueNasHlsManifestRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetTrueNasHlsManifestRequest()..mergeFromBuffer(data, registry);
   factory GetTrueNasHlsManifestRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetTrueNasHlsManifestRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetTrueNasHlsManifestRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.truenas'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetTrueNasHlsManifestRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -294,13 +304,19 @@ class GetTrueNasHlsManifestRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetTrueNasHlsManifestRequest() / GetTrueNasHlsManifestRequest.new instead')
   static GetTrueNasHlsManifestRequest create() =>
       GetTrueNasHlsManifestRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetTrueNasHlsManifestRequest._();
   @$core.override
-  GetTrueNasHlsManifestRequest createEmptyInstance() => create();
+  GetTrueNasHlsManifestRequest createEmptyInstance() =>
+      GetTrueNasHlsManifestRequest._();
   @$core.pragma('dart2js:noInline')
   static GetTrueNasHlsManifestRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetTrueNasHlsManifestRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetTrueNasHlsManifestRequest>(
+          GetTrueNasHlsManifestRequest.$_createMessage);
   static GetTrueNasHlsManifestRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -380,7 +396,7 @@ class TrueNasHlsManifestResponse extends $pb.GeneratedMessage {
   factory TrueNasHlsManifestResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = TrueNasHlsManifestResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -389,18 +405,18 @@ class TrueNasHlsManifestResponse extends $pb.GeneratedMessage {
 
   factory TrueNasHlsManifestResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TrueNasHlsManifestResponse()..mergeFromBuffer(data, registry);
   factory TrueNasHlsManifestResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TrueNasHlsManifestResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TrueNasHlsManifestResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.truenas'),
-      createEmptyInstance: create)
+      createEmptyInstance: TrueNasHlsManifestResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -416,12 +432,18 @@ class TrueNasHlsManifestResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TrueNasHlsManifestResponse() / TrueNasHlsManifestResponse.new instead')
   static TrueNasHlsManifestResponse create() => TrueNasHlsManifestResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      TrueNasHlsManifestResponse._();
   @$core.override
-  TrueNasHlsManifestResponse createEmptyInstance() => create();
+  TrueNasHlsManifestResponse createEmptyInstance() =>
+      TrueNasHlsManifestResponse._();
   @$core.pragma('dart2js:noInline')
   static TrueNasHlsManifestResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TrueNasHlsManifestResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<TrueNasHlsManifestResponse>(
+          TrueNasHlsManifestResponse.$_createMessage);
   static TrueNasHlsManifestResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -450,7 +472,7 @@ class GetTrueNasHlsResourceRequest extends $pb.GeneratedMessage {
     $core.int? mediaIndex,
     TrueNasHlsResourceKind? resourceKind,
   }) {
-    final result = create();
+    final result = GetTrueNasHlsResourceRequest._();
     if (version != null) result.version = version;
     if (targetUrl != null) result.targetUrl = targetUrl;
     if (sig != null) result.sig = sig;
@@ -469,16 +491,16 @@ class GetTrueNasHlsResourceRequest extends $pb.GeneratedMessage {
 
   factory GetTrueNasHlsResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetTrueNasHlsResourceRequest()..mergeFromBuffer(data, registry);
   factory GetTrueNasHlsResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetTrueNasHlsResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetTrueNasHlsResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.truenas'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetTrueNasHlsResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'targetUrl')
     ..aOS(3, _omitFieldNames ? '' : 'sig')
@@ -507,13 +529,19 @@ class GetTrueNasHlsResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetTrueNasHlsResourceRequest() / GetTrueNasHlsResourceRequest.new instead')
   static GetTrueNasHlsResourceRequest create() =>
       GetTrueNasHlsResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetTrueNasHlsResourceRequest._();
   @$core.override
-  GetTrueNasHlsResourceRequest createEmptyInstance() => create();
+  GetTrueNasHlsResourceRequest createEmptyInstance() =>
+      GetTrueNasHlsResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetTrueNasHlsResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetTrueNasHlsResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetTrueNasHlsResourceRequest>(
+          GetTrueNasHlsResourceRequest.$_createMessage);
   static GetTrueNasHlsResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -620,7 +648,7 @@ class TrueNasHlsResourceResponse extends $pb.GeneratedMessage {
   factory TrueNasHlsResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = TrueNasHlsResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -629,18 +657,18 @@ class TrueNasHlsResourceResponse extends $pb.GeneratedMessage {
 
   factory TrueNasHlsResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TrueNasHlsResourceResponse()..mergeFromBuffer(data, registry);
   factory TrueNasHlsResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TrueNasHlsResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TrueNasHlsResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.truenas'),
-      createEmptyInstance: create)
+      createEmptyInstance: TrueNasHlsResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -656,12 +684,18 @@ class TrueNasHlsResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TrueNasHlsResourceResponse() / TrueNasHlsResourceResponse.new instead')
   static TrueNasHlsResourceResponse create() => TrueNasHlsResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      TrueNasHlsResourceResponse._();
   @$core.override
-  TrueNasHlsResourceResponse createEmptyInstance() => create();
+  TrueNasHlsResourceResponse createEmptyInstance() =>
+      TrueNasHlsResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static TrueNasHlsResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TrueNasHlsResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<TrueNasHlsResourceResponse>(
+          TrueNasHlsResourceResponse.$_createMessage);
   static TrueNasHlsResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -686,7 +720,7 @@ class GetTrueNasSubtitleRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = GetTrueNasSubtitleRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (subtitleIndex != null) result.subtitleIndex = subtitleIndex;
@@ -701,16 +735,16 @@ class GetTrueNasSubtitleRequest extends $pb.GeneratedMessage {
 
   factory GetTrueNasSubtitleRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetTrueNasSubtitleRequest()..mergeFromBuffer(data, registry);
   factory GetTrueNasSubtitleRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetTrueNasSubtitleRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetTrueNasSubtitleRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.truenas'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetTrueNasSubtitleRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'subtitleIndex',
@@ -733,12 +767,18 @@ class GetTrueNasSubtitleRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetTrueNasSubtitleRequest() / GetTrueNasSubtitleRequest.new instead')
   static GetTrueNasSubtitleRequest create() => GetTrueNasSubtitleRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetTrueNasSubtitleRequest._();
   @$core.override
-  GetTrueNasSubtitleRequest createEmptyInstance() => create();
+  GetTrueNasSubtitleRequest createEmptyInstance() =>
+      GetTrueNasSubtitleRequest._();
   @$core.pragma('dart2js:noInline')
   static GetTrueNasSubtitleRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetTrueNasSubtitleRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetTrueNasSubtitleRequest>(
+          GetTrueNasSubtitleRequest.$_createMessage);
   static GetTrueNasSubtitleRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -809,7 +849,7 @@ class TrueNasSubtitleResponse extends $pb.GeneratedMessage {
   factory TrueNasSubtitleResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = TrueNasSubtitleResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -818,18 +858,18 @@ class TrueNasSubtitleResponse extends $pb.GeneratedMessage {
 
   factory TrueNasSubtitleResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      TrueNasSubtitleResponse()..mergeFromBuffer(data, registry);
   factory TrueNasSubtitleResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      TrueNasSubtitleResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'TrueNasSubtitleResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.truenas'),
-      createEmptyInstance: create)
+      createEmptyInstance: TrueNasSubtitleResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -844,12 +884,16 @@ class TrueNasSubtitleResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use TrueNasSubtitleResponse() / TrueNasSubtitleResponse.new instead')
   static TrueNasSubtitleResponse create() => TrueNasSubtitleResponse._();
+  static $pb.GeneratedMessage $_createMessage() => TrueNasSubtitleResponse._();
   @$core.override
-  TrueNasSubtitleResponse createEmptyInstance() => create();
+  TrueNasSubtitleResponse createEmptyInstance() => TrueNasSubtitleResponse._();
   @$core.pragma('dart2js:noInline')
   static TrueNasSubtitleResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<TrueNasSubtitleResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<TrueNasSubtitleResponse>(
+          TrueNasSubtitleResponse.$_createMessage);
   static TrueNasSubtitleResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

@@ -32,7 +32,7 @@ class GetHuyaResourceRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetHuyaResourceRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -49,16 +49,16 @@ class GetHuyaResourceRequest extends $pb.GeneratedMessage {
 
   factory GetHuyaResourceRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetHuyaResourceRequest()..mergeFromBuffer(data, registry);
   factory GetHuyaResourceRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetHuyaResourceRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetHuyaResourceRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.huya'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetHuyaResourceRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -82,12 +82,16 @@ class GetHuyaResourceRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetHuyaResourceRequest() / GetHuyaResourceRequest.new instead')
   static GetHuyaResourceRequest create() => GetHuyaResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetHuyaResourceRequest._();
   @$core.override
-  GetHuyaResourceRequest createEmptyInstance() => create();
+  GetHuyaResourceRequest createEmptyInstance() => GetHuyaResourceRequest._();
   @$core.pragma('dart2js:noInline')
   static GetHuyaResourceRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetHuyaResourceRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetHuyaResourceRequest>(
+          GetHuyaResourceRequest.$_createMessage);
   static GetHuyaResourceRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -176,7 +180,7 @@ class HuyaResourceResponse extends $pb.GeneratedMessage {
   factory HuyaResourceResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = HuyaResourceResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -185,18 +189,18 @@ class HuyaResourceResponse extends $pb.GeneratedMessage {
 
   factory HuyaResourceResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      HuyaResourceResponse()..mergeFromBuffer(data, registry);
   factory HuyaResourceResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      HuyaResourceResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'HuyaResourceResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.huya'),
-      createEmptyInstance: create)
+      createEmptyInstance: HuyaResourceResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -210,12 +214,16 @@ class HuyaResourceResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use HuyaResourceResponse() / HuyaResourceResponse.new instead')
   static HuyaResourceResponse create() => HuyaResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() => HuyaResourceResponse._();
   @$core.override
-  HuyaResourceResponse createEmptyInstance() => create();
+  HuyaResourceResponse createEmptyInstance() => HuyaResourceResponse._();
   @$core.pragma('dart2js:noInline')
   static HuyaResourceResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<HuyaResourceResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<HuyaResourceResponse>(
+          HuyaResourceResponse.$_createMessage);
   static HuyaResourceResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -241,7 +249,7 @@ class GetHuyaSegmentRequest extends $pb.GeneratedMessage {
     $core.String? range,
     $core.bool? head,
   }) {
-    final result = create();
+    final result = GetHuyaSegmentRequest._();
     if (version != null) result.version = version;
     if (targetUrl != null) result.targetUrl = targetUrl;
     if (sig != null) result.sig = sig;
@@ -257,16 +265,16 @@ class GetHuyaSegmentRequest extends $pb.GeneratedMessage {
 
   factory GetHuyaSegmentRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetHuyaSegmentRequest()..mergeFromBuffer(data, registry);
   factory GetHuyaSegmentRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetHuyaSegmentRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetHuyaSegmentRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.huya'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetHuyaSegmentRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'targetUrl')
     ..aOS(3, _omitFieldNames ? '' : 'sig')
@@ -289,12 +297,16 @@ class GetHuyaSegmentRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetHuyaSegmentRequest() / GetHuyaSegmentRequest.new instead')
   static GetHuyaSegmentRequest create() => GetHuyaSegmentRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetHuyaSegmentRequest._();
   @$core.override
-  GetHuyaSegmentRequest createEmptyInstance() => create();
+  GetHuyaSegmentRequest createEmptyInstance() => GetHuyaSegmentRequest._();
   @$core.pragma('dart2js:noInline')
   static GetHuyaSegmentRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetHuyaSegmentRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<GetHuyaSegmentRequest>(
+          GetHuyaSegmentRequest.$_createMessage);
   static GetHuyaSegmentRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -374,7 +386,7 @@ class HuyaSegmentResponse extends $pb.GeneratedMessage {
   factory HuyaSegmentResponse({
     $0.StreamChunk? chunk,
   }) {
-    final result = create();
+    final result = HuyaSegmentResponse._();
     if (chunk != null) result.chunk = chunk;
     return result;
   }
@@ -383,18 +395,18 @@ class HuyaSegmentResponse extends $pb.GeneratedMessage {
 
   factory HuyaSegmentResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      HuyaSegmentResponse()..mergeFromBuffer(data, registry);
   factory HuyaSegmentResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      HuyaSegmentResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'HuyaSegmentResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.huya'),
-      createEmptyInstance: create)
+      createEmptyInstance: HuyaSegmentResponse.$_createMessage)
     ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
-        subBuilder: $0.StreamChunk.create)
+        subBuilder: $0.StreamChunk.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -408,12 +420,16 @@ class HuyaSegmentResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core
+      .Deprecated('Use HuyaSegmentResponse() / HuyaSegmentResponse.new instead')
   static HuyaSegmentResponse create() => HuyaSegmentResponse._();
+  static $pb.GeneratedMessage $_createMessage() => HuyaSegmentResponse._();
   @$core.override
-  HuyaSegmentResponse createEmptyInstance() => create();
+  HuyaSegmentResponse createEmptyInstance() => HuyaSegmentResponse._();
   @$core.pragma('dart2js:noInline')
   static HuyaSegmentResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<HuyaSegmentResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<HuyaSegmentResponse>(
+          HuyaSegmentResponse.$_createMessage);
   static HuyaSegmentResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -438,7 +454,7 @@ class WatchHuyaDanmakuRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
   }) {
-    final result = create();
+    final result = WatchHuyaDanmakuRequest._();
     if (version != null) result.version = version;
     if (modeName != null) result.modeName = modeName;
     if (mediaIndex != null) result.mediaIndex = mediaIndex;
@@ -453,16 +469,16 @@ class WatchHuyaDanmakuRequest extends $pb.GeneratedMessage {
 
   factory WatchHuyaDanmakuRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      WatchHuyaDanmakuRequest()..mergeFromBuffer(data, registry);
   factory WatchHuyaDanmakuRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      WatchHuyaDanmakuRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'WatchHuyaDanmakuRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.huya'),
-      createEmptyInstance: create)
+      createEmptyInstance: WatchHuyaDanmakuRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'version')
     ..aOS(2, _omitFieldNames ? '' : 'modeName')
     ..aI(3, _omitFieldNames ? '' : 'mediaIndex', fieldType: $pb.PbFieldType.OU3)
@@ -484,12 +500,16 @@ class WatchHuyaDanmakuRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use WatchHuyaDanmakuRequest() / WatchHuyaDanmakuRequest.new instead')
   static WatchHuyaDanmakuRequest create() => WatchHuyaDanmakuRequest._();
+  static $pb.GeneratedMessage $_createMessage() => WatchHuyaDanmakuRequest._();
   @$core.override
-  WatchHuyaDanmakuRequest createEmptyInstance() => create();
+  WatchHuyaDanmakuRequest createEmptyInstance() => WatchHuyaDanmakuRequest._();
   @$core.pragma('dart2js:noInline')
   static WatchHuyaDanmakuRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<WatchHuyaDanmakuRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<WatchHuyaDanmakuRequest>(
+          WatchHuyaDanmakuRequest.$_createMessage);
   static WatchHuyaDanmakuRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -566,7 +586,7 @@ class HuyaDanmakuEvent extends $pb.GeneratedMessage {
     $core.String? avatarUrl,
     $fixnum.Int64? sentAtMs,
   }) {
-    final result = create();
+    final result = HuyaDanmakuEvent._();
     if (id != null) result.id = id;
     if (userId != null) result.userId = userId;
     if (userName != null) result.userName = userName;
@@ -581,16 +601,16 @@ class HuyaDanmakuEvent extends $pb.GeneratedMessage {
 
   factory HuyaDanmakuEvent.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      HuyaDanmakuEvent()..mergeFromBuffer(data, registry);
   factory HuyaDanmakuEvent.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      HuyaDanmakuEvent()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'HuyaDanmakuEvent',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.playback_provider.huya'),
-      createEmptyInstance: create)
+      createEmptyInstance: HuyaDanmakuEvent.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'id')
     ..aOS(2, _omitFieldNames ? '' : 'userId')
     ..aOS(3, _omitFieldNames ? '' : 'userName')
@@ -613,12 +633,15 @@ class HuyaDanmakuEvent extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use HuyaDanmakuEvent() / HuyaDanmakuEvent.new instead')
   static HuyaDanmakuEvent create() => HuyaDanmakuEvent._();
+  static $pb.GeneratedMessage $_createMessage() => HuyaDanmakuEvent._();
   @$core.override
-  HuyaDanmakuEvent createEmptyInstance() => create();
+  HuyaDanmakuEvent createEmptyInstance() => HuyaDanmakuEvent._();
   @$core.pragma('dart2js:noInline')
-  static HuyaDanmakuEvent getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<HuyaDanmakuEvent>(create);
+  static HuyaDanmakuEvent getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<HuyaDanmakuEvent>(
+          HuyaDanmakuEvent.$_createMessage);
   static HuyaDanmakuEvent? _defaultInstance;
 
   @$pb.TagNumber(1)

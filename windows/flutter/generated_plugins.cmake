@@ -6,11 +6,11 @@ list(APPEND FLUTTER_PLUGIN_LIST
   desktop_webview_window
   flutter_webrtc
   media_kit_libs_windows_video
-  media_kit_video
   passkeys_windows
   screen_brightness_windows
   url_launcher_windows
   volume_controller
+  media_kit_video
   window_to_front
 )
 

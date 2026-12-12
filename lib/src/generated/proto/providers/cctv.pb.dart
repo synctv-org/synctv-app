@@ -27,7 +27,7 @@ class ResolveRequest extends $pb.GeneratedMessage {
     $core.String? resource,
     $core.String? instanceName,
   }) {
-    final result = create();
+    final result = ResolveRequest._();
     if (resource != null) result.resource = resource;
     if (instanceName != null) result.instanceName = instanceName;
     return result;
@@ -37,16 +37,16 @@ class ResolveRequest extends $pb.GeneratedMessage {
 
   factory ResolveRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ResolveRequest()..mergeFromBuffer(data, registry);
   factory ResolveRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ResolveRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ResolveRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.cctv'),
-      createEmptyInstance: create)
+      createEmptyInstance: ResolveRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'resource')
     ..aOS(2, _omitFieldNames ? '' : 'instanceName')
     ..hasRequiredFields = false;
@@ -62,12 +62,15 @@ class ResolveRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ResolveRequest() / ResolveRequest.new instead')
   static ResolveRequest create() => ResolveRequest._();
+  static $pb.GeneratedMessage $_createMessage() => ResolveRequest._();
   @$core.override
-  ResolveRequest createEmptyInstance() => create();
+  ResolveRequest createEmptyInstance() => ResolveRequest._();
   @$core.pragma('dart2js:noInline')
-  static ResolveRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ResolveRequest>(create);
+  static ResolveRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ResolveRequest>(
+          ResolveRequest.$_createMessage);
   static ResolveRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -96,7 +99,7 @@ class Chapter extends $pb.GeneratedMessage {
     $fixnum.Int64? startMs,
     $fixnum.Int64? endMs,
   }) {
-    final result = create();
+    final result = Chapter._();
     if (id != null) result.id = id;
     if (title != null) result.title = title;
     if (startMs != null) result.startMs = startMs;
@@ -108,16 +111,16 @@ class Chapter extends $pb.GeneratedMessage {
 
   factory Chapter.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Chapter()..mergeFromBuffer(data, registry);
   factory Chapter.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Chapter()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Chapter',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.cctv'),
-      createEmptyInstance: create)
+      createEmptyInstance: Chapter.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'id')
     ..aOS(2, _omitFieldNames ? '' : 'title')
     ..a<$fixnum.Int64>(3, _omitFieldNames ? '' : 'startMs', $pb.PbFieldType.OU6,
@@ -136,12 +139,14 @@ class Chapter extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Chapter() / Chapter.new instead')
   static Chapter create() => Chapter._();
+  static $pb.GeneratedMessage $_createMessage() => Chapter._();
   @$core.override
-  Chapter createEmptyInstance() => create();
+  Chapter createEmptyInstance() => Chapter._();
   @$core.pragma('dart2js:noInline')
-  static Chapter getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Chapter>(create);
+  static Chapter getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<Chapter>(Chapter.$_createMessage);
   static Chapter? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -197,7 +202,7 @@ class Metadata extends $pb.GeneratedMessage {
     $core.Iterable<Chapter>? chapters,
     $core.bool? protected,
   }) {
-    final result = create();
+    final result = Metadata._();
     if (videoId != null) result.videoId = videoId;
     if (title != null) result.title = title;
     if (description != null) result.description = description;
@@ -218,16 +223,16 @@ class Metadata extends $pb.GeneratedMessage {
 
   factory Metadata.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Metadata()..mergeFromBuffer(data, registry);
   factory Metadata.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Metadata()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Metadata',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.cctv'),
-      createEmptyInstance: create)
+      createEmptyInstance: Metadata.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'videoId')
     ..aOS(2, _omitFieldNames ? '' : 'title')
     ..aOS(3, _omitFieldNames ? '' : 'description')
@@ -240,7 +245,7 @@ class Metadata extends $pb.GeneratedMessage {
     ..aD(10, _omitFieldNames ? '' : 'durationSeconds')
     ..aInt64(11, _omitFieldNames ? '' : 'publishedAt')
     ..pPM<Chapter>(12, _omitFieldNames ? '' : 'chapters',
-        subBuilder: Chapter.create)
+        subBuilder: Chapter.$_createMessage)
     ..aOB(13, _omitFieldNames ? '' : 'protected')
     ..hasRequiredFields = false;
 
@@ -254,12 +259,14 @@ class Metadata extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Metadata() / Metadata.new instead')
   static Metadata create() => Metadata._();
+  static $pb.GeneratedMessage $_createMessage() => Metadata._();
   @$core.override
-  Metadata createEmptyInstance() => create();
+  Metadata createEmptyInstance() => Metadata._();
   @$core.pragma('dart2js:noInline')
-  static Metadata getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Metadata>(create);
+  static Metadata getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<Metadata>(Metadata.$_createMessage);
   static Metadata? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -373,7 +380,7 @@ class Stream extends $pb.GeneratedMessage {
     $core.String? name,
     StreamKind? kind,
   }) {
-    final result = create();
+    final result = Stream._();
     if (name != null) result.name = name;
     if (kind != null) result.kind = kind;
     return result;
@@ -383,16 +390,16 @@ class Stream extends $pb.GeneratedMessage {
 
   factory Stream.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Stream()..mergeFromBuffer(data, registry);
   factory Stream.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Stream()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Stream',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.cctv'),
-      createEmptyInstance: create)
+      createEmptyInstance: Stream.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aE<StreamKind>(2, _omitFieldNames ? '' : 'kind',
         enumValues: StreamKind.values)
@@ -408,12 +415,14 @@ class Stream extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Stream() / Stream.new instead')
   static Stream create() => Stream._();
+  static $pb.GeneratedMessage $_createMessage() => Stream._();
   @$core.override
-  Stream createEmptyInstance() => create();
+  Stream createEmptyInstance() => Stream._();
   @$core.pragma('dart2js:noInline')
-  static Stream getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Stream>(create);
+  static Stream getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<Stream>(Stream.$_createMessage);
   static Stream? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -441,7 +450,7 @@ class ResolveResponse extends $pb.GeneratedMessage {
     $core.Iterable<Stream>? streams,
     $0.DiscoveredSource? source,
   }) {
-    final result = create();
+    final result = ResolveResponse._();
     if (metadata != null) result.metadata = metadata;
     if (streams != null) result.streams.addAll(streams);
     if (source != null) result.source = source;
@@ -452,22 +461,22 @@ class ResolveResponse extends $pb.GeneratedMessage {
 
   factory ResolveResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ResolveResponse()..mergeFromBuffer(data, registry);
   factory ResolveResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ResolveResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ResolveResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.cctv'),
-      createEmptyInstance: create)
+      createEmptyInstance: ResolveResponse.$_createMessage)
     ..aOM<Metadata>(1, _omitFieldNames ? '' : 'metadata',
-        subBuilder: Metadata.create)
+        subBuilder: Metadata.$_createMessage)
     ..pPM<Stream>(2, _omitFieldNames ? '' : 'streams',
-        subBuilder: Stream.create)
+        subBuilder: Stream.$_createMessage)
     ..aOM<$0.DiscoveredSource>(3, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -481,12 +490,15 @@ class ResolveResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ResolveResponse() / ResolveResponse.new instead')
   static ResolveResponse create() => ResolveResponse._();
+  static $pb.GeneratedMessage $_createMessage() => ResolveResponse._();
   @$core.override
-  ResolveResponse createEmptyInstance() => create();
+  ResolveResponse createEmptyInstance() => ResolveResponse._();
   @$core.pragma('dart2js:noInline')
-  static ResolveResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ResolveResponse>(create);
+  static ResolveResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ResolveResponse>(
+          ResolveResponse.$_createMessage);
   static ResolveResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

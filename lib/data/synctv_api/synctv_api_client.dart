@@ -963,10 +963,10 @@ class SyncTvApiClient {
   }
 
   static final Set<String> _sourceConfigWrapperFields = {
-    ...source_config.MediaSourceConfig.create().info_.sortedByTag.map(
+    ...source_config.MediaSourceConfig().info_.sortedByTag.map(
       (field) => field.name,
     ),
-    ...source_config.PlaylistSourceConfig.create().info_.sortedByTag.map(
+    ...source_config.PlaylistSourceConfig().info_.sortedByTag.map(
       (field) => field.name,
     ),
   };
@@ -1209,7 +1209,7 @@ class SyncTvApiClient {
       case 'observed':
         final normalized = _normalizeProtoJson(
           decoded,
-          client.ResourceObserved.create(),
+          client.ResourceObserved(),
         );
         final observed = client.ResourceObserved()
           ..mergeFromProto3Json(
@@ -1221,10 +1221,7 @@ class SyncTvApiClient {
         _setWatchObserved(message, observed);
         return message;
       case 'changed':
-        final normalized = _normalizeProtoJson(
-          decoded,
-          client.ResourceEvent.create(),
-        );
+        final normalized = _normalizeProtoJson(decoded, client.ResourceEvent());
         final changed = client.ResourceEvent()
           ..mergeFromProto3Json(
             normalized,
@@ -1237,7 +1234,7 @@ class SyncTvApiClient {
       case 'error':
         final normalized = _normalizeProtoJson(
           decoded,
-          client.ResourceObserveError.create(),
+          client.ResourceObserveError(),
         );
         final error = client.ResourceObserveError()
           ..mergeFromProto3Json(

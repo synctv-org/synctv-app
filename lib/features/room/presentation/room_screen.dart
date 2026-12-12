@@ -76,6 +76,7 @@ import 'package:synctv_app/core/presentation/image/local_image_picker.dart';
 import 'package:synctv_app/core/presentation/dialogs/app_dialogs.dart';
 import 'package:synctv_app/core/presentation/media_provider_brand.dart';
 import 'package:synctv_app/core/presentation/media_variant_label.dart';
+import 'package:synctv_app/core/presentation/motion_preference.dart';
 import 'package:synctv_app/features/room/domain/chat_reactions.dart';
 import 'package:synctv_app/features/room/presentation/playback_danmaku.dart';
 import 'package:synctv_app/features/room/presentation/playback_error_messages.dart';
@@ -275,7 +276,7 @@ class _RoomCollaborationTabButton extends StatelessWidget {
                     bottom: 0,
                     child: IgnorePointer(
                       child: AppAnimatedPanelSurface(
-                        duration: MediaQuery.disableAnimationsOf(context)
+                        duration: prefersReducedMotion(context)
                             ? Duration.zero
                             : const Duration(milliseconds: 160),
                         height: selected ? 2 : 0,

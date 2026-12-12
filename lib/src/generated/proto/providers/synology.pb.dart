@@ -31,7 +31,7 @@ class LoginRequest extends $pb.GeneratedMessage {
     $core.String? deviceName,
     $core.String? instanceName,
   }) {
-    final result = create();
+    final result = LoginRequest._();
     if (endpoint != null) result.endpoint = endpoint;
     if (username != null) result.username = username;
     if (password != null) result.password = password;
@@ -45,16 +45,16 @@ class LoginRequest extends $pb.GeneratedMessage {
 
   factory LoginRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LoginRequest()..mergeFromBuffer(data, registry);
   factory LoginRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LoginRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'LoginRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: LoginRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'endpoint')
     ..aOS(2, _omitFieldNames ? '' : 'username')
     ..aOS(3, _omitFieldNames ? '' : 'password')
@@ -74,12 +74,15 @@ class LoginRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use LoginRequest() / LoginRequest.new instead')
   static LoginRequest create() => LoginRequest._();
+  static $pb.GeneratedMessage $_createMessage() => LoginRequest._();
   @$core.override
-  LoginRequest createEmptyInstance() => create();
+  LoginRequest createEmptyInstance() => LoginRequest._();
   @$core.pragma('dart2js:noInline')
-  static LoginRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<LoginRequest>(create);
+  static LoginRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<LoginRequest>(
+          LoginRequest.$_createMessage);
   static LoginRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -142,7 +145,7 @@ class LoginResponse extends $pb.GeneratedMessage {
     $core.String? serverId,
     $core.bool? videoStationAvailable,
   }) {
-    final result = create();
+    final result = LoginResponse._();
     if (serverId != null) result.serverId = serverId;
     if (videoStationAvailable != null)
       result.videoStationAvailable = videoStationAvailable;
@@ -153,16 +156,16 @@ class LoginResponse extends $pb.GeneratedMessage {
 
   factory LoginResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LoginResponse()..mergeFromBuffer(data, registry);
   factory LoginResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LoginResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'LoginResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: LoginResponse.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOB(2, _omitFieldNames ? '' : 'videoStationAvailable')
     ..hasRequiredFields = false;
@@ -178,12 +181,15 @@ class LoginResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use LoginResponse() / LoginResponse.new instead')
   static LoginResponse create() => LoginResponse._();
+  static $pb.GeneratedMessage $_createMessage() => LoginResponse._();
   @$core.override
-  LoginResponse createEmptyInstance() => create();
+  LoginResponse createEmptyInstance() => LoginResponse._();
   @$core.pragma('dart2js:noInline')
-  static LoginResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<LoginResponse>(create);
+  static LoginResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<LoginResponse>(
+          LoginResponse.$_createMessage);
   static LoginResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -214,7 +220,7 @@ class ListFilesRequest extends $pb.GeneratedMessage {
     $core.String? search,
     $core.String? instanceName,
   }) {
-    final result = create();
+    final result = ListFilesRequest._();
     if (serverId != null) result.serverId = serverId;
     if (path != null) result.path = path;
     if (page != null) result.page = page;
@@ -228,16 +234,16 @@ class ListFilesRequest extends $pb.GeneratedMessage {
 
   factory ListFilesRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListFilesRequest()..mergeFromBuffer(data, registry);
   factory ListFilesRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListFilesRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListFilesRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListFilesRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOS(2, _omitFieldNames ? '' : 'path')
     ..a<$fixnum.Int64>(3, _omitFieldNames ? '' : 'page', $pb.PbFieldType.OU6,
@@ -258,12 +264,15 @@ class ListFilesRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ListFilesRequest() / ListFilesRequest.new instead')
   static ListFilesRequest create() => ListFilesRequest._();
+  static $pb.GeneratedMessage $_createMessage() => ListFilesRequest._();
   @$core.override
-  ListFilesRequest createEmptyInstance() => create();
+  ListFilesRequest createEmptyInstance() => ListFilesRequest._();
   @$core.pragma('dart2js:noInline')
-  static ListFilesRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListFilesRequest>(create);
+  static ListFilesRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ListFilesRequest>(
+          ListFilesRequest.$_createMessage);
   static ListFilesRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -332,7 +341,7 @@ class FileItem extends $pb.GeneratedMessage {
     $core.String? fileType,
     $0.DiscoveredSource? source,
   }) {
-    final result = create();
+    final result = FileItem._();
     if (name != null) result.name = name;
     if (path != null) result.path = path;
     if (isDir != null) result.isDir = isDir;
@@ -348,16 +357,16 @@ class FileItem extends $pb.GeneratedMessage {
 
   factory FileItem.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      FileItem()..mergeFromBuffer(data, registry);
   factory FileItem.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      FileItem()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'FileItem',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: FileItem.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'path')
     ..aOB(3, _omitFieldNames ? '' : 'isDir')
@@ -371,7 +380,7 @@ class FileItem extends $pb.GeneratedMessage {
         defaultOrMaker: $fixnum.Int64.ZERO)
     ..aOS(7, _omitFieldNames ? '' : 'fileType')
     ..aOM<$0.DiscoveredSource>(8, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -384,12 +393,14 @@ class FileItem extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use FileItem() / FileItem.new instead')
   static FileItem create() => FileItem._();
+  static $pb.GeneratedMessage $_createMessage() => FileItem._();
   @$core.override
-  FileItem createEmptyInstance() => create();
+  FileItem createEmptyInstance() => FileItem._();
   @$core.pragma('dart2js:noInline')
-  static FileItem getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<FileItem>(create);
+  static FileItem getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<FileItem>(FileItem.$_createMessage);
   static FileItem? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -475,7 +486,7 @@ class ListFilesResponse extends $pb.GeneratedMessage {
     $core.bool? hasMore,
     $0.DiscoveredSource? source,
   }) {
-    final result = create();
+    final result = ListFilesResponse._();
     if (items != null) result.items.addAll(items);
     if (total != null) result.total = total;
     if (page != null) result.page = page;
@@ -488,25 +499,25 @@ class ListFilesResponse extends $pb.GeneratedMessage {
 
   factory ListFilesResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListFilesResponse()..mergeFromBuffer(data, registry);
   factory ListFilesResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListFilesResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListFilesResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListFilesResponse.$_createMessage)
     ..pPM<FileItem>(1, _omitFieldNames ? '' : 'items',
-        subBuilder: FileItem.create)
+        subBuilder: FileItem.$_createMessage)
     ..a<$fixnum.Int64>(2, _omitFieldNames ? '' : 'total', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
     ..a<$fixnum.Int64>(3, _omitFieldNames ? '' : 'page', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
     ..aOB(4, _omitFieldNames ? '' : 'hasMore')
     ..aOM<$0.DiscoveredSource>(5, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -520,12 +531,15 @@ class ListFilesResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ListFilesResponse() / ListFilesResponse.new instead')
   static ListFilesResponse create() => ListFilesResponse._();
+  static $pb.GeneratedMessage $_createMessage() => ListFilesResponse._();
   @$core.override
-  ListFilesResponse createEmptyInstance() => create();
+  ListFilesResponse createEmptyInstance() => ListFilesResponse._();
   @$core.pragma('dart2js:noInline')
-  static ListFilesResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListFilesResponse>(create);
+  static ListFilesResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ListFilesResponse>(
+          ListFilesResponse.$_createMessage);
   static ListFilesResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -575,7 +589,7 @@ class ListLibrariesRequest extends $pb.GeneratedMessage {
     $core.String? serverId,
     $core.String? instanceName,
   }) {
-    final result = create();
+    final result = ListLibrariesRequest._();
     if (serverId != null) result.serverId = serverId;
     if (instanceName != null) result.instanceName = instanceName;
     return result;
@@ -585,16 +599,16 @@ class ListLibrariesRequest extends $pb.GeneratedMessage {
 
   factory ListLibrariesRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListLibrariesRequest()..mergeFromBuffer(data, registry);
   factory ListLibrariesRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListLibrariesRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListLibrariesRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListLibrariesRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOS(2, _omitFieldNames ? '' : 'instanceName')
     ..hasRequiredFields = false;
@@ -610,12 +624,16 @@ class ListLibrariesRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListLibrariesRequest() / ListLibrariesRequest.new instead')
   static ListLibrariesRequest create() => ListLibrariesRequest._();
+  static $pb.GeneratedMessage $_createMessage() => ListLibrariesRequest._();
   @$core.override
-  ListLibrariesRequest createEmptyInstance() => create();
+  ListLibrariesRequest createEmptyInstance() => ListLibrariesRequest._();
   @$core.pragma('dart2js:noInline')
   static ListLibrariesRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListLibrariesRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListLibrariesRequest>(
+          ListLibrariesRequest.$_createMessage);
   static ListLibrariesRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -645,7 +663,7 @@ class VideoLibrary extends $pb.GeneratedMessage {
     $core.bool? isPublic,
     $core.bool? visible,
   }) {
-    final result = create();
+    final result = VideoLibrary._();
     if (id != null) result.id = id;
     if (title != null) result.title = title;
     if (libraryType != null) result.libraryType = libraryType;
@@ -658,16 +676,16 @@ class VideoLibrary extends $pb.GeneratedMessage {
 
   factory VideoLibrary.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      VideoLibrary()..mergeFromBuffer(data, registry);
   factory VideoLibrary.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      VideoLibrary()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'VideoLibrary',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: VideoLibrary.$_createMessage)
     ..aInt64(1, _omitFieldNames ? '' : 'id')
     ..aOS(2, _omitFieldNames ? '' : 'title')
     ..aOS(3, _omitFieldNames ? '' : 'libraryType')
@@ -686,12 +704,15 @@ class VideoLibrary extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use VideoLibrary() / VideoLibrary.new instead')
   static VideoLibrary create() => VideoLibrary._();
+  static $pb.GeneratedMessage $_createMessage() => VideoLibrary._();
   @$core.override
-  VideoLibrary createEmptyInstance() => create();
+  VideoLibrary createEmptyInstance() => VideoLibrary._();
   @$core.pragma('dart2js:noInline')
-  static VideoLibrary getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<VideoLibrary>(create);
+  static VideoLibrary getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<VideoLibrary>(
+          VideoLibrary.$_createMessage);
   static VideoLibrary? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -744,7 +765,7 @@ class ListLibrariesResponse extends $pb.GeneratedMessage {
   factory ListLibrariesResponse({
     $core.Iterable<VideoLibrary>? libraries,
   }) {
-    final result = create();
+    final result = ListLibrariesResponse._();
     if (libraries != null) result.libraries.addAll(libraries);
     return result;
   }
@@ -753,18 +774,18 @@ class ListLibrariesResponse extends $pb.GeneratedMessage {
 
   factory ListLibrariesResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListLibrariesResponse()..mergeFromBuffer(data, registry);
   factory ListLibrariesResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListLibrariesResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListLibrariesResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListLibrariesResponse.$_createMessage)
     ..pPM<VideoLibrary>(1, _omitFieldNames ? '' : 'libraries',
-        subBuilder: VideoLibrary.create)
+        subBuilder: VideoLibrary.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -779,12 +800,16 @@ class ListLibrariesResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListLibrariesResponse() / ListLibrariesResponse.new instead')
   static ListLibrariesResponse create() => ListLibrariesResponse._();
+  static $pb.GeneratedMessage $_createMessage() => ListLibrariesResponse._();
   @$core.override
-  ListLibrariesResponse createEmptyInstance() => create();
+  ListLibrariesResponse createEmptyInstance() => ListLibrariesResponse._();
   @$core.pragma('dart2js:noInline')
   static ListLibrariesResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListLibrariesResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListLibrariesResponse>(
+          ListLibrariesResponse.$_createMessage);
   static ListLibrariesResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -800,7 +825,7 @@ class ListMoviesRequest extends $pb.GeneratedMessage {
     $core.String? search,
     $core.String? instanceName,
   }) {
-    final result = create();
+    final result = ListMoviesRequest._();
     if (serverId != null) result.serverId = serverId;
     if (libraryId != null) result.libraryId = libraryId;
     if (page != null) result.page = page;
@@ -814,16 +839,16 @@ class ListMoviesRequest extends $pb.GeneratedMessage {
 
   factory ListMoviesRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListMoviesRequest()..mergeFromBuffer(data, registry);
   factory ListMoviesRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListMoviesRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListMoviesRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListMoviesRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aInt64(2, _omitFieldNames ? '' : 'libraryId')
     ..a<$fixnum.Int64>(3, _omitFieldNames ? '' : 'page', $pb.PbFieldType.OU6,
@@ -844,12 +869,15 @@ class ListMoviesRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ListMoviesRequest() / ListMoviesRequest.new instead')
   static ListMoviesRequest create() => ListMoviesRequest._();
+  static $pb.GeneratedMessage $_createMessage() => ListMoviesRequest._();
   @$core.override
-  ListMoviesRequest createEmptyInstance() => create();
+  ListMoviesRequest createEmptyInstance() => ListMoviesRequest._();
   @$core.pragma('dart2js:noInline')
-  static ListMoviesRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListMoviesRequest>(create);
+  static ListMoviesRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<ListMoviesRequest>(
+          ListMoviesRequest.$_createMessage);
   static ListMoviesRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -916,7 +944,7 @@ class ListTvShowsRequest extends $pb.GeneratedMessage {
     $core.String? search,
     $core.String? instanceName,
   }) {
-    final result = create();
+    final result = ListTvShowsRequest._();
     if (serverId != null) result.serverId = serverId;
     if (libraryId != null) result.libraryId = libraryId;
     if (page != null) result.page = page;
@@ -930,16 +958,16 @@ class ListTvShowsRequest extends $pb.GeneratedMessage {
 
   factory ListTvShowsRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListTvShowsRequest()..mergeFromBuffer(data, registry);
   factory ListTvShowsRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListTvShowsRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListTvShowsRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListTvShowsRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aInt64(2, _omitFieldNames ? '' : 'libraryId')
     ..a<$fixnum.Int64>(3, _omitFieldNames ? '' : 'page', $pb.PbFieldType.OU6,
@@ -960,12 +988,15 @@ class ListTvShowsRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use ListTvShowsRequest() / ListTvShowsRequest.new instead')
   static ListTvShowsRequest create() => ListTvShowsRequest._();
+  static $pb.GeneratedMessage $_createMessage() => ListTvShowsRequest._();
   @$core.override
-  ListTvShowsRequest createEmptyInstance() => create();
+  ListTvShowsRequest createEmptyInstance() => ListTvShowsRequest._();
   @$core.pragma('dart2js:noInline')
   static ListTvShowsRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListTvShowsRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListTvShowsRequest>(
+          ListTvShowsRequest.$_createMessage);
   static ListTvShowsRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1033,7 +1064,7 @@ class ListEpisodesRequest extends $pb.GeneratedMessage {
     $core.String? search,
     $core.String? instanceName,
   }) {
-    final result = create();
+    final result = ListEpisodesRequest._();
     if (serverId != null) result.serverId = serverId;
     if (libraryId != null) result.libraryId = libraryId;
     if (tvShowId != null) result.tvShowId = tvShowId;
@@ -1048,16 +1079,16 @@ class ListEpisodesRequest extends $pb.GeneratedMessage {
 
   factory ListEpisodesRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListEpisodesRequest()..mergeFromBuffer(data, registry);
   factory ListEpisodesRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListEpisodesRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListEpisodesRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListEpisodesRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aInt64(2, _omitFieldNames ? '' : 'libraryId')
     ..aInt64(3, _omitFieldNames ? '' : 'tvShowId')
@@ -1079,12 +1110,16 @@ class ListEpisodesRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core
+      .Deprecated('Use ListEpisodesRequest() / ListEpisodesRequest.new instead')
   static ListEpisodesRequest create() => ListEpisodesRequest._();
+  static $pb.GeneratedMessage $_createMessage() => ListEpisodesRequest._();
   @$core.override
-  ListEpisodesRequest createEmptyInstance() => create();
+  ListEpisodesRequest createEmptyInstance() => ListEpisodesRequest._();
   @$core.pragma('dart2js:noInline')
   static ListEpisodesRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListEpisodesRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListEpisodesRequest>(
+          ListEpisodesRequest.$_createMessage);
   static ListEpisodesRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1160,7 +1195,7 @@ class ListHomeVideosRequest extends $pb.GeneratedMessage {
     $core.String? search,
     $core.String? instanceName,
   }) {
-    final result = create();
+    final result = ListHomeVideosRequest._();
     if (serverId != null) result.serverId = serverId;
     if (libraryId != null) result.libraryId = libraryId;
     if (page != null) result.page = page;
@@ -1174,16 +1209,16 @@ class ListHomeVideosRequest extends $pb.GeneratedMessage {
 
   factory ListHomeVideosRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListHomeVideosRequest()..mergeFromBuffer(data, registry);
   factory ListHomeVideosRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListHomeVideosRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListHomeVideosRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListHomeVideosRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aInt64(2, _omitFieldNames ? '' : 'libraryId')
     ..a<$fixnum.Int64>(3, _omitFieldNames ? '' : 'page', $pb.PbFieldType.OU6,
@@ -1205,12 +1240,16 @@ class ListHomeVideosRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListHomeVideosRequest() / ListHomeVideosRequest.new instead')
   static ListHomeVideosRequest create() => ListHomeVideosRequest._();
+  static $pb.GeneratedMessage $_createMessage() => ListHomeVideosRequest._();
   @$core.override
-  ListHomeVideosRequest createEmptyInstance() => create();
+  ListHomeVideosRequest createEmptyInstance() => ListHomeVideosRequest._();
   @$core.pragma('dart2js:noInline')
   static ListHomeVideosRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListHomeVideosRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListHomeVideosRequest>(
+          ListHomeVideosRequest.$_createMessage);
   static ListHomeVideosRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1277,7 +1316,7 @@ class ListTvRecordingsRequest extends $pb.GeneratedMessage {
     $core.String? search,
     $core.String? instanceName,
   }) {
-    final result = create();
+    final result = ListTvRecordingsRequest._();
     if (serverId != null) result.serverId = serverId;
     if (libraryId != null) result.libraryId = libraryId;
     if (page != null) result.page = page;
@@ -1291,16 +1330,16 @@ class ListTvRecordingsRequest extends $pb.GeneratedMessage {
 
   factory ListTvRecordingsRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListTvRecordingsRequest()..mergeFromBuffer(data, registry);
   factory ListTvRecordingsRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListTvRecordingsRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListTvRecordingsRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListTvRecordingsRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aInt64(2, _omitFieldNames ? '' : 'libraryId')
     ..a<$fixnum.Int64>(3, _omitFieldNames ? '' : 'page', $pb.PbFieldType.OU6,
@@ -1322,12 +1361,16 @@ class ListTvRecordingsRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListTvRecordingsRequest() / ListTvRecordingsRequest.new instead')
   static ListTvRecordingsRequest create() => ListTvRecordingsRequest._();
+  static $pb.GeneratedMessage $_createMessage() => ListTvRecordingsRequest._();
   @$core.override
-  ListTvRecordingsRequest createEmptyInstance() => create();
+  ListTvRecordingsRequest createEmptyInstance() => ListTvRecordingsRequest._();
   @$core.pragma('dart2js:noInline')
   static ListTvRecordingsRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListTvRecordingsRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListTvRecordingsRequest>(
+          ListTvRecordingsRequest.$_createMessage);
   static ListTvRecordingsRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1405,7 +1448,7 @@ class VideoFile extends $pb.GeneratedMessage {
     $core.int? audioFrequencyHz,
     $core.bool? conversionProduced,
   }) {
-    final result = create();
+    final result = VideoFile._();
     if (id != null) result.id = id;
     if (path != null) result.path = path;
     if (size != null) result.size = size;
@@ -1433,16 +1476,16 @@ class VideoFile extends $pb.GeneratedMessage {
 
   factory VideoFile.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      VideoFile()..mergeFromBuffer(data, registry);
   factory VideoFile.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      VideoFile()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'VideoFile',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: VideoFile.$_createMessage)
     ..aInt64(1, _omitFieldNames ? '' : 'id')
     ..aOS(2, _omitFieldNames ? '' : 'path')
     ..a<$fixnum.Int64>(3, _omitFieldNames ? '' : 'size', $pb.PbFieldType.OU6,
@@ -1487,12 +1530,14 @@ class VideoFile extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use VideoFile() / VideoFile.new instead')
   static VideoFile create() => VideoFile._();
+  static $pb.GeneratedMessage $_createMessage() => VideoFile._();
   @$core.override
-  VideoFile createEmptyInstance() => create();
+  VideoFile createEmptyInstance() => VideoFile._();
   @$core.pragma('dart2js:noInline')
-  static VideoFile getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<VideoFile>(create);
+  static VideoFile getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<VideoFile>(VideoFile.$_createMessage);
   static VideoFile? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1677,7 +1722,7 @@ class VideoItem extends $pb.GeneratedMessage {
     $core.Iterable<VideoFile>? files,
     $0.DiscoveredSource? source,
   }) {
-    final result = create();
+    final result = VideoItem._();
     if (id != null) result.id = id;
     if (libraryId != null) result.libraryId = libraryId;
     if (kind != null) result.kind = kind;
@@ -1711,16 +1756,16 @@ class VideoItem extends $pb.GeneratedMessage {
 
   factory VideoItem.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      VideoItem()..mergeFromBuffer(data, registry);
   factory VideoItem.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      VideoItem()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'VideoItem',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: VideoItem.$_createMessage)
     ..aInt64(1, _omitFieldNames ? '' : 'id')
     ..aInt64(2, _omitFieldNames ? '' : 'libraryId')
     ..aE<SynologyVideoEntryKind>(3, _omitFieldNames ? '' : 'kind',
@@ -1746,9 +1791,9 @@ class VideoItem extends $pb.GeneratedMessage {
     ..aOS(22, _omitFieldNames ? '' : 'posterMtime')
     ..aOS(23, _omitFieldNames ? '' : 'backdropMtime')
     ..pPM<VideoFile>(24, _omitFieldNames ? '' : 'files',
-        subBuilder: VideoFile.create)
+        subBuilder: VideoFile.$_createMessage)
     ..aOM<$0.DiscoveredSource>(25, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1761,12 +1806,14 @@ class VideoItem extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use VideoItem() / VideoItem.new instead')
   static VideoItem create() => VideoItem._();
+  static $pb.GeneratedMessage $_createMessage() => VideoItem._();
   @$core.override
-  VideoItem createEmptyInstance() => create();
+  VideoItem createEmptyInstance() => VideoItem._();
   @$core.pragma('dart2js:noInline')
-  static VideoItem getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<VideoItem>(create);
+  static VideoItem getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<VideoItem>(VideoItem.$_createMessage);
   static VideoItem? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1975,7 +2022,7 @@ class ListVideoItemsResponse extends $pb.GeneratedMessage {
     $core.bool? hasMore,
     $0.DiscoveredSource? source,
   }) {
-    final result = create();
+    final result = ListVideoItemsResponse._();
     if (items != null) result.items.addAll(items);
     if (total != null) result.total = total;
     if (page != null) result.page = page;
@@ -1988,25 +2035,25 @@ class ListVideoItemsResponse extends $pb.GeneratedMessage {
 
   factory ListVideoItemsResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      ListVideoItemsResponse()..mergeFromBuffer(data, registry);
   factory ListVideoItemsResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      ListVideoItemsResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'ListVideoItemsResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: ListVideoItemsResponse.$_createMessage)
     ..pPM<VideoItem>(1, _omitFieldNames ? '' : 'items',
-        subBuilder: VideoItem.create)
+        subBuilder: VideoItem.$_createMessage)
     ..a<$fixnum.Int64>(2, _omitFieldNames ? '' : 'total', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
     ..a<$fixnum.Int64>(3, _omitFieldNames ? '' : 'page', $pb.PbFieldType.OU6,
         defaultOrMaker: $fixnum.Int64.ZERO)
     ..aOB(4, _omitFieldNames ? '' : 'hasMore')
     ..aOM<$0.DiscoveredSource>(5, _omitFieldNames ? '' : 'source',
-        subBuilder: $0.DiscoveredSource.create)
+        subBuilder: $0.DiscoveredSource.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -2021,12 +2068,16 @@ class ListVideoItemsResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use ListVideoItemsResponse() / ListVideoItemsResponse.new instead')
   static ListVideoItemsResponse create() => ListVideoItemsResponse._();
+  static $pb.GeneratedMessage $_createMessage() => ListVideoItemsResponse._();
   @$core.override
-  ListVideoItemsResponse createEmptyInstance() => create();
+  ListVideoItemsResponse createEmptyInstance() => ListVideoItemsResponse._();
   @$core.pragma('dart2js:noInline')
   static ListVideoItemsResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<ListVideoItemsResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<ListVideoItemsResponse>(
+          ListVideoItemsResponse.$_createMessage);
   static ListVideoItemsResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2075,7 +2126,7 @@ class LogoutRequest extends $pb.GeneratedMessage {
   factory LogoutRequest({
     $core.String? serverId,
   }) {
-    final result = create();
+    final result = LogoutRequest._();
     if (serverId != null) result.serverId = serverId;
     return result;
   }
@@ -2084,16 +2135,16 @@ class LogoutRequest extends $pb.GeneratedMessage {
 
   factory LogoutRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LogoutRequest()..mergeFromBuffer(data, registry);
   factory LogoutRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LogoutRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'LogoutRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: LogoutRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..hasRequiredFields = false;
 
@@ -2108,12 +2159,15 @@ class LogoutRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use LogoutRequest() / LogoutRequest.new instead')
   static LogoutRequest create() => LogoutRequest._();
+  static $pb.GeneratedMessage $_createMessage() => LogoutRequest._();
   @$core.override
-  LogoutRequest createEmptyInstance() => create();
+  LogoutRequest createEmptyInstance() => LogoutRequest._();
   @$core.pragma('dart2js:noInline')
-  static LogoutRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<LogoutRequest>(create);
+  static LogoutRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<LogoutRequest>(
+          LogoutRequest.$_createMessage);
   static LogoutRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2130,7 +2184,7 @@ class LogoutResponse extends $pb.GeneratedMessage {
   factory LogoutResponse({
     $core.bool? success,
   }) {
-    final result = create();
+    final result = LogoutResponse._();
     if (success != null) result.success = success;
     return result;
   }
@@ -2139,16 +2193,16 @@ class LogoutResponse extends $pb.GeneratedMessage {
 
   factory LogoutResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LogoutResponse()..mergeFromBuffer(data, registry);
   factory LogoutResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LogoutResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'LogoutResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: LogoutResponse.$_createMessage)
     ..aOB(1, _omitFieldNames ? '' : 'success')
     ..hasRequiredFields = false;
 
@@ -2163,12 +2217,15 @@ class LogoutResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use LogoutResponse() / LogoutResponse.new instead')
   static LogoutResponse create() => LogoutResponse._();
+  static $pb.GeneratedMessage $_createMessage() => LogoutResponse._();
   @$core.override
-  LogoutResponse createEmptyInstance() => create();
+  LogoutResponse createEmptyInstance() => LogoutResponse._();
   @$core.pragma('dart2js:noInline')
-  static LogoutResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<LogoutResponse>(create);
+  static LogoutResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<LogoutResponse>(
+          LogoutResponse.$_createMessage);
   static LogoutResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2185,7 +2242,7 @@ class GetBindsRequest extends $pb.GeneratedMessage {
   factory GetBindsRequest({
     $core.String? instanceName,
   }) {
-    final result = create();
+    final result = GetBindsRequest._();
     if (instanceName != null) result.instanceName = instanceName;
     return result;
   }
@@ -2194,16 +2251,16 @@ class GetBindsRequest extends $pb.GeneratedMessage {
 
   factory GetBindsRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetBindsRequest()..mergeFromBuffer(data, registry);
   factory GetBindsRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetBindsRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetBindsRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetBindsRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'instanceName')
     ..hasRequiredFields = false;
 
@@ -2218,12 +2275,15 @@ class GetBindsRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use GetBindsRequest() / GetBindsRequest.new instead')
   static GetBindsRequest create() => GetBindsRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetBindsRequest._();
   @$core.override
-  GetBindsRequest createEmptyInstance() => create();
+  GetBindsRequest createEmptyInstance() => GetBindsRequest._();
   @$core.pragma('dart2js:noInline')
-  static GetBindsRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetBindsRequest>(create);
+  static GetBindsRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<GetBindsRequest>(
+          GetBindsRequest.$_createMessage);
   static GetBindsRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2246,7 +2306,7 @@ class BindInfo extends $pb.GeneratedMessage {
     $fixnum.Int64? createdAt,
     $core.String? providerInstanceName,
   }) {
-    final result = create();
+    final result = BindInfo._();
     if (id != null) result.id = id;
     if (serverId != null) result.serverId = serverId;
     if (endpoint != null) result.endpoint = endpoint;
@@ -2263,16 +2323,16 @@ class BindInfo extends $pb.GeneratedMessage {
 
   factory BindInfo.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      BindInfo()..mergeFromBuffer(data, registry);
   factory BindInfo.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      BindInfo()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'BindInfo',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: BindInfo.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'id')
     ..aOS(2, _omitFieldNames ? '' : 'serverId')
     ..aOS(3, _omitFieldNames ? '' : 'endpoint')
@@ -2292,12 +2352,14 @@ class BindInfo extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use BindInfo() / BindInfo.new instead')
   static BindInfo create() => BindInfo._();
+  static $pb.GeneratedMessage $_createMessage() => BindInfo._();
   @$core.override
-  BindInfo createEmptyInstance() => create();
+  BindInfo createEmptyInstance() => BindInfo._();
   @$core.pragma('dart2js:noInline')
-  static BindInfo getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<BindInfo>(create);
+  static BindInfo getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<BindInfo>(BindInfo.$_createMessage);
   static BindInfo? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2368,7 +2430,7 @@ class GetBindsResponse extends $pb.GeneratedMessage {
   factory GetBindsResponse({
     $core.Iterable<BindInfo>? binds,
   }) {
-    final result = create();
+    final result = GetBindsResponse._();
     if (binds != null) result.binds.addAll(binds);
     return result;
   }
@@ -2377,18 +2439,18 @@ class GetBindsResponse extends $pb.GeneratedMessage {
 
   factory GetBindsResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetBindsResponse()..mergeFromBuffer(data, registry);
   factory GetBindsResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetBindsResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GetBindsResponse',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetBindsResponse.$_createMessage)
     ..pPM<BindInfo>(1, _omitFieldNames ? '' : 'binds',
-        subBuilder: BindInfo.create)
+        subBuilder: BindInfo.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -2402,12 +2464,15 @@ class GetBindsResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use GetBindsResponse() / GetBindsResponse.new instead')
   static GetBindsResponse create() => GetBindsResponse._();
+  static $pb.GeneratedMessage $_createMessage() => GetBindsResponse._();
   @$core.override
-  GetBindsResponse createEmptyInstance() => create();
+  GetBindsResponse createEmptyInstance() => GetBindsResponse._();
   @$core.pragma('dart2js:noInline')
-  static GetBindsResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetBindsResponse>(create);
+  static GetBindsResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<GetBindsResponse>(
+          GetBindsResponse.$_createMessage);
   static GetBindsResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2419,7 +2484,7 @@ class FileImageRequest extends $pb.GeneratedMessage {
     $core.String? path,
     $core.String? size,
   }) {
-    final result = create();
+    final result = FileImageRequest._();
     if (path != null) result.path = path;
     if (size != null) result.size = size;
     return result;
@@ -2429,16 +2494,16 @@ class FileImageRequest extends $pb.GeneratedMessage {
 
   factory FileImageRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      FileImageRequest()..mergeFromBuffer(data, registry);
   factory FileImageRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      FileImageRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'FileImageRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: FileImageRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'path')
     ..aOS(2, _omitFieldNames ? '' : 'size')
     ..hasRequiredFields = false;
@@ -2454,12 +2519,15 @@ class FileImageRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use FileImageRequest() / FileImageRequest.new instead')
   static FileImageRequest create() => FileImageRequest._();
+  static $pb.GeneratedMessage $_createMessage() => FileImageRequest._();
   @$core.override
-  FileImageRequest createEmptyInstance() => create();
+  FileImageRequest createEmptyInstance() => FileImageRequest._();
   @$core.pragma('dart2js:noInline')
-  static FileImageRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<FileImageRequest>(create);
+  static FileImageRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<FileImageRequest>(
+          FileImageRequest.$_createMessage);
   static FileImageRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2487,7 +2555,7 @@ class PosterImageRequest extends $pb.GeneratedMessage {
     $core.String? mediaType,
     $core.String? posterMtime,
   }) {
-    final result = create();
+    final result = PosterImageRequest._();
     if (itemId != null) result.itemId = itemId;
     if (mediaType != null) result.mediaType = mediaType;
     if (posterMtime != null) result.posterMtime = posterMtime;
@@ -2498,16 +2566,16 @@ class PosterImageRequest extends $pb.GeneratedMessage {
 
   factory PosterImageRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      PosterImageRequest()..mergeFromBuffer(data, registry);
   factory PosterImageRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      PosterImageRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'PosterImageRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: PosterImageRequest.$_createMessage)
     ..aInt64(1, _omitFieldNames ? '' : 'itemId')
     ..aOS(2, _omitFieldNames ? '' : 'mediaType')
     ..aOS(3, _omitFieldNames ? '' : 'posterMtime')
@@ -2524,12 +2592,15 @@ class PosterImageRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use PosterImageRequest() / PosterImageRequest.new instead')
   static PosterImageRequest create() => PosterImageRequest._();
+  static $pb.GeneratedMessage $_createMessage() => PosterImageRequest._();
   @$core.override
-  PosterImageRequest createEmptyInstance() => create();
+  PosterImageRequest createEmptyInstance() => PosterImageRequest._();
   @$core.pragma('dart2js:noInline')
   static PosterImageRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<PosterImageRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<PosterImageRequest>(
+          PosterImageRequest.$_createMessage);
   static PosterImageRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -2568,7 +2639,7 @@ class GetImageRequest extends $pb.GeneratedMessage {
     FileImageRequest? file,
     PosterImageRequest? poster,
   }) {
-    final result = create();
+    final result = GetImageRequest._();
     if (serverId != null) result.serverId = serverId;
     if (file != null) result.file = file;
     if (poster != null) result.poster = poster;
@@ -2579,10 +2650,10 @@ class GetImageRequest extends $pb.GeneratedMessage {
 
   factory GetImageRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GetImageRequest()..mergeFromBuffer(data, registry);
   factory GetImageRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GetImageRequest()..mergeFromJson(json, registry);
 
   static const $core.Map<$core.int, GetImageRequest_Image>
       _GetImageRequest_ImageByTag = {
@@ -2594,13 +2665,13 @@ class GetImageRequest extends $pb.GeneratedMessage {
       _omitMessageNames ? '' : 'GetImageRequest',
       package: const $pb.PackageName(
           _omitMessageNames ? '' : 'synctv.provider.synology'),
-      createEmptyInstance: create)
+      createEmptyInstance: GetImageRequest.$_createMessage)
     ..oo(0, [2, 3])
     ..aOS(1, _omitFieldNames ? '' : 'serverId')
     ..aOM<FileImageRequest>(2, _omitFieldNames ? '' : 'file',
-        subBuilder: FileImageRequest.create)
+        subBuilder: FileImageRequest.$_createMessage)
     ..aOM<PosterImageRequest>(3, _omitFieldNames ? '' : 'poster',
-        subBuilder: PosterImageRequest.create)
+        subBuilder: PosterImageRequest.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -2614,12 +2685,15 @@ class GetImageRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use GetImageRequest() / GetImageRequest.new instead')
   static GetImageRequest create() => GetImageRequest._();
+  static $pb.GeneratedMessage $_createMessage() => GetImageRequest._();
   @$core.override
-  GetImageRequest createEmptyInstance() => create();
+  GetImageRequest createEmptyInstance() => GetImageRequest._();
   @$core.pragma('dart2js:noInline')
-  static GetImageRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GetImageRequest>(create);
+  static GetImageRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<GetImageRequest>(
+          GetImageRequest.$_createMessage);
   static GetImageRequest? _defaultInstance;
 
   @$pb.TagNumber(2)
