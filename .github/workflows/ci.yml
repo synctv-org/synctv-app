@@ -53,6 +53,7 @@ jobs:
         with:
           flutter-version: ${{ env.FLUTTER_VERSION }}
           rust-version: ${{ env.RUST_VERSION }}
+          rust-targets: wasm32-unknown-unknown
 
       - name: Set up Protobuf compiler
         uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # v2.91.1
@@ -138,6 +139,14 @@ jobs:
 
       - name: Run OPAQUE native tests
         run: cargo test --locked --manifest-path packages/synctv_opaque/Cargo.toml
+
+      - name: Run OPAQUE web module tests
+        run: cargo test --locked --manifest-path packages/synctv_opaque/web_wasm/Cargo.toml
+
+      - name: Build OPAQUE web module
+        # assets/synctv_opaque.wasm is committed, so nothing else in CI builds
+        # this crate for the browser.
+        run: cargo build --release --locked --target wasm32-unknown-unknown --manifest-path packages/synctv_opaque/web_wasm/Cargo.toml
 
       - name: Run WebTransport native tests
         run: cargo test --locked --manifest-path packages/synctv_webtransport/Cargo.toml
