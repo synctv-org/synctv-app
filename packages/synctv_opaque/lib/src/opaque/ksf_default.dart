@@ -3,8 +3,9 @@ import 'dart:typed_data';
 import 'package:cryptography/cryptography.dart';
 import 'package:cryptography/dart.dart';
 
-// Matches opaque-ke 4.0.1's argon2::Argon2::default(): Argon2id v19,
-// m=19456 KiB, t=2, p=1, 64-byte output, zero 16-byte salt.
+// Matches opaque-ke's argon2::Argon2::default(), the same from 4.0.1 through
+// 5.0.0-pre.0: Argon2id v19, m=19456 KiB, t=2, p=1, 64-byte output, zero
+// 16-byte salt.
 const _argon2 = DartArgon2id(
   parallelism: 1,
   memory: 19456,

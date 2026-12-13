@@ -7,12 +7,9 @@ edition = "2021"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-opaque-ke = { version = "4.0.1", features = ["argon2", "ristretto255"] }
-rand = { version = "0.8.8", features = ["getrandom"] }
-sha2 = "0.10.9"
-
-[dev-dependencies]
-rand_chacha = "0.3.1"
+opaque-ke = { version = "5.0.0-pre.0", features = ["argon2", "ristretto255"] }
+rand = "0.10.5"
+sha2 = "0.11.3"
 
 [profile.release]
 codegen-units = 1

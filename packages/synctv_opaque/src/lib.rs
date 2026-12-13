@@ -4,7 +4,6 @@ use opaque_ke::{
     ClientLogin, ClientLoginFinishParameters, ClientRegistration,
     ClientRegistrationFinishParameters, CredentialResponse, RegistrationResponse,
 };
-use rand::rngs::OsRng;
 use sha2::Sha512;
 use std::panic::{catch_unwind, AssertUnwindSafe};
 use std::ptr;
@@ -94,7 +93,7 @@ pub extern "C" fn synctv_opaque_registration_start(
 ) -> SyncTvOpaqueResult {
     run_ffi(|| {
         let password = unsafe { input_bytes(password_ptr, password_len, "password") }?;
-        let mut rng = OsRng;
+        let mut rng = rand::rng();
         let start = ClientRegistration::<SyncTvOpaqueCipherSuite>::start(&mut rng, password)
             .map_err(|e| format!("Failed to start OPAQUE registration: {e}"))?;
         Ok(SyncTvOpaqueResult::ok(
@@ -123,7 +122,7 @@ pub extern "C" fn synctv_opaque_registration_finish(
                 .map_err(|e| format!("Invalid OPAQUE registration state: {e}"))?;
         let response = RegistrationResponse::deserialize(response_bytes)
             .map_err(|e| format!("Invalid OPAQUE registration response: {e}"))?;
-        let mut rng = OsRng;
+        let mut rng = rand::rng();
         let finish = state
             .finish(
                 &mut rng,
@@ -146,7 +145,7 @@ pub extern "C" fn synctv_opaque_login_start(
 ) -> SyncTvOpaqueResult {
     run_ffi(|| {
         let password = unsafe { input_bytes(password_ptr, password_len, "password") }?;
-        let mut rng = OsRng;
+        let mut rng = rand::rng();
         let start = ClientLogin::<SyncTvOpaqueCipherSuite>::start(&mut rng, password)
             .map_err(|e| format!("Failed to start OPAQUE login: {e}"))?;
         Ok(SyncTvOpaqueResult::ok(
@@ -173,7 +172,7 @@ pub extern "C" fn synctv_opaque_login_finish(
             .map_err(|e| format!("Invalid OPAQUE login state: {e}"))?;
         let response = CredentialResponse::deserialize(response_bytes)
             .map_err(|e| format!("Invalid OPAQUE credential response: {e}"))?;
-        let mut rng = OsRng;
+        let mut rng = rand::rng();
         let finish = state
             .finish(
                 &mut rng,
@@ -206,8 +205,7 @@ mod tests {
         CredentialFinalization, CredentialRequest, RegistrationRequest, RegistrationUpload,
         ServerLogin, ServerLoginParameters, ServerRegistration, ServerSetup,
     };
-    use rand_chacha::rand_core::SeedableRng;
-    use rand_chacha::ChaCha20Rng;
+    use rand::{SeedableRng, rngs::StdRng};
 
     fn bytes(buffer: &SyncTvOpaqueBuffer) -> Vec<u8> {
         if buffer.ptr.is_null() || buffer.len == 0 {
@@ -226,7 +224,7 @@ mod tests {
     fn client_messages_complete_server_registration_and_login() {
         let password = b"correct horse battery staple";
         let credential_identifier = b"synctv:user:alice";
-        let mut server_rng = ChaCha20Rng::from_seed([7; 32]);
+        let mut server_rng = StdRng::from_seed([7; 32]);
         let server_setup = ServerSetup::<SyncTvOpaqueCipherSuite>::new(&mut server_rng);
 
         let registration_start =
