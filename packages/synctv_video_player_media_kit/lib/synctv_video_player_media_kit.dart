@@ -12,9 +12,21 @@ export 'src/cancellable_media_kit_video_player.dart'
         MediaKitVideoPlayerRuntime,
         UserMediaPlaybackActionController,
         syncTvVideoFormatHeader,
+        syncTvVideoIceServersHeader,
         syncTvVideoLiveHeader;
 export 'src/media_kit_player_handle.dart'
     show MediaKitPlayerHandle, RealMediaKitPlayerHandle;
+export 'src/whep_media_sink.dart' show WhepMediaSink;
+export 'src/whep_video_player_runtime.dart'
+    show
+        HttpWhepSignalingTransport,
+        WhepSignalingReply,
+        WhepSignalingTransport,
+        WhepVideoPlayerRuntime,
+        whepConnectTimeout,
+        whepFirstFrameTimeout,
+        whepGatheringTimeout,
+        whepMediaFormat;
 export 'src/video_player_runtime.dart'
     show
         AdaptiveAudioTrackInfo,

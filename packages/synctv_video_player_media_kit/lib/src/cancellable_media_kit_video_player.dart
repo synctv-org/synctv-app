@@ -18,12 +18,28 @@ import 'platform_video_player_runtime.dart'
     if (dart.library.js_interop) 'web_video_player_runtime.dart'
     as platform_runtime;
 import 'video_player_runtime.dart';
+import 'whep_video_player_runtime.dart';
 
 export 'media_kit_player_handle.dart';
 export 'video_player_runtime.dart';
+export 'whep_media_sink.dart' show WhepMediaSink;
+export 'whep_video_player_runtime.dart'
+    show
+        HttpWhepSignalingTransport,
+        WhepSignalingReply,
+        WhepSignalingTransport,
+        WhepVideoPlayerRuntime,
+        whepConnectTimeout,
+        whepFirstFrameTimeout,
+        whepGatheringTimeout,
+        whepMediaFormat;
 
 const syncTvVideoFormatHeader = 'x-synctv-internal-media-format';
 const syncTvVideoLiveHeader = 'x-synctv-internal-media-live';
+
+/// Carries the JSON of the ICE servers of a WebRTC live stream: a list of the
+/// maps a peer connection takes in its `iceServers`.
+const syncTvVideoIceServersHeader = 'x-synctv-internal-media-ice-servers';
 
 extension AdaptiveVideoTrackController on VideoPlayerController {
   Stream<AdaptiveVideoTrackSnapshot> get adaptiveVideoTracks {
@@ -82,14 +98,18 @@ extension UserMediaPlaybackActionController on VideoPlayerController {
 }
 
 class CancellableMediaKitVideoPlayer extends VideoPlayerPlatform {
-  CancellableMediaKitVideoPlayer({VideoPlayerRuntimeFactory? runtimeFactory})
-    : _runtimeFactory =
-          runtimeFactory ??
-          (platform_runtime.usesPlatformWebVideoPlayerRuntime
-              ? platform_runtime.createPlatformWebVideoPlayerRuntime
-              : MediaKitVideoPlayerRuntime.new);
+  CancellableMediaKitVideoPlayer({
+    VideoPlayerRuntimeFactory? runtimeFactory,
+    VideoPlayerRuntimeFactory? whepRuntimeFactory,
+  }) : _runtimeFactory =
+           runtimeFactory ??
+           (platform_runtime.usesPlatformWebVideoPlayerRuntime
+               ? platform_runtime.createPlatformWebVideoPlayerRuntime
+               : MediaKitVideoPlayerRuntime.new),
+       _whepRuntimeFactory = whepRuntimeFactory ?? WhepVideoPlayerRuntime.new;
 
   final VideoPlayerRuntimeFactory _runtimeFactory;
+  final VideoPlayerRuntimeFactory _whepRuntimeFactory;
   final Map<int, _VideoPlayerSession> _sessions = {};
   int _nextTextureId = 1;
 
@@ -189,10 +209,15 @@ class CancellableMediaKitVideoPlayer extends VideoPlayerPlatform {
   @override
   Future<int?> create(DataSource dataSource) async {
     final textureId = _nextTextureId++;
-    final runtime = _runtimeFactory(textureId);
+    final media = _mediaFromDataSource(dataSource);
+    // A live stream over WebRTC has no media engine to open: a session
+    // receives it instead.
+    final runtime = media.extras?['formatHint'] == whepMediaFormat
+        ? _whepRuntimeFactory(textureId)
+        : _runtimeFactory(textureId);
     final session = _VideoPlayerSession(runtime);
     _sessions[textureId] = session;
-    session.open(_mediaFromDataSource(dataSource));
+    session.open(media);
     return textureId;
   }
 
@@ -283,11 +308,23 @@ class CancellableMediaKitVideoPlayer extends VideoPlayerPlatform {
     final headers = Map<String, String>.of(dataSource.httpHeaders);
     String? syncTvFormatHint;
     bool syncTvIsLive = false;
+    List<Object?>? syncTvIceServers;
     for (final key in headers.keys.toList(growable: false)) {
       if (key.toLowerCase() == syncTvVideoFormatHeader) {
         syncTvFormatHint = headers.remove(key);
       } else if (key.toLowerCase() == syncTvVideoLiveHeader) {
         syncTvIsLive = headers.remove(key) == 'true';
+      } else if (key.toLowerCase() == syncTvVideoIceServersHeader) {
+        final encoded = headers.remove(key);
+        if (encoded != null) {
+          try {
+            final servers = jsonDecode(encoded);
+            if (servers is List) syncTvIceServers = servers;
+          } on FormatException {
+            // A server that states no usable ICE server leaves the viewer
+            // with the candidates of its own.
+          }
+        }
       }
     }
     return Media(
@@ -296,6 +333,7 @@ class CancellableMediaKitVideoPlayer extends VideoPlayerPlatform {
       extras: {
         'formatHint': syncTvFormatHint ?? dataSource.formatHint?.name,
         if (syncTvIsLive) 'isLive': 'true',
+        whepIceServersExtra: ?syncTvIceServers,
       },
     );
   }
