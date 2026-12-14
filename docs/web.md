@@ -103,3 +103,16 @@ flutter test integration_test/native_playback_runtime_test.dart -d macos \
   --dart-define=SYNCTV_NATIVE_MEDIA_TEST_URL=http://127.0.0.1:18181/sample.ts \
   --dart-define=SYNCTV_NATIVE_MEDIA_TEST_FORMAT=mpeg-ts
 ```
+
+To verify the WebRTC live transport, publish a stream to a SyncTV server that
+has the `whep` playback route, and point the test at the WHEP endpoint of that
+stream with the access token of a user who may play it:
+
+```bash
+flutter test integration_test/whep_playback_runtime_test.dart -d macos \
+  --dart-define=SYNCTV_WHEP_TEST_ENDPOINT=http://127.0.0.1:38080/api/playback-providers/<room>/live/<media>/whep \
+  --dart-define=SYNCTV_WHEP_TEST_TOKEN=<access-token>
+```
+
+The stream has to be one WebRTC carries: H.264 or H.265 without B-frames, with
+AAC sound when it has sound.

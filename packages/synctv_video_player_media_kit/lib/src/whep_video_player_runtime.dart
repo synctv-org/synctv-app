@@ -124,6 +124,23 @@ final class HttpWhepSignalingTransport implements WhepSignalingTransport {
   }
 }
 
+/// What the viewer of a WebRTC session received so far.
+class WhepSessionStats {
+  const WhepSessionStats({
+    this.videoBytes = 0,
+    this.videoPackets = 0,
+    this.videoFrames = 0,
+    this.audioBytes = 0,
+    this.audioPackets = 0,
+  });
+
+  final int videoBytes;
+  final int videoPackets;
+  final int videoFrames;
+  final int audioBytes;
+  final int audioPackets;
+}
+
 /// Plays a live stream over WebRTC. The session offers to receive the stream
 /// at the WHEP endpoint of the media, and shows what the server sends.
 ///
@@ -325,6 +342,36 @@ class WhepVideoPlayerRuntime implements VideoPlayerRuntime {
   Widget buildView() {
     if (_disposed) throw StateError('Video player has been disposed');
     return _sink?.buildView() ?? const SizedBox.shrink();
+  }
+
+  /// What the session received so far. Nothing, before it connected.
+  Future<WhepSessionStats> stats() async {
+    final connection = _connection;
+    if (connection == null || _disposed) return const WhepSessionStats();
+    var videoBytes = 0, videoPackets = 0, videoFrames = 0;
+    var audioBytes = 0, audioPackets = 0;
+    for (final report in await connection.getStats()) {
+      if (report.type != 'inbound-rtp') continue;
+      int count(String name) => switch (report.values[name]) {
+        final num value => value.toInt(),
+        _ => 0,
+      };
+      if (report.values['kind'] == 'video') {
+        videoBytes += count('bytesReceived');
+        videoPackets += count('packetsReceived');
+        videoFrames += count('framesDecoded');
+      } else if (report.values['kind'] == 'audio') {
+        audioBytes += count('bytesReceived');
+        audioPackets += count('packetsReceived');
+      }
+    }
+    return WhepSessionStats(
+      videoBytes: videoBytes,
+      videoPackets: videoPackets,
+      videoFrames: videoFrames,
+      audioBytes: audioBytes,
+      audioPackets: audioPackets,
+    );
   }
 
   @override

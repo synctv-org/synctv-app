@@ -21,6 +21,7 @@ export 'src/whep_video_player_runtime.dart'
     show
         HttpWhepSignalingTransport,
         WhepSignalingReply,
+        WhepSessionStats,
         WhepSignalingTransport,
         WhepVideoPlayerRuntime,
         whepConnectTimeout,

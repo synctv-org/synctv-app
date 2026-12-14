@@ -26,6 +26,7 @@ export 'whep_media_sink.dart' show WhepMediaSink;
 export 'whep_video_player_runtime.dart'
     show
         HttpWhepSignalingTransport,
+        WhepSessionStats,
         WhepSignalingReply,
         WhepSignalingTransport,
         WhepVideoPlayerRuntime,
@@ -149,6 +150,16 @@ class CancellableMediaKitVideoPlayer extends VideoPlayerPlatform {
     final runtime = _runtimeFor(playerId);
     if (runtime is! UserMediaActionsRuntime) return const Stream.empty();
     return (runtime! as UserMediaActionsRuntime).userMediaPlaybackActions;
+  }
+
+  /// What the WebRTC session of a player received so far, for a player whose
+  /// live stream comes over WebRTC. The backend session uses the same
+  /// identifier video_player assigned.
+  static Future<WhepSessionStats?> whepStatsFor(int playerId) async {
+    final runtime = _runtimeFor(playerId);
+    return runtime is WhepVideoPlayerRuntime
+        ? runtime.stats()
+        : null;
   }
 
   static VideoPlayerRuntime? _runtimeFor(int playerId) {
