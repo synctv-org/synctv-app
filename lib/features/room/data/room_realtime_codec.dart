@@ -1100,6 +1100,7 @@ class RoomRealtimeCodec {
             id: encodedTarget,
             subPath: encodedTarget.isEmpty ? null : encodedTarget,
             parentId: encodedTarget.isEmpty ? null : playback.playlistId,
+            preferWebRtcLive: supportsWebRtcLivePlayback(),
           );
     return SyncTvPlaybackStatus(
       entry: entry,

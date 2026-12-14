@@ -11,3 +11,8 @@ client.PlaybackClientProfile defaultPlaybackClientProfile() {
 bool supportsP2pMediaLoader() {
   return platform.supportsP2pMediaLoader();
 }
+
+/// Whether the platform plays live streams over WebRTC.
+bool supportsWebRtcLivePlayback() {
+  return platform.supportsWebRtcLivePlayback();
+}

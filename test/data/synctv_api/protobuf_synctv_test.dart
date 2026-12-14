@@ -947,6 +947,7 @@ void main() {
       expect(profile.supportedLiveTransports, [
         client.PlaybackLiveTransport.PLAYBACK_LIVE_TRANSPORT_FLV,
         client.PlaybackLiveTransport.PLAYBACK_LIVE_TRANSPORT_HLS,
+        client.PlaybackLiveTransport.PLAYBACK_LIVE_TRANSPORT_WHEP,
       ]);
       expect(
         profile.audioCapability,

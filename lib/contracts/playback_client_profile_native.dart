@@ -1,10 +1,16 @@
 import 'package:synctv_app/src/generated/proto/client.pb.dart' as client;
+import 'package:flutter/foundation.dart';
 import 'package:synctv_app/src/generated/proto/client.pbenum.dart'
     as client_enum;
 
 const _version = 2;
 
 bool supportsP2pMediaLoader() => true;
+
+/// The platforms whose video player plays the tracks a WebRTC session
+/// receives. iOS keeps its system player, which has no surface for them.
+bool supportsWebRtcLivePlayback() =>
+    !kIsWeb && defaultTargetPlatform != TargetPlatform.iOS;
 
 client.PlaybackClientProfile buildPlaybackClientProfile() {
   final videoCodecs = [
@@ -32,6 +38,8 @@ client.PlaybackClientProfile buildPlaybackClientProfile() {
     supportedLiveTransports: [
       client_enum.PlaybackLiveTransport.PLAYBACK_LIVE_TRANSPORT_FLV,
       client_enum.PlaybackLiveTransport.PLAYBACK_LIVE_TRANSPORT_HLS,
+      if (supportsWebRtcLivePlayback())
+        client_enum.PlaybackLiveTransport.PLAYBACK_LIVE_TRANSPORT_WHEP,
     ],
     audioCapability:
         client_enum.PlaybackAudioCapability.PLAYBACK_AUDIO_CAPABILITY_STEREO,
@@ -56,6 +64,8 @@ client.PlaybackClientProfile buildPlaybackClientProfile() {
         client_enum.PlaybackMediaTransport.PLAYBACK_MEDIA_TRANSPORT_DASH,
         client_enum.PlaybackMediaTransport.PLAYBACK_MEDIA_TRANSPORT_FLV,
         client_enum.PlaybackMediaTransport.PLAYBACK_MEDIA_TRANSPORT_MPEG_TS,
+        if (supportsWebRtcLivePlayback())
+          client_enum.PlaybackMediaTransport.PLAYBACK_MEDIA_TRANSPORT_WEB_RTC,
       ])
         client.PlaybackMediaCapability(
           transport: transport,

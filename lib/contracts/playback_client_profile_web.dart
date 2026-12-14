@@ -15,6 +15,13 @@ const _version = 2;
 /// many codec/pipeline combinations the browser reports.
 const _maxMediaCapabilities = 64;
 
+/// Whether live streams play over WebRTC on the web.
+const _webRtcLivePlaybackEnabled = false;
+
+bool supportsWebRtcLivePlayback() {
+  return _webRtcLivePlaybackEnabled && globalContext.has('RTCPeerConnection');
+}
+
 bool supportsP2pMediaLoader() {
   return globalContext.has('RTCPeerConnection') &&
       globalContext.has('indexedDB') &&

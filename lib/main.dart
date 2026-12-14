@@ -54,6 +54,7 @@ import 'package:synctv_app/features/auth/infrastructure/oauth2_callback_dispatch
 import 'package:synctv_app/features/auth/presentation/oauth2_callback_page.dart';
 import 'package:synctv_app/features/room/infrastructure/picture_in_picture_service.dart';
 import 'package:synctv_app/features/voice/infrastructure/voice_chat_manager.dart';
+import 'package:synctv_app/features/voice/infrastructure/voice_audio_session.dart';
 import 'package:synctv_app/data/synctv_api/synctv_service.dart';
 import 'package:synctv_app/theme/app_theme.dart';
 import 'package:synctv_video_player_media_kit/synctv_video_player_media_kit.dart';
@@ -191,6 +192,12 @@ void _initializeDeferredRuntime() {
       macOS: true,
       linux: true,
       web: true,
+      whepRuntimeFactory: (textureId) => WhepVideoPlayerRuntime(
+        textureId,
+        // WebRTC switches a device to a communication audio mode once a
+        // connection opens, which would reroute the sound of the whole app.
+        prepareAudioSession: () => VoiceAudioSession.setVoiceCallMode(true),
+      ),
     );
   } catch (error) {
     debugPrint('Failed to initialize media playback: $error');
