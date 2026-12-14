@@ -11,6 +11,10 @@ class RtmpPublishKeyInfo {
   final String rtmpUrl;
   final String streamKey;
   final String whipUrl;
+
+  /// Where this stream is published over SRT. Empty when the server does not
+  /// take SRT publishers.
+  final String srtUrl;
   final int? expiresAt;
   final client_enum.PublishKeyType keyType;
 
@@ -19,6 +23,7 @@ class RtmpPublishKeyInfo {
     required this.rtmpUrl,
     required this.streamKey,
     this.whipUrl = '',
+    this.srtUrl = '',
     required this.expiresAt,
     required this.keyType,
   });

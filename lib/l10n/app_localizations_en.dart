@@ -1896,6 +1896,15 @@ class AppLocalizationsEn extends AppLocalizations {
   String get whipUrl => 'WHIP URL';
 
   @override
+  String get srtUrl => 'SRT URL';
+
+  @override
+  String get srtServer => 'SRT server';
+
+  @override
+  String get srtStreamId => 'SRT Stream ID';
+
+  @override
   String get whepAuthorization => 'WHEP authorization header (optional)';
 
   @override

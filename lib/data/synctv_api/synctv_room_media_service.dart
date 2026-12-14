@@ -974,6 +974,7 @@ class SyncTvRoomMediaDomainService {
       rtmpUrl: response.rtmpUrl,
       streamKey: response.streamKey,
       whipUrl: response.whipUrl,
+      srtUrl: response.srtUrl,
       expiresAt: response.hasExpiresAt() ? response.expiresAt.toInt() : null,
       keyType: response.type,
     );

@@ -6355,6 +6355,7 @@ void main() {
               'rtmpUrl': 'rtmp://example.test/live',
               'streamKey': 'stream_1',
               'whipUrl': '/api/playback-providers/room_1/rtmp/med_1/whip',
+              'srtUrl': 'srt://srt.example.test:9000?streamid=#!::r=room_1/med_1,m=publish,s=pub_1',
               'expiresAt': '1760000100',
               'type': 'PUBLISH_KEY_TYPE_SINGLE_USE',
             }),
@@ -6388,6 +6389,10 @@ void main() {
 
     expect(publish.publishKey, 'pub_1');
     expect(publish.whipUrl, '/api/playback-providers/room_1/rtmp/med_1/whip');
+    expect(
+      publish.srtUrl,
+      'srt://srt.example.test:9000?streamid=#!::r=room_1/med_1,m=publish,s=pub_1',
+    );
     expect(info.active, isTrue);
     expect(info.publisher.userId, 'user_1');
     expect(requests.first.method, 'POST');

@@ -3207,6 +3207,24 @@ abstract class AppLocalizations {
   /// **'WHIP URL'**
   String get whipUrl;
 
+  /// No description provided for @srtUrl.
+  ///
+  /// In en, this message translates to:
+  /// **'SRT URL'**
+  String get srtUrl;
+
+  /// No description provided for @srtServer.
+  ///
+  /// In en, this message translates to:
+  /// **'SRT server'**
+  String get srtServer;
+
+  /// No description provided for @srtStreamId.
+  ///
+  /// In en, this message translates to:
+  /// **'SRT Stream ID'**
+  String get srtStreamId;
+
   /// No description provided for @whepAuthorization.
   ///
   /// In en, this message translates to:

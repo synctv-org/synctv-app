@@ -114,6 +114,7 @@ void main() {
                 rtmpUrl: 'rtmps://live.example.com/room_123',
                 streamKey: 'media_456?token=publish-secret',
                 whipUrl: 'https://live.example.com/api/playback-providers/room_123/rtmp/media_456/whip',
+                srtUrl: 'srt://live.example.com:9000?streamid=#!::r=room_123/media_456,m=publish,s=publish-secret',
                 expiresAt: null,
                 keyType: client_enum.PublishKeyType.PUBLISH_KEY_TYPE_PERMANENT,
               ),
@@ -140,8 +141,29 @@ void main() {
       ),
       findsOneWidget,
     );
+    expect(
+      find.text(
+        'srt://live.example.com:9000?streamid=#!::r=room_123/media_456,m=publish,s=publish-secret',
+      ),
+      findsOneWidget,
+    );
+    expect(find.text('srt://live.example.com:9000'), findsOneWidget);
+    expect(
+      find.text('#!::r=room_123/media_456,m=publish,s=publish-secret'),
+      findsOneWidget,
+    );
     expect(find.text('Never expires'), findsNWidgets(2));
     expect(find.text('Inactive'), findsOneWidget);
+  });
+
+  test('SRT credentials split into the server and the StreamID', () {
+    final parts = srtPublishParts(
+      'srt://[2001:db8::1]:9000?streamid=#!::r=room_123/media_456,m=publish,s=a-key',
+    );
+    expect(parts?.server, 'srt://[2001:db8::1]:9000');
+    expect(parts?.streamId, '#!::r=room_123/media_456,m=publish,s=a-key');
+    expect(srtPublishParts('srt://live.example.com:9000'), isNull);
+    expect(srtPublishParts(''), isNull);
   });
 
   testWidgets('credentials remain available without stream status', (
@@ -173,5 +195,7 @@ void main() {
     expect(find.text('one-time-secret'), findsOneWidget);
     expect(find.text('media_456?token=one-time-secret'), findsOneWidget);
     expect(find.text('Status'), findsNothing);
+    expect(find.text('SRT URL'), findsNothing);
+    expect(find.text('SRT server'), findsNothing);
   });
 }

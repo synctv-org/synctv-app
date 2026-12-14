@@ -213,65 +213,100 @@ Future<void> showRtmpPublishCredentialsDialog(
   BuildContext context, {
   required RtmpPublishKeyInfo publish,
   RoomStreamEntryInfo? streamInfo,
-}) => AppDialogs.showStyledDialog<void>(
-  context: context,
-  title: context.l10n.rtmpPublishing,
-  icon: const Icon(Icons.live_tv_rounded),
-  content: SizedBox(
-    width: 420,
-    child: Column(
-      mainAxisSize: MainAxisSize.min,
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        _RtmpInfoRow(
-          label: context.l10n.publishingAddress,
-          value: publish.rtmpUrl,
-          copyable: true,
-        ),
-        _RtmpInfoRow(
-          label: context.l10n.streamKey,
-          value: publish.streamKey,
-          copyable: true,
-        ),
-        _RtmpInfoRow(
-          label: context.l10n.publishKey,
-          value: publish.publishKey,
-          copyable: true,
-        ),
-        if (publish.whipUrl.isNotEmpty)
+}) {
+  final srtParts = srtPublishParts(publish.srtUrl);
+  return AppDialogs.showStyledDialog<void>(
+    context: context,
+    title: context.l10n.rtmpPublishing,
+    icon: const Icon(Icons.live_tv_rounded),
+    content: SizedBox(
+      width: 420,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
           _RtmpInfoRow(
-            label: context.l10n.whipUrl,
-            value: publish.whipUrl,
+            label: context.l10n.publishingAddress,
+            value: publish.rtmpUrl,
             copyable: true,
           ),
-        _RtmpInfoRow(
-          label: context.l10n.publishKeyType,
-          value: rtmpPublishKeyTypeLabel(context, publish.keyType),
-        ),
-        _RtmpInfoRow(
-          label: context.l10n.expirationTime,
-          value: publish.expiresAt == null
-              ? context.l10n.noExpiration
-              : formatRtmpPublishTimestamp(publish.expiresAt!),
-        ),
-        if (streamInfo != null)
           _RtmpInfoRow(
-            label: context.l10n.currentStatus,
-            value: streamInfo.active
-                ? context.l10n.active
-                : context.l10n.inactive,
+            label: context.l10n.streamKey,
+            value: publish.streamKey,
+            copyable: true,
           ),
-      ],
+          _RtmpInfoRow(
+            label: context.l10n.publishKey,
+            value: publish.publishKey,
+            copyable: true,
+          ),
+          if (publish.whipUrl.isNotEmpty)
+            _RtmpInfoRow(
+              label: context.l10n.whipUrl,
+              value: publish.whipUrl,
+              copyable: true,
+            ),
+          if (publish.srtUrl.isNotEmpty) ...[
+            _RtmpInfoRow(
+              label: context.l10n.srtUrl,
+              value: publish.srtUrl,
+              copyable: true,
+            ),
+            // Publishers such as OBS ask for the server and the StreamID apart.
+            if (srtParts != null) ...[
+              _RtmpInfoRow(
+                label: context.l10n.srtServer,
+                value: srtParts.server,
+                copyable: true,
+              ),
+              _RtmpInfoRow(
+                label: context.l10n.srtStreamId,
+                value: srtParts.streamId,
+                copyable: true,
+              ),
+            ],
+          ],
+          _RtmpInfoRow(
+            label: context.l10n.publishKeyType,
+            value: rtmpPublishKeyTypeLabel(context, publish.keyType),
+          ),
+          _RtmpInfoRow(
+            label: context.l10n.expirationTime,
+            value: publish.expiresAt == null
+                ? context.l10n.noExpiration
+                : formatRtmpPublishTimestamp(publish.expiresAt!),
+          ),
+          if (streamInfo != null)
+            _RtmpInfoRow(
+              label: context.l10n.currentStatus,
+              value: streamInfo.active
+                  ? context.l10n.active
+                  : context.l10n.inactive,
+            ),
+        ],
+      ),
     ),
-  ),
-  actions: [
-    AppDialogs.createConfirmButton(
-      context,
-      () => Navigator.pop(context),
-      text: context.l10n.done,
-    ),
-  ],
-);
+    actions: [
+      AppDialogs.createConfirmButton(
+        context,
+        () => Navigator.pop(context),
+        text: context.l10n.done,
+      ),
+    ],
+  );
+}
+
+/// The server and the StreamID that make up an SRT publish URL, or `None`
+/// when the URL carries no StreamID.
+({String server, String streamId})? srtPublishParts(String url) {
+  const marker = '?streamid=';
+  final at = url.indexOf(marker);
+  if (at < 0) return null;
+  return (
+    server: url.substring(0, at),
+    streamId: url.substring(at + marker.length),
+  );
+}
 
 String rtmpPublishKeyTypeLabel(
   BuildContext context,
