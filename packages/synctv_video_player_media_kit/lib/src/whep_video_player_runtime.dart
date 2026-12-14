@@ -93,7 +93,7 @@ final class HttpWhepSignalingTransport implements WhepSignalingTransport {
     resource,
     headers,
     candidates,
-    'application/trickle-ice-sdp',
+    'application/trickle-ice-sdpfrag',
   );
 
   @override

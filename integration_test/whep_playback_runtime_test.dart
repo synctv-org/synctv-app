@@ -3,9 +3,11 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
 import 'package:synctv_video_player_media_kit/synctv_video_player_media_kit.dart';
 import 'package:video_player/video_player.dart';
+import 'package:video_player_platform_interface/video_player_platform_interface.dart';
 
 /// The WHEP endpoint of a live stream a SyncTV server plays over WebRTC.
 const _endpoint = String.fromEnvironment('SYNCTV_WHEP_TEST_ENDPOINT');
+
 /// The access token of a user the room of the stream lets play it.
 const _token = String.fromEnvironment('SYNCTV_WHEP_TEST_TOKEN');
 
@@ -47,7 +49,15 @@ void main() {
     await Future<void>.delayed(const Duration(seconds: 4));
     expect(controller.value.hasError, isFalse);
     expect(controller.value.isPlaying, isTrue);
-    expect(controller.value.position, greaterThan(const Duration(seconds: 2)));
+    // A stream without a length keeps the position of the player at zero: the
+    // player's own clock says how long the stream has been playing.
+    expect(
+      await VideoPlayerPlatform.instance.getPosition(
+        // ignore: invalid_use_of_visible_for_testing_member
+        controller.playerId,
+      ),
+      greaterThan(const Duration(seconds: 2)),
+    );
 
     final stats = await CancellableMediaKitVideoPlayer.whepStatsFor(
       // ignore: invalid_use_of_visible_for_testing_member

@@ -1,4 +1,6 @@
 import 'dart:async';
+import 'dart:convert';
+import 'dart:io';
 
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
@@ -522,6 +524,51 @@ void main() {
       await harness.dispose();
     },
   );
+
+  test('the signaling requests state what they carry', () async {
+    final server = await HttpServer.bind(InternetAddress.loopbackIPv4, 0);
+    addTearDown(server.close);
+    final received = <(String, String?, String?, String)>[];
+    server.listen((request) async {
+      received.add((
+        request.method,
+        request.headers.contentType?.mimeType,
+        request.headers.value('authorization'),
+        await utf8.decoder.bind(request).join(),
+      ));
+      request.response.statusCode = request.method == 'POST' ? 201 : 204;
+      if (request.method == 'POST') {
+        request.response.headers.set(
+          'Location',
+          '/api/playback-providers/room/live/media/whep/session-1',
+        );
+      }
+      await request.response.close();
+    });
+    final transport = HttpWhepSignalingTransport();
+    final endpoint = Uri.parse('http://127.0.0.1:${server.port}/whep');
+    const headers = {'authorization': 'Bearer token'};
+
+    final opened = await transport.post(endpoint, headers, 'v=0 offer');
+    final resource = endpoint.resolve(opened.location!);
+    final patched = await transport.patch(resource, headers, 'a=candidate:1');
+    final deleted = await transport.delete(endpoint, headers);
+
+    expect(opened.statusCode, 201);
+    expect(patched.statusCode, 204);
+    expect(deleted.statusCode, 204);
+    // A server refuses a candidate fragment that states another type.
+    expect(received, [
+      ('POST', 'application/sdp', 'Bearer token', 'v=0 offer'),
+      (
+        'PATCH',
+        'application/trickle-ice-sdpfrag',
+        'Bearer token',
+        'a=candidate:1',
+      ),
+      ('DELETE', null, 'Bearer token', ''),
+    ]);
+  });
 
   test('the ICE servers of the media go into the connection', () async {
     final harness = _Harness();
