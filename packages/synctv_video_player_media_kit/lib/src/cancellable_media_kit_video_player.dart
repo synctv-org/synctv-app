@@ -87,6 +87,16 @@ extension BrowserPictureInPictureController on VideoPlayerController {
   }
 }
 
+extension WebRtcLiveController on VideoPlayerController {
+  /// Whether the WebRTC session of a live stream failed before its stream
+  /// arrived, so that trying the route again would fail the same way. False
+  /// for a player of any other kind.
+  bool get webRtcCannotPlay {
+    // ignore: invalid_use_of_visible_for_testing_member
+    return CancellableMediaKitVideoPlayer.whepCannotPlay(playerId);
+  }
+}
+
 extension UserMediaPlaybackActionController on VideoPlayerController {
   /// Commands issued by the browser's own media UI (picture-in-picture
   /// window controls, hardware media keys). Empty on platforms without a
@@ -152,14 +162,18 @@ class CancellableMediaKitVideoPlayer extends VideoPlayerPlatform {
     return (runtime! as UserMediaActionsRuntime).userMediaPlaybackActions;
   }
 
+  /// Whether the WebRTC session of a player failed before its stream arrived.
+  static bool whepCannotPlay(int playerId) {
+    final runtime = _runtimeFor(playerId);
+    return runtime is WhepVideoPlayerRuntime && runtime.cannotPlay;
+  }
+
   /// What the WebRTC session of a player received so far, for a player whose
   /// live stream comes over WebRTC. The backend session uses the same
   /// identifier video_player assigned.
   static Future<WhepSessionStats?> whepStatsFor(int playerId) async {
     final runtime = _runtimeFor(playerId);
-    return runtime is WhepVideoPlayerRuntime
-        ? runtime.stats()
-        : null;
+    return runtime is WhepVideoPlayerRuntime ? runtime.stats() : null;
   }
 
   static VideoPlayerRuntime? _runtimeFor(int playerId) {

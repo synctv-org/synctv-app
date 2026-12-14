@@ -192,6 +192,7 @@ class WhepVideoPlayerRuntime implements VideoPlayerRuntime {
   bool _sendingCandidates = false;
   bool _disposed = false;
   bool _connectedToServer = false;
+  bool _cannotPlay = false;
   bool _hasVideo = false;
   bool _ended = false;
   bool _initialized = false;
@@ -208,8 +209,21 @@ class WhepVideoPlayerRuntime implements VideoPlayerRuntime {
   @override
   Duration get position => _clock.elapsed;
 
+  /// Whether the session failed before its stream arrived. Trying the same
+  /// route again would fail the same way, so the stream plays another way.
+  bool get cannotPlay => _cannotPlay;
+
   @override
   Future<void> open(Media media) async {
+    try {
+      await _connect(media);
+    } on Object {
+      _cannotPlay = true;
+      rethrow;
+    }
+  }
+
+  Future<void> _connect(Media media) async {
     final endpoint = Uri.tryParse(media.uri);
     if (endpoint == null ||
         !(endpoint.scheme == 'http' || endpoint.scheme == 'https')) {
@@ -435,7 +449,38 @@ class WhepVideoPlayerRuntime implements VideoPlayerRuntime {
       );
     } else if (_connectedToServer) {
       // The server ended the session, or the connection was lost for good.
+      unawaited(_endAfterConnectionLoss());
+    }
+  }
+
+  /// Ends the playback the way its connection was lost. A session the server
+  /// ended is over, and the stream with it. A session still on the server was
+  /// lost on the way to it, and connecting again brings the stream back.
+  Future<void> _endAfterConnectionLoss() async {
+    if (_ended || _disposed) return;
+    var endedByServer = false;
+    final resource = _resource;
+    if (resource != null) {
+      // The session is over either way; telling the server ends it now.
+      _resource = null;
+      try {
+        endedByServer =
+            (await _transport.delete(resource, _headers)).statusCode == 404;
+      } on Object {
+        // The way to the server is down, which says the connection was lost.
+      }
+    }
+    if (_disposed) return;
+    if (endedByServer) {
       _end();
+    } else {
+      reportOpenError(
+        PlatformException(
+          code: 'whep_connection_lost',
+          message: 'The WebRTC connection to the stream was lost',
+        ),
+        StackTrace.current,
+      );
     }
   }
 

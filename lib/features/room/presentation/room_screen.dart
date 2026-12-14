@@ -2885,8 +2885,12 @@ class _RoomScreenBase extends State<RoomScreen> {
     final requestedEntry = status.entry;
     if (requestedEntry != null && isWebRtcLiveEntry(requestedEntry)) {
       final key = livePlaybackKeyOf(requestedEntry);
+      // A connection that was lost on the way plays over WebRTC again.
+      final controller = _videoPlayerController;
       if (_videoPlayerOverWebRtc &&
-          (_videoPlayerController?.value.hasError ?? false)) {
+          controller != null &&
+          controller.value.hasError &&
+          controller.webRtcCannotPlay) {
         webRtcLivePlaybackMemory.rememberFailure(key);
       }
       if (webRtcLivePlaybackMemory.failedRecently(key)) {

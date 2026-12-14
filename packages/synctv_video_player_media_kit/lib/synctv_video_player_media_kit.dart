@@ -11,6 +11,7 @@ export 'src/cancellable_media_kit_video_player.dart'
         CancellableMediaKitVideoPlayer,
         MediaKitVideoPlayerRuntime,
         UserMediaPlaybackActionController,
+        WebRtcLiveController,
         syncTvVideoFormatHeader,
         syncTvVideoIceServersHeader,
         syncTvVideoLiveHeader;
