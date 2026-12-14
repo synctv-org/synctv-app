@@ -1279,6 +1279,7 @@ class SyncTvRoomMediaDomainService {
         : RoomMediaEntry.fromPlaybackProto(
             playback,
             resolveUrl: _api.resolveResourceUrl,
+            preferWebRtcLive: supportsWebRtcLivePlayback(),
           );
     return SyncTvPlaybackStatus(
       entry: entry,

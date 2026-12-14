@@ -1,3 +1,4 @@
+import 'package:synctv_app/contracts/live_playback_route.dart';
 import 'package:synctv_app/contracts/proto_mapping.dart';
 import 'package:synctv_app/contracts/permission_bits.dart';
 import 'package:synctv_app/src/generated/proto/client.pb.dart' as client;
@@ -383,6 +384,7 @@ class SyncTvPlaybackUrlOption {
     final formatLabel = switch (format.trim().toLowerCase()) {
       'm3u8' || 'hls' => 'HLS',
       'mpd' || 'dash' => 'DASH',
+      webRtcLiveFormat => 'WebRTC',
       final value => value.toUpperCase(),
     };
     addUnique(formatLabel);
@@ -417,8 +419,11 @@ class SyncTvPlaybackModeOption {
 
   String get label {
     final display = _playbackModeLabel(key);
-    if (format.trim().isEmpty) return display;
-    return '$display · ${format.trim().toUpperCase()}';
+    final formatLabel = isWebRtcLiveMode(this)
+        ? 'WebRTC'
+        : format.trim().toUpperCase();
+    if (formatLabel.isEmpty || formatLabel == display) return display;
+    return '$display · $formatLabel';
   }
 
   static String _playbackModeLabel(String key) {
@@ -438,6 +443,7 @@ class SyncTvPlaybackModeOption {
       'proxy' || 'proxied' || 'proxy_direct' || 'direct_proxy' => '代理',
       'dash' => 'DASH',
       'hls' => 'HLS',
+      webRtcLiveFormat => 'WebRTC',
       'mp4' => 'MP4',
       'progressive' => '普通视频',
       'transcoded' => '转码',
@@ -876,6 +882,8 @@ class RoomMediaEntry {
     String? subPath,
     String? parentId,
     String Function(String url)? resolveUrl,
+    bool preferWebRtcLive = false,
+    WebRtcLivePlaybackMemory? webRtcMemory,
   }) {
     final liveMetadata = playback.hasMetadata() && playback.metadata.hasLive()
         ? playback.metadata.live
@@ -893,10 +901,25 @@ class RoomMediaEntry {
         : modes.isEmpty
         ? ''
         : modes.first.key;
-    final selectedMode = modes.firstWhere(
-      (mode) => mode.key == defaultMode,
-      orElse: () =>
-          modes.isEmpty ? const SyncTvPlaybackModeOption(key: '') : modes.first,
+    final live =
+        playback.playbackKind == source_config.PlaybackKind.PLAYBACK_KIND_LIVE;
+    final streamGenerationId = liveMetadata?.streamGenerationId ?? '';
+    // A live stream WebRTC could not play starts over another route, until
+    // the stream runs again.
+    final preferWebRtc =
+        preferWebRtcLive &&
+        live &&
+        !(webRtcMemory ?? webRtcLivePlaybackMemory).failedRecently(
+          livePlaybackKey(
+            roomId: playback.roomId,
+            mediaId: playback.mediaId,
+            streamGenerationId: streamGenerationId,
+          ),
+        );
+    final selectedMode = initialPlaybackMode(
+      modes: modes,
+      defaultMode: defaultMode,
+      preferWebRtc: preferWebRtc,
     );
     final selectedUrl = selectedMode.defaultUrl;
     final selectedUrlValue = selectedUrl?.url ?? '';
@@ -908,9 +931,7 @@ class RoomMediaEntry {
           : playback.playlistId,
       name: playback.name,
       url: selectedUrlValue,
-      live:
-          playback.playbackKind ==
-          source_config.PlaybackKind.PLAYBACK_KIND_LIVE,
+      live: live,
       headers: selectedUrl?.headers ?? const {},
       type: selectedUrl?.format ?? selectedMode.format,
       roomId: playback.roomId,
@@ -937,7 +958,7 @@ class RoomMediaEntry {
                 SyncTvLiveStreamAvailability.live,
               _ => SyncTvLiveStreamAvailability.unspecified,
             },
-      liveStreamGenerationId: liveMetadata?.streamGenerationId ?? '',
+      liveStreamGenerationId: streamGenerationId,
       liveStartedAt: bilibiliMetadata?.hasLiveStartedAt() == true
           ? bilibiliMetadata!.liveStartedAt.toInt()
           : null,
@@ -946,6 +967,11 @@ class RoomMediaEntry {
           : null,
       metadata: {
         'defaultMode': playback.defaultMode,
+        webRtcLiveKeyMetadata: livePlaybackKey(
+          roomId: playback.roomId,
+          mediaId: playback.mediaId,
+          streamGenerationId: streamGenerationId,
+        ),
         if (playback.hasMetadata())
           'playbackMetadata': protoMessageToJsonMap(playback.metadata),
         if (playback.hasDurationSeconds())

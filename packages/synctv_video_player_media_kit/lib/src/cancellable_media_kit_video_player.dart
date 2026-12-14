@@ -113,8 +113,10 @@ class CancellableMediaKitVideoPlayer extends VideoPlayerPlatform {
   final Map<int, _VideoPlayerSession> _sessions = {};
   int _nextTextureId = 1;
 
-  static void registerWith() {
-    VideoPlayerPlatform.instance = CancellableMediaKitVideoPlayer();
+  static void registerWith({VideoPlayerRuntimeFactory? whepRuntimeFactory}) {
+    VideoPlayerPlatform.instance = CancellableMediaKitVideoPlayer(
+      whepRuntimeFactory: whepRuntimeFactory,
+    );
   }
 
   static bool get browserPictureInPictureAvailable =>

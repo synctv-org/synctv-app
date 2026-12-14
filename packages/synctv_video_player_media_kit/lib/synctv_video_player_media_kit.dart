@@ -46,6 +46,8 @@ export 'src/video_player_runtime.dart'
 class SyncTvVideoPlayerMediaKit {
   const SyncTvVideoPlayerMediaKit._();
 
+  /// [whepRuntimeFactory] creates the runtime a live stream over WebRTC
+  /// plays on; the app supplies the audio session its platform needs.
   static void ensureInitialized({
     bool android = false,
     bool iOS = false,
@@ -53,6 +55,7 @@ class SyncTvVideoPlayerMediaKit {
     bool windows = false,
     bool linux = false,
     bool web = false,
+    VideoPlayerRuntimeFactory? whepRuntimeFactory,
   }) {
     final enabled = kIsWeb
         ? web
@@ -66,6 +69,8 @@ class SyncTvVideoPlayerMediaKit {
           };
     if (!enabled) return;
     if (!kIsWeb) MediaKit.ensureInitialized();
-    CancellableMediaKitVideoPlayer.registerWith();
+    CancellableMediaKitVideoPlayer.registerWith(
+      whepRuntimeFactory: whepRuntimeFactory,
+    );
   }
 }

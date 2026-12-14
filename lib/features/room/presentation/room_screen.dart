@@ -22,6 +22,7 @@ import 'package:synctv_app/features/room/presentation/room_shell_view.dart';
 import 'package:synctv_app/core/time/synced_clock.dart';
 import 'package:synctv_app/core/async/async_operation_coordinator.dart';
 import 'package:synctv_app/contracts/chat_message_selection.dart';
+import 'package:synctv_app/contracts/live_playback_route.dart';
 import 'package:synctv_app/contracts/playback_client_profile.dart';
 import 'package:synctv_app/contracts/account_models.dart';
 import 'package:synctv_app/features/room/presentation/models/chat_context_menu_layout.dart';
@@ -344,6 +345,7 @@ class _RoomScreenBase extends State<RoomScreen> {
   StreamSubscription<UserMediaPlaybackAction>? _userMediaActionSubscription;
   String? _videoPlayerSourceKey;
   int? _videoPlayerSourceExpireAt;
+  bool _videoPlayerOverWebRtc = false;
   DateTime? _erroredVideoControllerReloadAt;
   String? _initializingVideoSourceKey;
   bool _videoPlaybackHasProgress = false;
@@ -2877,6 +2879,32 @@ class _RoomScreenBase extends State<RoomScreen> {
     bool skipPlayerSync = false,
   }) async {
     if (!mounted) return;
+    // A live stream WebRTC could not play takes another route, whichever
+    // request asks for it, until the viewer picks WebRTC again or the stream
+    // runs again.
+    final requestedEntry = status.entry;
+    if (requestedEntry != null && isWebRtcLiveEntry(requestedEntry)) {
+      final key = livePlaybackKeyOf(requestedEntry);
+      if (_videoPlayerOverWebRtc &&
+          (_videoPlayerController?.value.hasError ?? false)) {
+        webRtcLivePlaybackMemory.rememberFailure(key);
+      }
+      if (webRtcLivePlaybackMemory.failedRecently(key)) {
+        final fallback = fallbackLiveMode(
+          requestedEntry.playbackModes,
+          _serverDefaultMode(requestedEntry),
+        );
+        if (fallback != null) {
+          status = status.copyWith(
+            entry: requestedEntry.selectPlayback(
+              modeKey: fallback.key,
+              urlIndex: fallback.safeDefaultUrlIndex,
+              resolveUrl: _resourceUrlResolver.resolve,
+            ),
+          );
+        }
+      }
+    }
     final previousStatus = _currentStatus;
     final previousVersion = previousStatus?.version;
     final incomingVersion = status.version;
@@ -3237,12 +3265,25 @@ class _RoomScreenBase extends State<RoomScreen> {
         status?.entry?.type ??
         '';
     final mediaIsLive = status?.entry?.live == true;
+    final overWebRtc = mediaFormat.trim().toLowerCase() == webRtcLiveFormat;
+    String? webRtcIceServers;
+    if (overWebRtc) {
+      // A WebRTC session signs its own requests to the server.
+      playbackHeaders = authenticatedServerResourceHeaders(
+        _resourceUrlResolver,
+        playbackUrl,
+        playbackHeaders,
+      );
+      webRtcIceServers = await _webRtcIceServersForPlayback();
+      if (!isLatest()) return;
+    }
     Map<String, String> controllerHeaders(Map<String, String> sourceHeaders) =>
         {
           ...sourceHeaders,
-          if (kIsWeb && mediaFormat.isNotEmpty)
+          if ((kIsWeb || overWebRtc) && mediaFormat.isNotEmpty)
             syncTvVideoFormatHeader: mediaFormat,
           if (kIsWeb && mediaIsLive) syncTvVideoLiveHeader: 'true',
+          syncTvVideoIceServersHeader: ?webRtcIceServers,
         };
     VideoPlayerController createController(
       String sourceUrl,
@@ -3293,7 +3334,11 @@ class _RoomScreenBase extends State<RoomScreen> {
       _videoPresentationRevision.value++;
       _videoPlayerSourceKey = sourceKey;
       _videoPlayerSourceExpireAt = sourceExpireAt;
+      _videoPlayerOverWebRtc = overWebRtc;
       _videoPlaybackHasProgress = false;
+      if (overWebRtc) {
+        webRtcLivePlaybackMemory.forget(livePlaybackKeyOf(status!.entry!));
+      }
       _videoPlayerController!.addListener(_videoListener);
       _observeAdaptiveVideoTracks(newController);
       _observeAdaptiveAudioTracks(newController);
@@ -3307,6 +3352,14 @@ class _RoomScreenBase extends State<RoomScreen> {
       }
     } catch (e) {
       _disposeControllerEventually(newController);
+      if (overWebRtc && mounted && isLatest() && status?.entry != null) {
+        debugPrint('WebRTC live playback failed, trying another route: $e');
+        webRtcLivePlaybackMemory.rememberFailure(
+          livePlaybackKeyOf(status!.entry!),
+        );
+        await _applyPlaybackStatus(status, forceReloadVideo: true);
+        return;
+      }
       if (mounted && isLatest()) {
         debugPrint(
           'Video initialization failed '
@@ -3325,6 +3378,24 @@ class _RoomScreenBase extends State<RoomScreen> {
         _initializingVideoPlayerController = null;
         _initializingVideoSourceKey = null;
       }
+    }
+  }
+
+  String _serverDefaultMode(RoomMediaEntry entry) =>
+      switch (entry.metadata['defaultMode']) {
+        final String mode => mode,
+        _ => '',
+      };
+
+  /// The ICE servers a WebRTC live session may use, as the video player takes
+  /// them. A viewer the room gives none connects with its own candidates.
+  Future<String?> _webRtcIceServersForPlayback() async {
+    try {
+      return webRtcIceServersHeader(
+        await _loadWebRtcIceServers().timeout(const Duration(seconds: 3)),
+      );
+    } on Object {
+      return null;
     }
   }
 
@@ -3373,6 +3444,9 @@ class _RoomScreenBase extends State<RoomScreen> {
       playingPlaylistId: status.playingPlaylistId,
       targetHash: status.targetHash,
     );
+    if (isWebRtcLiveMode(mode)) {
+      webRtcLivePlaybackMemory.forget(livePlaybackKeyOf(entry));
+    }
     await _applyPlaybackStatus(selectedStatus);
     if (mounted) {
       AppNotifications.showInfo(
@@ -3688,6 +3762,7 @@ class _RoomScreenBase extends State<RoomScreen> {
     _videoPresentationRevision.value++;
     _videoPlayerSourceKey = null;
     _videoPlayerSourceExpireAt = null;
+    _videoPlayerOverWebRtc = false;
     _videoPlaybackHasProgress = false;
     _playbackDeviationSnapshot = null;
     if (controller == null) return;
@@ -3729,6 +3804,7 @@ class _RoomScreenBase extends State<RoomScreen> {
     _videoPresentationRevision.value++;
     _videoPlayerSourceKey = null;
     _videoPlayerSourceExpireAt = null;
+    _videoPlayerOverWebRtc = false;
     _videoPlaybackHasProgress = false;
     _playbackDeviationSnapshot = null;
     if (controller != null) {

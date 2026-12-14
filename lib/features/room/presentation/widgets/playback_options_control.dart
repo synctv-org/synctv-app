@@ -1,6 +1,7 @@
 import 'dart:math';
 
 import 'package:flutter/material.dart';
+import 'package:synctv_app/contracts/live_playback_route.dart';
 import 'package:synctv_app/contracts/synctv_models.dart';
 import 'package:synctv_app/core/presentation/widgets/app_form_controls.dart';
 import 'package:synctv_app/features/room/presentation/widgets/player_control_popup_style.dart';
@@ -414,6 +415,7 @@ String playbackModeLabel(
   final format = switch (rawFormat) {
     'm3u8' || 'hls' => 'HLS',
     'mpd' || 'dash' => 'DASH',
+    webRtcLiveFormat => 'WebRTC',
     _ => rawFormat.toUpperCase(),
   };
   return format.isEmpty || format == display.toUpperCase()
@@ -441,6 +443,7 @@ String _modeKeyLabel(BuildContext context, String key) {
     'direct_proxy' => context.l10n.proxy,
     'dash' => 'DASH',
     'hls' => 'HLS',
+    webRtcLiveFormat => 'WebRTC',
     'mp4' => 'MP4',
     'progressive' => context.l10n.playbackRouteProgressive,
     'transcoded' => context.l10n.playbackRouteTranscoded,
