@@ -5801,6 +5801,7 @@ const CreateRoomPublishKeyResponse$json = {
       '10': 'type'
     },
     {'1': 'whip_url', '3': 6, '4': 1, '5': 9, '10': 'whipUrl'},
+    {'1': 'srt_url', '3': 7, '4': 1, '5': 9, '10': 'srtUrl'},
   ],
   '8': [
     {'1': '_expires_at'},
@@ -5813,7 +5814,7 @@ final $typed_data.Uint8List createRoomPublishKeyResponseDescriptor = $convert.ba
     'JsaXNoS2V5EhkKCHJ0bXBfdXJsGAIgASgJUgdydG1wVXJsEh0KCnN0cmVhbV9rZXkYAyABKAlS'
     'CXN0cmVhbUtleRIiCgpleHBpcmVzX2F0GAQgASgDSABSCWV4cGlyZXNBdIgBARIxCgR0eXBlGA'
     'UgASgOMh0uc3luY3R2LmNsaWVudC5QdWJsaXNoS2V5VHlwZVIEdHlwZRIZCgh3aGlwX3VybBgG'
-    'IAEoCVIHd2hpcFVybEINCgtfZXhwaXJlc19hdA==');
+    'IAEoCVIHd2hpcFVybBIXCgdzcnRfdXJsGAcgASgJUgZzcnRVcmxCDQoLX2V4cGlyZXNfYXQ=');
 
 @$core.Deprecated('Use getRoomStreamInfoRequestDescriptor instead')
 const GetRoomStreamInfoRequest$json = {

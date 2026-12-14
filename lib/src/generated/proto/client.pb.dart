@@ -14825,6 +14825,7 @@ class CreateRoomPublishKeyResponse extends $pb.GeneratedMessage {
     $fixnum.Int64? expiresAt,
     PublishKeyType? type,
     $core.String? whipUrl,
+    $core.String? srtUrl,
   }) {
     final result = CreateRoomPublishKeyResponse._();
     if (publishKey != null) result.publishKey = publishKey;
@@ -14833,6 +14834,7 @@ class CreateRoomPublishKeyResponse extends $pb.GeneratedMessage {
     if (expiresAt != null) result.expiresAt = expiresAt;
     if (type != null) result.type = type;
     if (whipUrl != null) result.whipUrl = whipUrl;
+    if (srtUrl != null) result.srtUrl = srtUrl;
     return result;
   }
 
@@ -14856,6 +14858,7 @@ class CreateRoomPublishKeyResponse extends $pb.GeneratedMessage {
     ..aE<PublishKeyType>(5, _omitFieldNames ? '' : 'type',
         enumValues: PublishKeyType.values)
     ..aOS(6, _omitFieldNames ? '' : 'whipUrl')
+    ..aOS(7, _omitFieldNames ? '' : 'srtUrl')
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -14941,6 +14944,18 @@ class CreateRoomPublishKeyResponse extends $pb.GeneratedMessage {
   $core.bool hasWhipUrl() => $_has(5);
   @$pb.TagNumber(6)
   void clearWhipUrl() => $_clearField(6);
+
+  /// SRT URL that publishes this stream. Its StreamID is in the access control
+  /// form `#!::r=<room_id>/<media_id>,m=publish,s=<publish_key>`.
+  /// Empty when this node does not take SRT publishers.
+  @$pb.TagNumber(7)
+  $core.String get srtUrl => $_getSZ(6);
+  @$pb.TagNumber(7)
+  set srtUrl($core.String value) => $_setString(6, value);
+  @$pb.TagNumber(7)
+  $core.bool hasSrtUrl() => $_has(6);
+  @$pb.TagNumber(7)
+  void clearSrtUrl() => $_clearField(7);
 }
 
 class GetRoomStreamInfoRequest extends $pb.GeneratedMessage {

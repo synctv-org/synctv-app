@@ -1702,6 +1702,15 @@ class AppLocalizationsZh extends AppLocalizations {
   String get whipUrl => 'WHIP 地址';
 
   @override
+  String get srtUrl => 'SRT 地址';
+
+  @override
+  String get srtServer => 'SRT 服务器';
+
+  @override
+  String get srtStreamId => 'SRT Stream ID';
+
+  @override
   String get whepAuthorization => 'WHEP 授权请求头（可选）';
 
   @override
