@@ -728,6 +728,7 @@ class _PictureInPicturePlaybackSurfaceState
   bool _showControls = false;
   double? _pendingSeekSeconds;
   late PlaybackOverlayPreferenceValues _overlayStyle;
+  final LivePlaybackClock _livePlaybackClock = LivePlaybackClock();
 
   @override
   void initState() {
@@ -737,6 +738,15 @@ class _PictureInPicturePlaybackSurfaceState
         const PlaybackOverlayPreferenceValues();
     widget.overlayPreferences?.addListener(_onOverlayPreferencesChanged);
     widget.browserAutoplay?.addListener(_onBrowserAutoplayChanged);
+    _followLivePlayback(widget.controller?.value);
+  }
+
+  void _followLivePlayback(VideoPlayerValue? value) {
+    if (value == null) return _livePlaybackClock.reset();
+    _livePlaybackClock.update(
+      isLive: widget.isLive,
+      isPlaying: value.isPlaying,
+    );
   }
 
   void _onBrowserAutoplayChanged() {
@@ -780,7 +790,9 @@ class _PictureInPicturePlaybackSurfaceState
     super.didUpdateWidget(oldWidget);
     if (!identical(widget.controller, oldWidget.controller)) {
       _pendingSeekSeconds = null;
+      _livePlaybackClock.reset();
     }
+    _followLivePlayback(widget.controller?.value);
     if (widget.overlayPreferences != oldWidget.overlayPreferences) {
       oldWidget.overlayPreferences?.removeListener(
         _onOverlayPreferencesChanged,
@@ -800,6 +812,7 @@ class _PictureInPicturePlaybackSurfaceState
   void dispose() {
     widget.overlayPreferences?.removeListener(_onOverlayPreferencesChanged);
     widget.browserAutoplay?.removeListener(_onBrowserAutoplayChanged);
+    _livePlaybackClock.reset();
     super.dispose();
   }
 
@@ -1011,7 +1024,12 @@ class _PictureInPicturePlaybackSurfaceState
     final position = value?.position ?? Duration.zero;
     final displayPosition = widget.isLive
         ? livePlaybackPosition(
-            playerPosition: position,
+            playerPosition: value == null
+                ? Duration.zero
+                : livePlayerPosition(
+                    value: value,
+                    played: _livePlaybackClock.elapsed,
+                  ),
             liveStartedAt: widget.liveStartedAt,
           )
         : position;
@@ -1267,8 +1285,10 @@ class _PictureInPicturePlaybackSurfaceState
                 child: videoController?.value.isInitialized == true
                     ? ValueListenableBuilder<VideoPlayerValue>(
                         valueListenable: videoController!,
-                        builder: (context, value, _) =>
-                            _buildTransportControls(value),
+                        builder: (context, value, _) {
+                          _followLivePlayback(value);
+                          return _buildTransportControls(value);
+                        },
                       )
                     : _buildTransportControls(null),
               ),
@@ -1522,6 +1542,36 @@ Duration livePlaybackPosition({
   return Duration(seconds: elapsedSeconds > 0 ? elapsedSeconds : 0);
 }
 
+/// How long a live stream has played. A stream without a length has no
+/// position for its engine to state, and the player keeps the position at
+/// zero: the time the stream has played stands in for it.
+class LivePlaybackClock {
+  final Stopwatch _clock = Stopwatch();
+
+  /// Follows the playback of the stream.
+  void update({required bool isLive, required bool isPlaying}) {
+    if (isLive && isPlaying) {
+      _clock.start();
+    } else {
+      _clock.stop();
+    }
+  }
+
+  /// Forgets the time of a stream that is over.
+  void reset() => _clock
+    ..stop()
+    ..reset();
+
+  Duration get elapsed => _clock.elapsed;
+}
+
+/// The position the player states for a live stream: the one its engine
+/// states, or the time the stream has played when the stream has no length.
+Duration livePlayerPosition({
+  required VideoPlayerValue value,
+  required Duration played,
+}) => value.duration > Duration.zero ? value.position : played;
+
 /// Returns the letterboxed video rectangle used by the player overlays.
 Size videoContentSize(Size viewport, {double aspectRatio = 16 / 9}) {
   if (viewport.isEmpty || !aspectRatio.isFinite || aspectRatio <= 0) {
@@ -1589,6 +1639,7 @@ class _CustomVideoPlayerState extends State<CustomVideoPlayer>
   bool _isVolumeSliderDragging = false;
   bool _isPlaybackSpeedMenuOpen = false;
   Future<bool?>? _overflowMenuFuture;
+  final LivePlaybackClock _livePlaybackClock = LivePlaybackClock();
 
   bool get _isVolumeControlHovered =>
       _isVolumeButtonHovered || _isVolumeMenuHovered;
@@ -1629,6 +1680,7 @@ class _CustomVideoPlayerState extends State<CustomVideoPlayer>
     super.initState();
     if (widget.isFullScreen) _applyFullScreenSystemUi(fullScreen: true);
     widget.controller.addListener(_videoListener);
+    _followLivePlayback();
     widget.danmakuController?.addListener(_onDanmakuUpdate);
     _p2pMediaEnabled = widget.p2pMediaPreferences?.enabled ?? false;
     widget.p2pMediaPreferences?.addListener(_onP2pPreferenceChanged);
@@ -1706,8 +1758,10 @@ class _CustomVideoPlayerState extends State<CustomVideoPlayer>
     if (widget.controller != oldWidget.controller) {
       oldWidget.controller.removeListener(_videoListener);
       widget.controller.addListener(_videoListener);
+      _livePlaybackClock.reset();
       _restorePersistedVolume();
     }
+    _followLivePlayback();
 
     if (widget.danmakuController != oldWidget.danmakuController) {
       oldWidget.danmakuController?.removeListener(_onDanmakuUpdate);
@@ -1785,6 +1839,7 @@ class _CustomVideoPlayerState extends State<CustomVideoPlayer>
     _overflowMenuFuture = null;
     _subtitleTimer?.cancel();
     _subtitleLoadGeneration++;
+    _livePlaybackClock.reset();
     super.dispose();
   }
 
@@ -1806,10 +1861,18 @@ class _CustomVideoPlayerState extends State<CustomVideoPlayer>
   }
 
   void _videoListener() {
+    _followLivePlayback();
     if (mounted) {
       _rememberAudibleVolume();
       setState(_updateCurrentSubtitle);
     }
+  }
+
+  void _followLivePlayback() {
+    _livePlaybackClock.update(
+      isLive: widget.isLive,
+      isPlaying: widget.controller.value.isPlaying,
+    );
   }
 
   void _updateCurrentSubtitle() {
@@ -4307,7 +4370,12 @@ class _CustomVideoPlayerState extends State<CustomVideoPlayer>
                                               position: widget.isLive
                                                   ? livePlaybackPosition(
                                                       playerPosition:
-                                                          videoValue.position,
+                                                          livePlayerPosition(
+                                                            value: videoValue,
+                                                            played:
+                                                                _livePlaybackClock
+                                                                    .elapsed,
+                                                          ),
                                                       liveStartedAt:
                                                           widget.liveStartedAt,
                                                     )

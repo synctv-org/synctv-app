@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:synctv_app/contracts/live_playback_route.dart';
 import 'package:synctv_app/contracts/synctv_models.dart';
 import 'package:synctv_app/features/room/presentation/models/playback_player_update.dart';
 
@@ -213,6 +214,75 @@ void main() {
         samePlayerSource: true,
       ),
       PlaybackPlayerUpdateAction.keep,
+    );
+  });
+
+  test('a live stream takes WebRTC once the server offers it', () {
+    final overHttp = liveEntry(
+      availability: SyncTvLiveStreamAvailability.live,
+      generation: 'generation-1',
+    );
+    final overWebRtc = overHttp.copyWith(
+      playbackModes: const [
+        SyncTvPlaybackModeOption(
+          key: webRtcLiveFormat,
+          format: webRtcLiveFormat,
+          urls: [
+            SyncTvPlaybackUrlOption(
+              name: 'WebRTC',
+              url: 'https://example.test/live/whep',
+              format: webRtcLiveFormat,
+            ),
+          ],
+        ),
+      ],
+      selectedPlaybackMode: webRtcLiveFormat,
+      url: 'https://example.test/live/whep',
+    );
+
+    // The update that announced the stream came before its offer.
+    expect(
+      webRtcLiveRouteOfferedLate(
+        previous: overHttp,
+        next: overWebRtc,
+        routePinned: false,
+      ),
+      isTrue,
+    );
+    // The viewer picked the route of the stream, or WebRTC failed for it.
+    expect(
+      webRtcLiveRouteOfferedLate(
+        previous: overHttp,
+        next: overWebRtc,
+        routePinned: true,
+      ),
+      isFalse,
+    );
+    // A stream that plays over WebRTC already, a stream without an earlier
+    // snapshot, and a stream that is not live take nothing.
+    expect(
+      webRtcLiveRouteOfferedLate(
+        previous: overWebRtc,
+        next: overWebRtc,
+        routePinned: false,
+      ),
+      isFalse,
+    );
+    expect(
+      webRtcLiveRouteOfferedLate(
+        previous: null,
+        next: overWebRtc,
+        routePinned: false,
+      ),
+      isFalse,
+    );
+    expect(
+      webRtcLiveRouteOfferedLate(
+        previous: overHttp,
+        next: overWebRtc.copyWith(live: false),
+        routePinned: false,
+      ),
+      isFalse,
     );
   });
 

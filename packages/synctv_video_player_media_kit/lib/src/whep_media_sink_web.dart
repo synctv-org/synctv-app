@@ -12,8 +12,7 @@ import 'whep_media_sink.dart';
 WhepMediaSink createWhepMediaSink() => WebWhepMediaSink();
 
 /// Shows a video track on a video element the page captures the frames of,
-/// and plays the sound of the audio tracks on a hidden audio element. The
-/// renderer owns both elements.
+/// and plays the sound of the audio tracks on a hidden element of its own.
 final class WebWhepMediaSink implements WhepMediaSink {
   WebWhepMediaSink() {
     _renderer.addListener(_onRendererChanged);
@@ -21,12 +20,22 @@ final class WebWhepMediaSink implements WhepMediaSink {
 
   final RTCVideoRenderer _renderer = RTCVideoRenderer();
 
-  /// The stream the renderer shows: one stream for every track the server
-  /// sends, which the renderer hands to its video and audio elements.
-  final MediaStreamWeb _stream = MediaStreamWeb(web.MediaStream(), 'whep');
+  /// The stream the renderer shows: the video track alone. The sound never
+  /// reaches the renderer, which would play it on an audio element.
+  final MediaStreamWeb _picture = MediaStreamWeb(web.MediaStream(), 'whep');
+  final MediaStreamWeb _sound = MediaStreamWeb(web.MediaStream(), 'whep');
+
+  /// The hidden element the sound plays on. A browser lets a muted video
+  /// element start before the user interacts with the page; an audio element
+  /// it refuses.
+  web.HTMLVideoElement? _soundElement;
   final StreamController<Size> _sizes = StreamController<Size>.broadcast();
-  final List<MediaStreamTrack> _tracks = [];
+  final List<MediaStreamTrack> _audioTracks = [];
   MediaStreamTrack? _videoTrack;
+
+  /// The renderer creates its element once. Creating it again leaves the one
+  /// the stream plays on without its events.
+  bool _rendererInitialized = false;
   bool _enabled = false;
   double _volume = 1;
   bool _disposed = false;
@@ -38,45 +47,69 @@ final class WebWhepMediaSink implements WhepMediaSink {
     if (width > 0 && height > 0) _sizes.add(Size(width, height));
   }
 
-  /// The element the renderer plays the sound on, once a track with sound
-  /// arrived.
-  web.HTMLAudioElement? get _audioElement => web.document.getElementById(
-    'audio_RTCVideoRenderer-${_renderer.textureId}',
-  ) as web.HTMLAudioElement?;
-
   @override
   Future<void> addTrack(MediaStream stream, MediaStreamTrack track) async {
-    if (_disposed || _tracks.contains(track)) return;
+    if (_disposed || track == _videoTrack || _audioTracks.contains(track)) {
+      return;
+    }
     if (track.kind == 'video') {
       // The first video track is the one the server sends the video on.
       if (_videoTrack != null) return;
       _videoTrack = track;
+      if (!_rendererInitialized) {
+        _rendererInitialized = true;
+        await _renderer.initialize();
+      }
+      await _picture.addTrack(track);
+      _renderer.srcObject = _picture;
+      // The video has to flow for its size to become known.
+      track.enabled = true;
+      return;
     }
-    _tracks.add(track);
-    await _renderer.initialize();
-    await _stream.addTrack(track);
-    await _renderer.setSrcObject(stream: _stream);
-    // The video has to flow for its size to become known; the sound stays off.
-    await _apply(sound: false);
+    _audioTracks.add(track);
+    // No sound is heard before the playback is enabled.
+    track.enabled = false;
+    await _sound.addTrack(track);
+    if (_soundElement == null) {
+      _soundElement = _startSoundElement();
+    }
+  }
+
+  web.HTMLVideoElement _startSoundElement() {
+    final sound = _enabled && _volume > 0;
+    final element = web.HTMLVideoElement()
+      ..id = 'whep-sound-${_renderer.textureId}'
+      ..muted = !sound
+      ..autoplay = true
+      ..setAttribute('playsinline', 'true')
+      ..style.display = 'none'
+      ..volume = _volume.clamp(0.0, 1.0)
+      ..srcObject = _sound.jsStream;
+    web.document.body?.append(element);
+    for (final track in _audioTracks) {
+      track.enabled = sound;
+    }
+    return element;
   }
 
   @override
   Future<void> setEnabled(bool enabled) async {
     _enabled = enabled;
-    await _apply(sound: enabled && _volume > 0);
+    _videoTrack?.enabled = enabled;
+    await _applySound(enabled && _volume > 0);
   }
 
   @override
   Future<void> setVolume(double volume) async {
     _volume = volume;
-    await _renderer.setVolume(volume);
+    _soundElement?.volume = volume.clamp(0.0, 1.0);
     if (!_enabled) return;
-    await _apply(sound: volume > 0);
+    await _applySound(volume > 0);
   }
 
   @override
   Future<void> play() async {
-    final element = _audioElement;
+    final element = _soundElement;
     if (element == null) return;
     try {
       await element.play().toDart;
@@ -107,23 +140,24 @@ final class WebWhepMediaSink implements WhepMediaSink {
     _disposed = true;
     _renderer.removeListener(_onRendererChanged);
     await _sizes.close();
-    if (_tracks.isNotEmpty) {
+    if (_videoTrack != null) {
       try {
-        await _renderer.setSrcObject(stream: null);
+        _renderer.srcObject = null;
       } on Object {
         // A renderer that was disposed elsewhere has nothing left to detach.
       }
     }
+    _soundElement?.remove();
+    _soundElement = null;
     await _renderer.dispose();
   }
 
-  Future<void> _apply({required bool sound}) async {
-    _videoTrack?.enabled = _enabled;
+  Future<void> _applySound(bool sound) async {
     // A muted element keeps its place in the stream, so the sound can come
     // back without the browser treating it as a new playback.
-    _renderer.muted = !sound;
-    for (final track in _tracks) {
-      if (track.kind == 'audio') track.enabled = sound;
+    _soundElement?.muted = !sound;
+    for (final track in _audioTracks) {
+      track.enabled = sound;
     }
   }
 }

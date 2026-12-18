@@ -418,7 +418,8 @@ String playbackModeLabel(
     webRtcLiveFormat => 'WebRTC',
     _ => rawFormat.toUpperCase(),
   };
-  return format.isEmpty || format == display.toUpperCase()
+  // A route named after its format, as WebRTC and HLS are, states it once.
+  return format.isEmpty || format.toUpperCase() == display.toUpperCase()
       ? display
       : '$display · $format';
 }
@@ -443,6 +444,7 @@ String _modeKeyLabel(BuildContext context, String key) {
     'direct_proxy' => context.l10n.proxy,
     'dash' => 'DASH',
     'hls' => 'HLS',
+    'flv' => 'FLV',
     webRtcLiveFormat => 'WebRTC',
     'mp4' => 'MP4',
     'progressive' => context.l10n.playbackRouteProgressive,

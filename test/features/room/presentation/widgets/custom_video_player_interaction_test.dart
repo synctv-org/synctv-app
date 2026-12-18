@@ -583,6 +583,43 @@ void main() {
     );
   });
 
+  test('a live stream without a length counts the time it has played', () {
+    const withLength = VideoPlayerValue(
+      duration: Duration(hours: 1),
+      position: Duration(seconds: 12),
+      isInitialized: true,
+      isPlaying: true,
+    );
+    const withoutLength = VideoPlayerValue(
+      duration: Duration.zero,
+      position: Duration.zero,
+      isInitialized: true,
+      isPlaying: true,
+    );
+    final clock = LivePlaybackClock();
+    expect(
+      livePlayerPosition(value: withoutLength, played: clock.elapsed),
+      Duration.zero,
+    );
+
+    clock.update(isLive: true, isPlaying: true);
+    // A stream with a length states the position of its engine.
+    expect(
+      livePlayerPosition(value: withLength, played: clock.elapsed),
+      const Duration(seconds: 12),
+    );
+    // A paused stream and a stream that is not live stop the clock.
+    clock.update(isLive: true, isPlaying: false);
+    final paused = clock.elapsed;
+    expect(paused, greaterThan(Duration.zero));
+    clock.update(isLive: false, isPlaying: true);
+    expect(clock.elapsed, paused);
+
+    // Another stream starts from nothing.
+    clock.reset();
+    expect(clock.elapsed, Duration.zero);
+  });
+
   test('completed VOD playback restarts within the EOF tolerance', () {
     final value = VideoPlayerValue(
       duration: const Duration(seconds: 30),

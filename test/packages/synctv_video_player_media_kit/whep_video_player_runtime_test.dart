@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -252,6 +253,9 @@ class _Sink implements WhepMediaSink {
   bool? enabled;
   double? volume;
   int plays = 0;
+
+  /// Whether the sound of the stream was on when the playback last started.
+  bool? audibleAtPlay;
   bool disposed = false;
 
   /// What starting the playback fails with.
@@ -278,6 +282,7 @@ class _Sink implements WhepMediaSink {
   @override
   Future<void> play() async {
     plays++;
+    audibleAtPlay = audible;
     if (playError case final error?) throw error;
   }
 
@@ -478,8 +483,34 @@ void main() {
       // A silent volume keeps the sound off.
       expect(harness.sink.enabled, isTrue);
       expect(harness.sink.audible, isFalse);
+      // The sound was off when the playback started: a browser refuses to
+      // start it otherwise before the user interacts with the page.
+      expect(harness.sink.audibleAtPlay, isFalse);
       await harness.runtime.setVolume(0.7);
       expect(harness.sink.audible, isTrue);
+      await harness.dispose();
+    },
+  );
+
+  test(
+    'a muted playback the browser refused starts once its volume is zero',
+    () async {
+      final harness = await _playing();
+      harness.sink.playError = PlatformException(code: 'NotAllowedError');
+      await harness.runtime.pause();
+
+      await expectLater(
+        harness.runtime.play(),
+        throwsA(isA<PlatformException>()),
+      );
+      expect(harness.sink.enabled, isFalse);
+      expect(harness.sink.audibleAtPlay, isTrue);
+
+      harness.sink.playError = null;
+      await harness.runtime.setVolume(0);
+      await harness.runtime.play();
+      expect(harness.sink.enabled, isTrue);
+      expect(harness.sink.audibleAtPlay, isFalse);
       await harness.dispose();
     },
   );
@@ -525,6 +556,7 @@ void main() {
     },
   );
 
+  // The browser has no local server socket to receive the requests.
   test('the signaling requests state what they carry', () async {
     final server = await HttpServer.bind(InternetAddress.loopbackIPv4, 0);
     addTearDown(server.close);
@@ -568,7 +600,7 @@ void main() {
       ),
       ('DELETE', null, 'Bearer token', ''),
     ]);
-  });
+  }, skip: kIsWeb);
 
   test('the ICE servers of the media go into the connection', () async {
     final harness = _Harness();

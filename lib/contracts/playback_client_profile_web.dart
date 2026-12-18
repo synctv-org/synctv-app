@@ -9,17 +9,47 @@ import 'package:web/web.dart' as web;
 
 const _version = 2;
 
-/// Protocol ceiling for `PlaybackClientProfile.media_capabilities`; the
-/// server rejects the whole observe message when the profile exceeds it, so
-/// the advertised set must always be trimmed below this bound no matter how
-/// many codec/pipeline combinations the browser reports.
+/// Ceiling for `PlaybackClientProfile.media_capabilities`: the one of the
+/// oldest server release this app talks to. The server rejects the whole
+/// observe message when the profile exceeds it, so the advertised set must
+/// always be trimmed below this bound no matter how many codec/pipeline
+/// combinations the browser reports.
 const _maxMediaCapabilities = 64;
 
 /// Whether live streams play over WebRTC on the web.
-const _webRtcLivePlaybackEnabled = false;
+const _webRtcLivePlaybackEnabled = true;
 
 bool supportsWebRtcLivePlayback() {
   return _webRtcLivePlaybackEnabled && globalContext.has('RTCPeerConnection');
+}
+
+/// The capabilities a profile advertises: the ones the browser reports, cut
+/// to [ceiling], ended by the entry of a live stream over WebRTC when
+/// [webRtcLive] is on. The reported entries are in descending practical
+/// importance, so a trim cuts the tail. The WebRTC entry goes after the trim:
+/// no other entry stands in for it, and a live stream has no WebRTC route
+/// without it.
+List<client.PlaybackMediaCapability> fitMediaCapabilities(
+  List<client.PlaybackMediaCapability> capabilities, {
+  required int ceiling,
+  required bool webRtcLive,
+}) {
+  final fitted = List<client.PlaybackMediaCapability>.of(capabilities);
+  final reported = webRtcLive ? ceiling - 1 : ceiling;
+  if (fitted.length > reported) {
+    fitted.removeRange(reported, fitted.length);
+  }
+  if (webRtcLive) {
+    fitted.add(
+      client.PlaybackMediaCapability(
+        transport:
+            client_enum.PlaybackMediaTransport.PLAYBACK_MEDIA_TRANSPORT_WEB_RTC,
+        pipeline:
+            client_enum.PlaybackMediaPipeline.PLAYBACK_MEDIA_PIPELINE_NATIVE,
+      ),
+    );
+  }
+  return fitted;
 }
 
 bool supportsP2pMediaLoader() {
@@ -248,13 +278,12 @@ client.PlaybackClientProfile buildPlaybackClientProfile() {
         capability.transport ==
         client_enum.PlaybackMediaTransport.PLAYBACK_MEDIA_TRANSPORT_FLV,
   );
-  // Belt-and-braces: never exceed the protocol ceiling even if a future
-  // browser or candidate-list change widens the matrix again. Entries are
-  // appended in descending practical importance (baseline codecs per
-  // transport first), so a tail trim is the least harmful cut.
-  if (capabilities.length > _maxMediaCapabilities) {
-    capabilities.removeRange(_maxMediaCapabilities, capabilities.length);
-  }
+  final webRtcLive = supportsWebRtcLivePlayback();
+  final fitted = fitMediaCapabilities(
+    capabilities,
+    ceiling: _maxMediaCapabilities,
+    webRtcLive: webRtcLive,
+  );
 
   return client.PlaybackClientProfile(
     profileVersion: _version,
@@ -270,13 +299,15 @@ client.PlaybackClientProfile buildPlaybackClientProfile() {
         client_enum.PlaybackLiveTransport.PLAYBACK_LIVE_TRANSPORT_HLS,
       if (supportsFlv)
         client_enum.PlaybackLiveTransport.PLAYBACK_LIVE_TRANSPORT_FLV,
+      if (webRtcLive)
+        client_enum.PlaybackLiveTransport.PLAYBACK_LIVE_TRANSPORT_WHEP,
     ],
     audioCapability:
         client_enum.PlaybackAudioCapability.PLAYBACK_AUDIO_CAPABILITY_STEREO,
     subtitlePreference: client_enum
         .PlaybackSubtitlePreference
         .PLAYBACK_SUBTITLE_PREFERENCE_EXTERNAL,
-    mediaCapabilities: capabilities,
+    mediaCapabilities: fitted,
     supportsProviderProxy: true,
     supportsInsecureHttpMedia: Uri.base.scheme.toLowerCase() == 'http',
   );

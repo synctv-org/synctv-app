@@ -132,6 +132,8 @@ jobs:
           test/features/voice/infrastructure/voice_cleanup_web_test.dart
           test/features/voice/infrastructure/voice_remote_audio_playback_web_test.dart
           test/packages/synctv_video_player_media_kit/web_video_player_runtime_test.dart
+          test/packages/synctv_video_player_media_kit/whep_video_player_runtime_test.dart
+          test/packages/synctv_video_player_media_kit/whep_video_player_runtime_web_test.dart
 
       - name: Run Darwin Passkey package tests
         working-directory: packages/passkeys_darwin
