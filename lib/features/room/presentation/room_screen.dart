@@ -346,6 +346,26 @@ class _RoomScreenBase extends State<RoomScreen> {
   String? _videoPlayerSourceKey;
   int? _videoPlayerSourceExpireAt;
   bool _videoPlayerOverWebRtc = false;
+
+  /// Whether the viewer picked the route of the live stream. The stream keeps
+  /// it until another media plays.
+  bool _liveRoutePinnedByViewer = false;
+
+  /// Whether WebRTC failed for the run of the live stream. The stream keeps
+  /// its other route until it runs again.
+  bool _liveRoutePinnedByFailure = false;
+
+  bool get _liveRoutePinned =>
+      _liveRoutePinnedByViewer || _liveRoutePinnedByFailure;
+
+  void _resetLiveRoutePins({
+    required bool anotherMedia,
+    required bool anotherRun,
+  }) {
+    if (anotherMedia) _liveRoutePinnedByViewer = false;
+    if (anotherMedia || anotherRun) _liveRoutePinnedByFailure = false;
+  }
+
   DateTime? _erroredVideoControllerReloadAt;
   String? _initializingVideoSourceKey;
   bool _videoPlaybackHasProgress = false;
@@ -2097,11 +2117,24 @@ class _RoomScreenBase extends State<RoomScreen> {
   SyncTvPlaybackStatus _mergePlaybackStatus(
     SyncTvPlaybackStatus incoming, {
     required bool incomingHasTiming,
-  }) => mergePlaybackStatusSnapshot(
-    current: _currentStatus,
-    incoming: incoming,
-    incomingHasTiming: incomingHasTiming,
-  );
+  }) {
+    final currentEntry = _currentStatus?.entry;
+    final incomingEntry = incoming.entry;
+    _resetLiveRoutePins(
+      anotherMedia:
+          incomingEntry != null &&
+          incomingEntry.url.isNotEmpty &&
+          (currentEntry == null ||
+              !currentEntry.hasSamePlaybackIdentity(incomingEntry)),
+      anotherRun: liveStreamGenerationChanged(currentEntry, incomingEntry),
+    );
+    return mergePlaybackStatusSnapshot(
+      current: _currentStatus,
+      incoming: incoming,
+      incomingHasTiming: incomingHasTiming,
+      preferWebRtcLiveRoute: !_liveRoutePinned,
+    );
+  }
 
   void _deactivateP2pSubtitle() {
     unawaited(
@@ -2905,6 +2938,7 @@ class _RoomScreenBase extends State<RoomScreen> {
           _serverDefaultMode(requestedEntry),
         );
         if (fallback != null) {
+          _liveRoutePinnedByFailure = true;
           status = status.copyWith(
             entry: requestedEntry.selectPlayback(
               modeKey: fallback.key,
@@ -2930,6 +2964,11 @@ class _RoomScreenBase extends State<RoomScreen> {
     final generationChanged = liveStreamGenerationChanged(
       previousEntry,
       nextEntry,
+    );
+    // Another run of the stream takes the route its viewer prefers.
+    _resetLiveRoutePins(
+      anotherMedia: oldMovieId != nextMovieId,
+      anotherRun: generationChanged,
     );
     final sourceChanged =
         previousStatus != null &&
@@ -2980,6 +3019,11 @@ class _RoomScreenBase extends State<RoomScreen> {
       isDrainingEndedLiveStream: _isDrainingEndedLiveStream,
       samePlayerSource:
           !p2pMediaRouteChanged &&
+          !webRtcLiveRouteOfferedLate(
+            previous: previousEntry,
+            next: nextEntry,
+            routePinned: _liveRoutePinned,
+          ) &&
           ((newSourceKey != null && _videoPlayerSourceKey == newSourceKey) ||
               shouldRetainActivePlaybackSource(
                 previous: previousEntry,
@@ -3364,6 +3408,7 @@ class _RoomScreenBase extends State<RoomScreen> {
       _disposeControllerEventually(newController);
       if (overWebRtc && mounted && isLatest() && status?.entry != null) {
         debugPrint('WebRTC live playback failed, trying another route: $e');
+        _liveRoutePinnedByFailure = true;
         webRtcLivePlaybackMemory.rememberFailure(
           livePlaybackKeyOf(status!.entry!),
         );
@@ -3432,6 +3477,7 @@ class _RoomScreenBase extends State<RoomScreen> {
     final status = _currentStatus;
     final entry = status?.entry;
     if (status == null || entry == null) return;
+    if (entry.live) _liveRoutePinnedByViewer = true;
     final wasPlaying = _videoPlayerController?.value.isPlaying ?? false;
     final selected = entry.selectPlayback(
       modeKey: mode.key,

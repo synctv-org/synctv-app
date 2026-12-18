@@ -47,10 +47,12 @@ A live stream whose provider offers a WebRTC route starts over WHEP in a
 browser that exposes `RTCPeerConnection`, with the latency of a WebRTC session
 instead of segmented HTTP. A stream the session cannot carry, or a session that
 fails before its media arrives, plays over the provider's default route for the
-next ten minutes of that run of the stream. The playback options menu names the
-route "WebRTC". Picture-in-picture stays with the other routes: a browser shows
-the element of a media engine in its window, which a WebRTC session has no
-equivalent of.
+next ten minutes of that run of the stream, unless the viewer picks WebRTC
+again. A stream that comes back takes the route again as soon as the server
+offers it, unless the viewer picked another route for it. The playback options
+menu names the route "WebRTC". Picture-in-picture stays with the other routes:
+a browser shows the element of a media engine in its window, which a WebRTC
+session has no equivalent of.
 
 ## Browser features
 

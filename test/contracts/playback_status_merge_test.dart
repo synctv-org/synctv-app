@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:synctv_app/contracts/live_playback_route.dart';
 import 'package:synctv_app/contracts/synctv_models.dart';
 
 void main() {
@@ -61,6 +62,65 @@ void main() {
       expect(result.playingPlaylistId, current.playingPlaylistId);
       expect(result.targetHash, current.targetHash);
       expect(result.historyCursorId, current.historyCursorId);
+    });
+
+    test('a live stream takes WebRTC once the server offers it', () {
+      const hls = SyncTvPlaybackModeOption(
+        key: 'hls',
+        format: 'm3u8',
+        urls: [
+          SyncTvPlaybackUrlOption(
+            name: 'HLS',
+            url: 'https://a/live.m3u8',
+            format: 'm3u8',
+          ),
+        ],
+      );
+      const webRtc = SyncTvPlaybackModeOption(
+        key: webRtcLiveFormat,
+        format: webRtcLiveFormat,
+        urls: [
+          SyncTvPlaybackUrlOption(
+            name: 'WebRTC',
+            url: 'https://a/live/whep',
+            format: webRtcLiveFormat,
+          ),
+        ],
+      );
+      SyncTvPlaybackStatus live(
+        List<SyncTvPlaybackModeOption> modes,
+        String selected,
+      ) => SyncTvPlaybackStatus(
+        entry: RoomPlaybackEntry(
+          id: 'med_live',
+          name: 'Live',
+          url: modes.firstWhere((mode) => mode.key == selected).defaultUrl!.url,
+          live: true,
+
+          liveStreamGenerationId: 'generation-1',
+          playbackModes: modes,
+          selectedPlaybackMode: selected,
+        ),
+        playingMediaId: 'med_live',
+      );
+
+      // The route stays as the stream left it.
+      final kept = mergePlaybackStatusSnapshot(
+        current: live([hls], 'hls'),
+        incoming: live([hls, webRtc], webRtcLiveFormat),
+        incomingHasTiming: false,
+      );
+      expect(kept.entry?.selectedPlaybackMode, 'hls');
+
+      // A viewer who prefers WebRTC takes the route when it appears.
+      final taken = mergePlaybackStatusSnapshot(
+        current: live([hls], 'hls'),
+        incoming: live([hls, webRtc], webRtcLiveFormat),
+        incomingHasTiming: false,
+        preferWebRtcLiveRoute: true,
+      );
+      expect(taken.entry?.selectedPlaybackMode, webRtcLiveFormat);
+      expect(taken.entry?.url, 'https://a/live/whep');
     });
 
     test('reuses a loaded entry for a matching observe snapshot', () {

@@ -1,3 +1,4 @@
+import 'package:synctv_app/contracts/live_playback_route.dart';
 import 'package:synctv_app/contracts/synctv_models.dart';
 
 enum PlaybackPlayerUpdateAction { dispose, drain, keep, initialize, reload }
@@ -57,6 +58,24 @@ bool shouldRetainActivePlaybackSource({
       previous != null &&
       next != null &&
       previous.playbackAttachmentIdentity == next.playbackAttachmentIdentity;
+}
+
+/// Whether a live stream came to be offered over WebRTC after the player took
+/// another route for it. The update that announces a stream can come before
+/// the offer, which a stream makes once its media arrived. The stream takes
+/// the route then, unless the viewer picked the one it plays or WebRTC failed
+/// for the stream.
+bool webRtcLiveRouteOfferedLate({
+  required RoomMediaEntry? previous,
+  required RoomMediaEntry? next,
+  required bool routePinned,
+}) {
+  return !routePinned &&
+      previous != null &&
+      next != null &&
+      next.live &&
+      isWebRtcLiveEntry(next) &&
+      !isWebRtcLiveEntry(previous);
 }
 
 PlaybackPlayerUpdateAction playbackPlayerUpdateAction({

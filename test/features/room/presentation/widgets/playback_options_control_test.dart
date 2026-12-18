@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:synctv_app/contracts/live_playback_route.dart';
 import 'package:synctv_app/contracts/synctv_models.dart';
 import 'package:synctv_app/features/room/presentation/widgets/playback_options_control.dart';
 import 'package:synctv_app/l10n/app_localizations.dart';
@@ -51,6 +52,64 @@ void main() {
     await tester.pumpAndSettle();
     expect(selectedMode?.key, 'backup_1');
     expect(selectedMediaIndex, 0);
+  });
+
+  testWidgets('route menu names the routes of a live stream once', (
+    tester,
+  ) async {
+    const modes = [
+      SyncTvPlaybackModeOption(
+        key: 'hls',
+        format: 'm3u8',
+        urls: [
+          SyncTvPlaybackUrlOption(
+            name: 'HLS',
+            url: 'https://a',
+            format: 'm3u8',
+          ),
+        ],
+      ),
+      SyncTvPlaybackModeOption(
+        key: 'flv',
+        format: 'flv',
+        urls: [SyncTvPlaybackUrlOption(name: 'FLV', url: 'https://b')],
+      ),
+      SyncTvPlaybackModeOption(
+        key: webRtcLiveFormat,
+        format: webRtcLiveFormat,
+        urls: [
+          SyncTvPlaybackUrlOption(
+            name: 'WebRTC',
+            url: 'https://c',
+            format: webRtcLiveFormat,
+          ),
+        ],
+      ),
+    ];
+
+    await tester.pumpWidget(
+      _testApp(
+        PlaybackRouteControl(
+          modes: modes,
+          selectedModeKey: webRtcLiveFormat,
+          selectedMediaIndex: 0,
+          tooltip: 'Playback route',
+          onMediaSelected: (_, _) async {},
+        ),
+      ),
+    );
+
+    await tester.tap(find.byKey(const Key('playback_route_button')));
+    await tester.pumpAndSettle();
+
+    // Each route has its section label and its option, and the button of the
+    // control names the selected one. A route that is named after its format
+    // states the name once on all of them.
+    expect(find.text('WebRTC'), findsNWidgets(3));
+    expect(find.text('WebRTC · WebRTC'), findsNothing);
+    expect(find.text('FLV'), findsNWidgets(2));
+    expect(find.text('Flv'), findsNothing);
+    expect(find.text('HLS'), findsNWidgets(2));
   });
 
   testWidgets('compact route menu opens above the player control', (

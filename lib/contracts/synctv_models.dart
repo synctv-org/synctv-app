@@ -443,6 +443,7 @@ class SyncTvPlaybackModeOption {
       'proxy' || 'proxied' || 'proxy_direct' || 'direct_proxy' => '代理',
       'dash' => 'DASH',
       'hls' => 'HLS',
+      'flv' => 'FLV',
       webRtcLiveFormat => 'WebRTC',
       'mp4' => 'MP4',
       'progressive' => '普通视频',
@@ -1322,6 +1323,7 @@ SyncTvPlaybackStatus mergePlaybackStatusSnapshot({
   required SyncTvPlaybackStatus? current,
   required SyncTvPlaybackStatus incoming,
   required bool incomingHasTiming,
+  bool preferWebRtcLiveRoute = false,
 }) {
   final incomingEntry = incoming.entry;
   final currentEntry = current?.entry;
@@ -1357,11 +1359,22 @@ SyncTvPlaybackStatus mergePlaybackStatusSnapshot({
       hasSameEntry) {
     mergedEntry = currentEntry;
   } else if (hasSameEntry) {
-    mergedEntry = incomingEntry.url.isEmpty
-        ? currentEntry
-        : incomingEntry
-              .withPlaybackIdentityFrom(currentEntry)
-              .withPlaybackSelectionFrom(currentEntry);
+    RoomMediaEntry merged;
+    if (incomingEntry.url.isEmpty) {
+      merged = currentEntry;
+    } else {
+      merged = incomingEntry.withPlaybackIdentityFrom(currentEntry);
+      // The route of a live stream stays as its viewer left it. The stream
+      // takes WebRTC instead when the server comes to offer it, for a viewer
+      // who prefers that route.
+      final takesWebRtc =
+          preferWebRtcLiveRoute &&
+          incomingEntry.live &&
+          isWebRtcLiveEntry(incomingEntry) &&
+          !isWebRtcLiveEntry(currentEntry);
+      if (!takesWebRtc) merged = merged.withPlaybackSelectionFrom(currentEntry);
+    }
+    mergedEntry = merged;
   } else {
     mergedEntry = incomingEntry;
   }
