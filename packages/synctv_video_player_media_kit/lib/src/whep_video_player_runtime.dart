@@ -547,6 +547,10 @@ class WhepVideoPlayerRuntime implements VideoPlayerRuntime {
   Future<void> _applyPlaybackState() async {
     final sink = _sink;
     if (sink == null || !_initialized || _ended) return;
+    // The volume goes first: a browser lets a muted playback start before the
+    // user interacts with the page, so the sound has to be off by then when
+    // the player asked for silence.
+    await sink.setVolume(_volume);
     if (_playing) {
       try {
         await sink.setEnabled(true);
@@ -562,7 +566,6 @@ class WhepVideoPlayerRuntime implements VideoPlayerRuntime {
       _clock.stop();
       await sink.setEnabled(false);
     }
-    if (!_ended) await sink.setVolume(_volume);
   }
 
   void _emitPlaying() {

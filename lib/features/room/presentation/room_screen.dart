@@ -720,6 +720,12 @@ class _RoomScreenBase extends State<RoomScreen> {
     }
   }
 
+  /// Whether the player of the room offers picture-in-picture. A browser
+  /// shows the element of a media engine in its picture-in-picture window,
+  /// which a live stream over WebRTC has no equivalent of.
+  bool get _pictureInPictureOffered =>
+      _pictureInPictureAvailable && !(kIsWeb && _videoPlayerOverWebRtc);
+
   void _handleP2pPreferenceChanged() {
     _p2pPreferenceUpdateRequested = true;
     if (_p2pPreferenceUpdateRunning) return;
@@ -4063,7 +4069,7 @@ class _RoomScreenBase extends State<RoomScreen> {
                                   unawaited(_navigatePlayback(previous: false))
                             : null,
                         pictureInPictureActive: _pictureInPicture.active,
-                        onPictureInPictureChanged: _pictureInPictureAvailable
+                        onPictureInPictureChanged: _pictureInPictureOffered
                             ? (active) =>
                                   unawaited(_setPictureInPicture(active))
                             : null,
@@ -4606,7 +4612,7 @@ class _RoomScreenBase extends State<RoomScreen> {
                   ? () => unawaited(_navigatePlayback(previous: false))
                   : null,
               pictureInPictureActive: _pictureInPicture.active,
-              onPictureInPictureChanged: _pictureInPictureAvailable
+              onPictureInPictureChanged: _pictureInPictureOffered
                   ? (active) => unawaited(_setPictureInPicture(active))
                   : null,
               freeModeEnabled: _playbackModeConfig.freeModeEnabled,
