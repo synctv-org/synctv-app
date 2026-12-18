@@ -92,25 +92,6 @@ class RoomMemberRole extends $pb.ProtobufEnum {
   const RoomMemberRole._(super.value, super.name);
 }
 
-class MemberStatus extends $pb.ProtobufEnum {
-  static const MemberStatus MEMBER_STATUS_UNSPECIFIED =
-      MemberStatus._(0, _omitEnumNames ? '' : 'MEMBER_STATUS_UNSPECIFIED');
-  static const MemberStatus MEMBER_STATUS_ACTIVE =
-      MemberStatus._(1, _omitEnumNames ? '' : 'MEMBER_STATUS_ACTIVE');
-
-  static const $core.List<MemberStatus> values = <MemberStatus>[
-    MEMBER_STATUS_UNSPECIFIED,
-    MEMBER_STATUS_ACTIVE,
-  ];
-
-  static final $core.List<MemberStatus?> _byValue =
-      $pb.ProtobufEnum.$_initByValueList(values, 1);
-  static MemberStatus? valueOf($core.int value) =>
-      value < 0 || value >= _byValue.length ? null : _byValue[value];
-
-  const MemberStatus._(super.value, super.name);
-}
-
 /// Room lifecycle status. Banned state is tracked via is_banned.
 class RoomStatus extends $pb.ProtobufEnum {
   static const RoomStatus ROOM_STATUS_UNSPECIFIED =
@@ -210,41 +191,6 @@ class RoomPasswordPolicy extends $pb.ProtobufEnum {
       value < 0 || value >= _byValue.length ? null : _byValue[value];
 
   const RoomPasswordPolicy._(super.value, super.name);
-}
-
-/// Error codes for ErrorMessage
-class ErrorCode extends $pb.ProtobufEnum {
-  static const ErrorCode ERROR_CODE_UNSPECIFIED =
-      ErrorCode._(0, _omitEnumNames ? '' : 'ERROR_CODE_UNSPECIFIED');
-  static const ErrorCode ERROR_CODE_UNAUTHORIZED =
-      ErrorCode._(1, _omitEnumNames ? '' : 'ERROR_CODE_UNAUTHORIZED');
-  static const ErrorCode ERROR_CODE_FORBIDDEN =
-      ErrorCode._(2, _omitEnumNames ? '' : 'ERROR_CODE_FORBIDDEN');
-  static const ErrorCode ERROR_CODE_NOT_FOUND =
-      ErrorCode._(3, _omitEnumNames ? '' : 'ERROR_CODE_NOT_FOUND');
-  static const ErrorCode ERROR_CODE_RATE_LIMITED =
-      ErrorCode._(4, _omitEnumNames ? '' : 'ERROR_CODE_RATE_LIMITED');
-  static const ErrorCode ERROR_CODE_VALIDATION_FAILED =
-      ErrorCode._(5, _omitEnumNames ? '' : 'ERROR_CODE_VALIDATION_FAILED');
-  static const ErrorCode ERROR_CODE_INTERNAL =
-      ErrorCode._(6, _omitEnumNames ? '' : 'ERROR_CODE_INTERNAL');
-
-  static const $core.List<ErrorCode> values = <ErrorCode>[
-    ERROR_CODE_UNSPECIFIED,
-    ERROR_CODE_UNAUTHORIZED,
-    ERROR_CODE_FORBIDDEN,
-    ERROR_CODE_NOT_FOUND,
-    ERROR_CODE_RATE_LIMITED,
-    ERROR_CODE_VALIDATION_FAILED,
-    ERROR_CODE_INTERNAL,
-  ];
-
-  static final $core.List<ErrorCode?> _byValue =
-      $pb.ProtobufEnum.$_initByValueList(values, 6);
-  static ErrorCode? valueOf($core.int value) =>
-      value < 0 || value >= _byValue.length ? null : _byValue[value];
-
-  const ErrorCode._(super.value, super.name);
 }
 
 const $core.bool _omitEnumNames =

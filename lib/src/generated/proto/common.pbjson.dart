@@ -64,20 +64,6 @@ final $typed_data.Uint8List roomMemberRoleDescriptor = $convert.base64Decode(
     '9PTV9NRU1CRVJfUk9MRV9DUkVBVE9SEAESGgoWUk9PTV9NRU1CRVJfUk9MRV9BRE1JThACEhsK'
     'F1JPT01fTUVNQkVSX1JPTEVfTUVNQkVSEAMSGgoWUk9PTV9NRU1CRVJfUk9MRV9HVUVTVBAE');
 
-@$core.Deprecated('Use memberStatusDescriptor instead')
-const MemberStatus$json = {
-  '1': 'MemberStatus',
-  '2': [
-    {'1': 'MEMBER_STATUS_UNSPECIFIED', '2': 0},
-    {'1': 'MEMBER_STATUS_ACTIVE', '2': 1},
-  ],
-};
-
-/// Descriptor for `MemberStatus`. Decode as a `google.protobuf.EnumDescriptorProto`.
-final $typed_data.Uint8List memberStatusDescriptor = $convert.base64Decode(
-    'CgxNZW1iZXJTdGF0dXMSHQoZTUVNQkVSX1NUQVRVU19VTlNQRUNJRklFRBAAEhgKFE1FTUJFUl'
-    '9TVEFUVVNfQUNUSVZFEAE=');
-
 @$core.Deprecated('Use roomStatusDescriptor instead')
 const RoomStatus$json = {
   '1': 'RoomStatus',
@@ -142,27 +128,6 @@ final $typed_data.Uint8List roomPasswordPolicyDescriptor = $convert.base64Decode
     'ChJSb29tUGFzc3dvcmRQb2xpY3kSJAogUk9PTV9QQVNTV09SRF9QT0xJQ1lfVU5TUEVDSUZJRU'
     'QQABIhCh1ST09NX1BBU1NXT1JEX1BPTElDWV9PUFRJT05BTBABEiEKHVJPT01fUEFTU1dPUkRf'
     'UE9MSUNZX1JFUVVJUkVEEAISIgoeUk9PTV9QQVNTV09SRF9QT0xJQ1lfRk9SQklEREVOEAM=');
-
-@$core.Deprecated('Use errorCodeDescriptor instead')
-const ErrorCode$json = {
-  '1': 'ErrorCode',
-  '2': [
-    {'1': 'ERROR_CODE_UNSPECIFIED', '2': 0},
-    {'1': 'ERROR_CODE_UNAUTHORIZED', '2': 1},
-    {'1': 'ERROR_CODE_FORBIDDEN', '2': 2},
-    {'1': 'ERROR_CODE_NOT_FOUND', '2': 3},
-    {'1': 'ERROR_CODE_RATE_LIMITED', '2': 4},
-    {'1': 'ERROR_CODE_VALIDATION_FAILED', '2': 5},
-    {'1': 'ERROR_CODE_INTERNAL', '2': 6},
-  ],
-};
-
-/// Descriptor for `ErrorCode`. Decode as a `google.protobuf.EnumDescriptorProto`.
-final $typed_data.Uint8List errorCodeDescriptor = $convert.base64Decode(
-    'CglFcnJvckNvZGUSGgoWRVJST1JfQ09ERV9VTlNQRUNJRklFRBAAEhsKF0VSUk9SX0NPREVfVU'
-    '5BVVRIT1JJWkVEEAESGAoURVJST1JfQ09ERV9GT1JCSURERU4QAhIYChRFUlJPUl9DT0RFX05P'
-    'VF9GT1VORBADEhsKF0VSUk9SX0NPREVfUkFURV9MSU1JVEVEEAQSIAocRVJST1JfQ09ERV9WQU'
-    'xJREFUSU9OX0ZBSUxFRBAFEhcKE0VSUk9SX0NPREVfSU5URVJOQUwQBg==');
 
 @$core.Deprecated('Use roomMemberDescriptor instead')
 const RoomMember$json = {

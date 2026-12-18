@@ -918,6 +918,248 @@ class NextcloudSubtitleResponse extends $pb.GeneratedMessage {
   $0.StreamChunk ensureChunk() => $_ensure(0);
 }
 
+class GetNextcloudPreviewResourceRequest extends $pb.GeneratedMessage {
+  factory GetNextcloudPreviewResourceRequest({
+    $core.String? serverId,
+    $core.String? credentialOwnerId,
+    $fixnum.Int64? fileId,
+    $core.int? width,
+    $core.int? height,
+    $core.bool? crop,
+    $core.String? sig,
+    $core.String? uid,
+    $core.String? rid,
+    $fixnum.Int64? exp,
+  }) {
+    final result = GetNextcloudPreviewResourceRequest._();
+    if (serverId != null) result.serverId = serverId;
+    if (credentialOwnerId != null) result.credentialOwnerId = credentialOwnerId;
+    if (fileId != null) result.fileId = fileId;
+    if (width != null) result.width = width;
+    if (height != null) result.height = height;
+    if (crop != null) result.crop = crop;
+    if (sig != null) result.sig = sig;
+    if (uid != null) result.uid = uid;
+    if (rid != null) result.rid = rid;
+    if (exp != null) result.exp = exp;
+    return result;
+  }
+
+  GetNextcloudPreviewResourceRequest._();
+
+  factory GetNextcloudPreviewResourceRequest.fromBuffer(
+          $core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      GetNextcloudPreviewResourceRequest()..mergeFromBuffer(data, registry);
+  factory GetNextcloudPreviewResourceRequest.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      GetNextcloudPreviewResourceRequest()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'GetNextcloudPreviewResourceRequest',
+      package: const $pb.PackageName(
+          _omitMessageNames ? '' : 'synctv.playback_provider.nextcloud'),
+      createEmptyInstance: GetNextcloudPreviewResourceRequest.$_createMessage)
+    ..aOS(1, _omitFieldNames ? '' : 'serverId')
+    ..aOS(2, _omitFieldNames ? '' : 'credentialOwnerId')
+    ..a<$fixnum.Int64>(3, _omitFieldNames ? '' : 'fileId', $pb.PbFieldType.OU6,
+        defaultOrMaker: $fixnum.Int64.ZERO)
+    ..aI(4, _omitFieldNames ? '' : 'width', fieldType: $pb.PbFieldType.OU3)
+    ..aI(5, _omitFieldNames ? '' : 'height', fieldType: $pb.PbFieldType.OU3)
+    ..aOB(6, _omitFieldNames ? '' : 'crop')
+    ..aOS(7, _omitFieldNames ? '' : 'sig')
+    ..aOS(8, _omitFieldNames ? '' : 'uid')
+    ..aOS(9, _omitFieldNames ? '' : 'rid')
+    ..aInt64(10, _omitFieldNames ? '' : 'exp')
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  GetNextcloudPreviewResourceRequest clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  GetNextcloudPreviewResourceRequest copyWith(
+          void Function(GetNextcloudPreviewResourceRequest) updates) =>
+      super.copyWith((message) =>
+              updates(message as GetNextcloudPreviewResourceRequest))
+          as GetNextcloudPreviewResourceRequest;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetNextcloudPreviewResourceRequest() / GetNextcloudPreviewResourceRequest.new instead')
+  static GetNextcloudPreviewResourceRequest create() =>
+      GetNextcloudPreviewResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetNextcloudPreviewResourceRequest._();
+  @$core.override
+  GetNextcloudPreviewResourceRequest createEmptyInstance() =>
+      GetNextcloudPreviewResourceRequest._();
+  @$core.pragma('dart2js:noInline')
+  static GetNextcloudPreviewResourceRequest getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<GetNextcloudPreviewResourceRequest>(
+          GetNextcloudPreviewResourceRequest.$_createMessage);
+  static GetNextcloudPreviewResourceRequest? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $core.String get serverId => $_getSZ(0);
+  @$pb.TagNumber(1)
+  set serverId($core.String value) => $_setString(0, value);
+  @$pb.TagNumber(1)
+  $core.bool hasServerId() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearServerId() => $_clearField(1);
+
+  @$pb.TagNumber(2)
+  $core.String get credentialOwnerId => $_getSZ(1);
+  @$pb.TagNumber(2)
+  set credentialOwnerId($core.String value) => $_setString(1, value);
+  @$pb.TagNumber(2)
+  $core.bool hasCredentialOwnerId() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearCredentialOwnerId() => $_clearField(2);
+
+  @$pb.TagNumber(3)
+  $fixnum.Int64 get fileId => $_getI64(2);
+  @$pb.TagNumber(3)
+  set fileId($fixnum.Int64 value) => $_setInt64(2, value);
+  @$pb.TagNumber(3)
+  $core.bool hasFileId() => $_has(2);
+  @$pb.TagNumber(3)
+  void clearFileId() => $_clearField(3);
+
+  @$pb.TagNumber(4)
+  $core.int get width => $_getIZ(3);
+  @$pb.TagNumber(4)
+  set width($core.int value) => $_setUnsignedInt32(3, value);
+  @$pb.TagNumber(4)
+  $core.bool hasWidth() => $_has(3);
+  @$pb.TagNumber(4)
+  void clearWidth() => $_clearField(4);
+
+  @$pb.TagNumber(5)
+  $core.int get height => $_getIZ(4);
+  @$pb.TagNumber(5)
+  set height($core.int value) => $_setUnsignedInt32(4, value);
+  @$pb.TagNumber(5)
+  $core.bool hasHeight() => $_has(4);
+  @$pb.TagNumber(5)
+  void clearHeight() => $_clearField(5);
+
+  @$pb.TagNumber(6)
+  $core.bool get crop => $_getBF(5);
+  @$pb.TagNumber(6)
+  set crop($core.bool value) => $_setBool(5, value);
+  @$pb.TagNumber(6)
+  $core.bool hasCrop() => $_has(5);
+  @$pb.TagNumber(6)
+  void clearCrop() => $_clearField(6);
+
+  @$pb.TagNumber(7)
+  $core.String get sig => $_getSZ(6);
+  @$pb.TagNumber(7)
+  set sig($core.String value) => $_setString(6, value);
+  @$pb.TagNumber(7)
+  $core.bool hasSig() => $_has(6);
+  @$pb.TagNumber(7)
+  void clearSig() => $_clearField(7);
+
+  @$pb.TagNumber(8)
+  $core.String get uid => $_getSZ(7);
+  @$pb.TagNumber(8)
+  set uid($core.String value) => $_setString(7, value);
+  @$pb.TagNumber(8)
+  $core.bool hasUid() => $_has(7);
+  @$pb.TagNumber(8)
+  void clearUid() => $_clearField(8);
+
+  @$pb.TagNumber(9)
+  $core.String get rid => $_getSZ(8);
+  @$pb.TagNumber(9)
+  set rid($core.String value) => $_setString(8, value);
+  @$pb.TagNumber(9)
+  $core.bool hasRid() => $_has(8);
+  @$pb.TagNumber(9)
+  void clearRid() => $_clearField(9);
+
+  @$pb.TagNumber(10)
+  $fixnum.Int64 get exp => $_getI64(9);
+  @$pb.TagNumber(10)
+  set exp($fixnum.Int64 value) => $_setInt64(9, value);
+  @$pb.TagNumber(10)
+  $core.bool hasExp() => $_has(9);
+  @$pb.TagNumber(10)
+  void clearExp() => $_clearField(10);
+}
+
+class NextcloudPreviewResourceResponse extends $pb.GeneratedMessage {
+  factory NextcloudPreviewResourceResponse({
+    $0.StreamChunk? chunk,
+  }) {
+    final result = NextcloudPreviewResourceResponse._();
+    if (chunk != null) result.chunk = chunk;
+    return result;
+  }
+
+  NextcloudPreviewResourceResponse._();
+
+  factory NextcloudPreviewResourceResponse.fromBuffer(
+          $core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      NextcloudPreviewResourceResponse()..mergeFromBuffer(data, registry);
+  factory NextcloudPreviewResourceResponse.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      NextcloudPreviewResourceResponse()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'NextcloudPreviewResourceResponse',
+      package: const $pb.PackageName(
+          _omitMessageNames ? '' : 'synctv.playback_provider.nextcloud'),
+      createEmptyInstance: NextcloudPreviewResourceResponse.$_createMessage)
+    ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
+        subBuilder: $0.StreamChunk.$_createMessage)
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  NextcloudPreviewResourceResponse clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  NextcloudPreviewResourceResponse copyWith(
+          void Function(NextcloudPreviewResourceResponse) updates) =>
+      super.copyWith(
+              (message) => updates(message as NextcloudPreviewResourceResponse))
+          as NextcloudPreviewResourceResponse;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use NextcloudPreviewResourceResponse() / NextcloudPreviewResourceResponse.new instead')
+  static NextcloudPreviewResourceResponse create() =>
+      NextcloudPreviewResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      NextcloudPreviewResourceResponse._();
+  @$core.override
+  NextcloudPreviewResourceResponse createEmptyInstance() =>
+      NextcloudPreviewResourceResponse._();
+  @$core.pragma('dart2js:noInline')
+  static NextcloudPreviewResourceResponse getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<NextcloudPreviewResourceResponse>(
+          NextcloudPreviewResourceResponse.$_createMessage);
+  static NextcloudPreviewResourceResponse? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $0.StreamChunk get chunk => $_getN(0);
+  @$pb.TagNumber(1)
+  set chunk($0.StreamChunk value) => $_setField(1, value);
+  @$pb.TagNumber(1)
+  $core.bool hasChunk() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearChunk() => $_clearField(1);
+  @$pb.TagNumber(1)
+  $0.StreamChunk ensureChunk() => $_ensure(0);
+}
+
 class NextcloudPlaybackProviderServiceApi {
   final $pb.RpcClient _client;
 
@@ -955,6 +1197,14 @@ class NextcloudPlaybackProviderServiceApi {
           'GetSubtitle',
           request,
           NextcloudSubtitleResponse());
+  $async.Future<NextcloudPreviewResourceResponse> getPreviewResource(
+          $pb.ClientContext? ctx, GetNextcloudPreviewResourceRequest request) =>
+      _client.invoke<NextcloudPreviewResourceResponse>(
+          ctx,
+          'NextcloudPlaybackProviderService',
+          'GetPreviewResource',
+          request,
+          NextcloudPreviewResourceResponse());
 }
 
 const $core.bool _omitFieldNames =

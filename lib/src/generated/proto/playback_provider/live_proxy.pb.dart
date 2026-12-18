@@ -28,6 +28,7 @@ class GetLiveProxyFlvStreamRequest extends $pb.GeneratedMessage {
     $core.String? rid,
     $fixnum.Int64? exp,
     $core.bool? head,
+    $core.String? rung,
   }) {
     final result = GetLiveProxyFlvStreamRequest._();
     if (version != null) result.version = version;
@@ -36,6 +37,7 @@ class GetLiveProxyFlvStreamRequest extends $pb.GeneratedMessage {
     if (rid != null) result.rid = rid;
     if (exp != null) result.exp = exp;
     if (head != null) result.head = head;
+    if (rung != null) result.rung = rung;
     return result;
   }
 
@@ -59,6 +61,7 @@ class GetLiveProxyFlvStreamRequest extends $pb.GeneratedMessage {
     ..aOS(4, _omitFieldNames ? '' : 'rid')
     ..aInt64(5, _omitFieldNames ? '' : 'exp')
     ..aOB(6, _omitFieldNames ? '' : 'head')
+    ..aOS(7, _omitFieldNames ? '' : 'rung')
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -142,6 +145,16 @@ class GetLiveProxyFlvStreamRequest extends $pb.GeneratedMessage {
   $core.bool hasHead() => $_has(5);
   @$pb.TagNumber(6)
   void clearHead() => $_clearField(6);
+
+  /// Transcode rung preset; empty means the source quality.
+  @$pb.TagNumber(7)
+  $core.String get rung => $_getSZ(6);
+  @$pb.TagNumber(7)
+  set rung($core.String value) => $_setString(6, value);
+  @$pb.TagNumber(7)
+  $core.bool hasRung() => $_has(6);
+  @$pb.TagNumber(7)
+  void clearRung() => $_clearField(7);
 }
 
 class LiveProxyFlvStreamResponse extends $pb.GeneratedMessage {
@@ -217,6 +230,7 @@ class GetLiveProxyHlsMasterRequest extends $pb.GeneratedMessage {
     $core.String? uid,
     $core.String? rid,
     $fixnum.Int64? exp,
+    $core.String? rung,
   }) {
     final result = GetLiveProxyHlsMasterRequest._();
     if (version != null) result.version = version;
@@ -224,6 +238,7 @@ class GetLiveProxyHlsMasterRequest extends $pb.GeneratedMessage {
     if (uid != null) result.uid = uid;
     if (rid != null) result.rid = rid;
     if (exp != null) result.exp = exp;
+    if (rung != null) result.rung = rung;
     return result;
   }
 
@@ -246,6 +261,7 @@ class GetLiveProxyHlsMasterRequest extends $pb.GeneratedMessage {
     ..aOS(3, _omitFieldNames ? '' : 'uid')
     ..aOS(4, _omitFieldNames ? '' : 'rid')
     ..aInt64(5, _omitFieldNames ? '' : 'exp')
+    ..aOS(6, _omitFieldNames ? '' : 'rung')
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -320,6 +336,16 @@ class GetLiveProxyHlsMasterRequest extends $pb.GeneratedMessage {
   $core.bool hasExp() => $_has(4);
   @$pb.TagNumber(5)
   void clearExp() => $_clearField(5);
+
+  /// Transcode rung preset; empty means the source quality.
+  @$pb.TagNumber(6)
+  $core.String get rung => $_getSZ(5);
+  @$pb.TagNumber(6)
+  set rung($core.String value) => $_setString(5, value);
+  @$pb.TagNumber(6)
+  $core.bool hasRung() => $_has(5);
+  @$pb.TagNumber(6)
+  void clearRung() => $_clearField(6);
 }
 
 class LiveProxyHlsMasterResponse extends $pb.GeneratedMessage {
@@ -396,6 +422,7 @@ class GetLiveProxyHlsPlaylistRequest extends $pb.GeneratedMessage {
     $core.String? uid,
     $core.String? rid,
     $fixnum.Int64? exp,
+    $core.String? rung,
   }) {
     final result = GetLiveProxyHlsPlaylistRequest._();
     if (version != null) result.version = version;
@@ -404,6 +431,7 @@ class GetLiveProxyHlsPlaylistRequest extends $pb.GeneratedMessage {
     if (uid != null) result.uid = uid;
     if (rid != null) result.rid = rid;
     if (exp != null) result.exp = exp;
+    if (rung != null) result.rung = rung;
     return result;
   }
 
@@ -427,6 +455,7 @@ class GetLiveProxyHlsPlaylistRequest extends $pb.GeneratedMessage {
     ..aOS(4, _omitFieldNames ? '' : 'uid')
     ..aOS(5, _omitFieldNames ? '' : 'rid')
     ..aInt64(6, _omitFieldNames ? '' : 'exp')
+    ..aOS(7, _omitFieldNames ? '' : 'rung')
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -510,6 +539,16 @@ class GetLiveProxyHlsPlaylistRequest extends $pb.GeneratedMessage {
   $core.bool hasExp() => $_has(5);
   @$pb.TagNumber(6)
   void clearExp() => $_clearField(6);
+
+  /// Transcode rung preset; empty means the source quality.
+  @$pb.TagNumber(7)
+  $core.String get rung => $_getSZ(6);
+  @$pb.TagNumber(7)
+  set rung($core.String value) => $_setString(6, value);
+  @$pb.TagNumber(7)
+  $core.bool hasRung() => $_has(6);
+  @$pb.TagNumber(7)
+  void clearRung() => $_clearField(7);
 }
 
 class LiveProxyHlsPlaylistResponse extends $pb.GeneratedMessage {
@@ -590,6 +629,7 @@ class GetLiveProxyHlsSegmentRequest extends $pb.GeneratedMessage {
     $fixnum.Int64? exp,
     $core.String? range,
     $core.bool? head,
+    $core.String? rung,
   }) {
     final result = GetLiveProxyHlsSegmentRequest._();
     if (version != null) result.version = version;
@@ -601,6 +641,7 @@ class GetLiveProxyHlsSegmentRequest extends $pb.GeneratedMessage {
     if (exp != null) result.exp = exp;
     if (range != null) result.range = range;
     if (head != null) result.head = head;
+    if (rung != null) result.rung = rung;
     return result;
   }
 
@@ -627,6 +668,7 @@ class GetLiveProxyHlsSegmentRequest extends $pb.GeneratedMessage {
     ..aInt64(7, _omitFieldNames ? '' : 'exp')
     ..aOS(8, _omitFieldNames ? '' : 'range')
     ..aOB(9, _omitFieldNames ? '' : 'head')
+    ..aOS(10, _omitFieldNames ? '' : 'rung')
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -737,6 +779,16 @@ class GetLiveProxyHlsSegmentRequest extends $pb.GeneratedMessage {
   $core.bool hasHead() => $_has(8);
   @$pb.TagNumber(9)
   void clearHead() => $_clearField(9);
+
+  /// Transcode rung preset; empty means the source quality.
+  @$pb.TagNumber(10)
+  $core.String get rung => $_getSZ(9);
+  @$pb.TagNumber(10)
+  set rung($core.String value) => $_setString(9, value);
+  @$pb.TagNumber(10)
+  $core.bool hasRung() => $_has(9);
+  @$pb.TagNumber(10)
+  void clearRung() => $_clearField(10);
 }
 
 class LiveProxyHlsSegmentResponse extends $pb.GeneratedMessage {

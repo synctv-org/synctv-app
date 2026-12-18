@@ -156,6 +156,122 @@ final $typed_data.Uint8List synologySubtitleResponseDescriptor =
         'ChhTeW5vbG9neVN1YnRpdGxlUmVzcG9uc2USQgoFY2h1bmsYASABKAsyLC5zeW5jdHYucGxheW'
         'JhY2tfcHJvdmlkZXIuY29tbW9uLlN0cmVhbUNodW5rUgVjaHVuaw==');
 
+@$core.Deprecated('Use synologyFileImageResourceDescriptor instead')
+const SynologyFileImageResource$json = {
+  '1': 'SynologyFileImageResource',
+  '2': [
+    {'1': 'path', '3': 1, '4': 1, '5': 9, '8': {}, '10': 'path'},
+    {'1': 'size', '3': 2, '4': 1, '5': 9, '8': {}, '10': 'size'},
+  ],
+};
+
+/// Descriptor for `SynologyFileImageResource`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List synologyFileImageResourceDescriptor =
+    $convert.base64Decode(
+        'ChlTeW5vbG9neUZpbGVJbWFnZVJlc291cmNlEhsKBHBhdGgYASABKAlCB7pIBHICEAFSBHBhdG'
+        'gSGwoEc2l6ZRgCIAEoCUIHukgEcgIQAVIEc2l6ZQ==');
+
+@$core.Deprecated('Use synologyPosterImageResourceDescriptor instead')
+const SynologyPosterImageResource$json = {
+  '1': 'SynologyPosterImageResource',
+  '2': [
+    {'1': 'item_id', '3': 1, '4': 1, '5': 3, '10': 'itemId'},
+    {'1': 'media_type', '3': 2, '4': 1, '5': 9, '8': {}, '10': 'mediaType'},
+    {
+      '1': 'poster_mtime',
+      '3': 3,
+      '4': 1,
+      '5': 9,
+      '9': 0,
+      '10': 'posterMtime',
+      '17': true
+    },
+  ],
+  '8': [
+    {'1': '_poster_mtime'},
+  ],
+};
+
+/// Descriptor for `SynologyPosterImageResource`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List synologyPosterImageResourceDescriptor =
+    $convert.base64Decode(
+        'ChtTeW5vbG9neVBvc3RlckltYWdlUmVzb3VyY2USFwoHaXRlbV9pZBgBIAEoA1IGaXRlbUlkEi'
+        'YKCm1lZGlhX3R5cGUYAiABKAlCB7pIBHICEAFSCW1lZGlhVHlwZRImCgxwb3N0ZXJfbXRpbWUY'
+        'AyABKAlIAFILcG9zdGVyTXRpbWWIAQFCDwoNX3Bvc3Rlcl9tdGltZQ==');
+
+@$core.Deprecated('Use getSynologyImageResourceRequestDescriptor instead')
+const GetSynologyImageResourceRequest$json = {
+  '1': 'GetSynologyImageResourceRequest',
+  '2': [
+    {'1': 'server_id', '3': 1, '4': 1, '5': 9, '8': {}, '10': 'serverId'},
+    {
+      '1': 'credential_owner_id',
+      '3': 2,
+      '4': 1,
+      '5': 9,
+      '8': {},
+      '10': 'credentialOwnerId'
+    },
+    {
+      '1': 'file',
+      '3': 3,
+      '4': 1,
+      '5': 11,
+      '6': '.synctv.playback_provider.synology.SynologyFileImageResource',
+      '9': 0,
+      '10': 'file'
+    },
+    {
+      '1': 'poster',
+      '3': 4,
+      '4': 1,
+      '5': 11,
+      '6': '.synctv.playback_provider.synology.SynologyPosterImageResource',
+      '9': 0,
+      '10': 'poster'
+    },
+    {'1': 'sig', '3': 5, '4': 1, '5': 9, '8': {}, '10': 'sig'},
+    {'1': 'uid', '3': 6, '4': 1, '5': 9, '8': {}, '10': 'uid'},
+    {'1': 'rid', '3': 7, '4': 1, '5': 9, '8': {}, '10': 'rid'},
+    {'1': 'exp', '3': 8, '4': 1, '5': 3, '10': 'exp'},
+  ],
+  '8': [
+    {'1': 'image', '2': {}},
+  ],
+};
+
+/// Descriptor for `GetSynologyImageResourceRequest`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List getSynologyImageResourceRequestDescriptor = $convert.base64Decode(
+    'Ch9HZXRTeW5vbG9neUltYWdlUmVzb3VyY2VSZXF1ZXN0EiQKCXNlcnZlcl9pZBgBIAEoCUIHuk'
+    'gEcgIQAVIIc2VydmVySWQSNwoTY3JlZGVudGlhbF9vd25lcl9pZBgCIAEoCUIHukgEcgIQAVIR'
+    'Y3JlZGVudGlhbE93bmVySWQSUgoEZmlsZRgDIAEoCzI8LnN5bmN0di5wbGF5YmFja19wcm92aW'
+    'Rlci5zeW5vbG9neS5TeW5vbG9neUZpbGVJbWFnZVJlc291cmNlSABSBGZpbGUSWAoGcG9zdGVy'
+    'GAQgASgLMj4uc3luY3R2LnBsYXliYWNrX3Byb3ZpZGVyLnN5bm9sb2d5LlN5bm9sb2d5UG9zdG'
+    'VySW1hZ2VSZXNvdXJjZUgAUgZwb3N0ZXISGQoDc2lnGAUgASgJQge6SARyAhABUgNzaWcSGQoD'
+    'dWlkGAYgASgJQge6SARyAhABUgN1aWQSGQoDcmlkGAcgASgJQge6SARyAhABUgNyaWQSEAoDZX'
+    'hwGAggASgDUgNleHBCDgoFaW1hZ2USBbpIAggB');
+
+@$core.Deprecated('Use synologyImageResourceResponseDescriptor instead')
+const SynologyImageResourceResponse$json = {
+  '1': 'SynologyImageResourceResponse',
+  '2': [
+    {
+      '1': 'chunk',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.synctv.playback_provider.common.StreamChunk',
+      '10': 'chunk'
+    },
+  ],
+};
+
+/// Descriptor for `SynologyImageResourceResponse`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List synologyImageResourceResponseDescriptor =
+    $convert.base64Decode(
+        'Ch1TeW5vbG9neUltYWdlUmVzb3VyY2VSZXNwb25zZRJCCgVjaHVuaxgBIAEoCzIsLnN5bmN0di'
+        '5wbGF5YmFja19wcm92aWRlci5jb21tb24uU3RyZWFtQ2h1bmtSBWNodW5r');
+
 const $core.Map<$core.String, $core.dynamic>
     SynologyPlaybackProviderServiceBase$json = {
   '1': 'SynologyPlaybackProviderService',
@@ -178,6 +294,12 @@ const $core.Map<$core.String, $core.dynamic>
       '3': '.synctv.playback_provider.synology.SynologySubtitleResponse',
       '6': true
     },
+    {
+      '1': 'GetImageResource',
+      '2': '.synctv.playback_provider.synology.GetSynologyImageResourceRequest',
+      '3': '.synctv.playback_provider.synology.SynologyImageResourceResponse',
+      '6': true
+    },
   ],
 };
 
@@ -197,6 +319,14 @@ const $core.Map<$core.String, $core.Map<$core.String, $core.dynamic>>
       GetSynologySubtitleRequest$json,
   '.synctv.playback_provider.synology.SynologySubtitleResponse':
       SynologySubtitleResponse$json,
+  '.synctv.playback_provider.synology.GetSynologyImageResourceRequest':
+      GetSynologyImageResourceRequest$json,
+  '.synctv.playback_provider.synology.SynologyFileImageResource':
+      SynologyFileImageResource$json,
+  '.synctv.playback_provider.synology.SynologyPosterImageResource':
+      SynologyPosterImageResource$json,
+  '.synctv.playback_provider.synology.SynologyImageResourceResponse':
+      SynologyImageResourceResponse$json,
 };
 
 /// Descriptor for `SynologyPlaybackProviderService`. Decode as a `google.protobuf.ServiceDescriptorProto`.
@@ -209,4 +339,7 @@ final $typed_data.Uint8List synologyPlaybackProviderServiceDescriptor = $convert
     'VyLnN5bm9sb2d5LlN5bm9sb2d5U2VnbWVudFJlc3BvbnNlMAESiwEKC0dldFN1YnRpdGxlEj0u'
     'c3luY3R2LnBsYXliYWNrX3Byb3ZpZGVyLnN5bm9sb2d5LkdldFN5bm9sb2d5U3VidGl0bGVSZX'
     'F1ZXN0Gjsuc3luY3R2LnBsYXliYWNrX3Byb3ZpZGVyLnN5bm9sb2d5LlN5bm9sb2d5U3VidGl0'
-    'bGVSZXNwb25zZTAB');
+    'bGVSZXNwb25zZTABEpoBChBHZXRJbWFnZVJlc291cmNlEkIuc3luY3R2LnBsYXliYWNrX3Byb3'
+    'ZpZGVyLnN5bm9sb2d5LkdldFN5bm9sb2d5SW1hZ2VSZXNvdXJjZVJlcXVlc3QaQC5zeW5jdHYu'
+    'cGxheWJhY2tfcHJvdmlkZXIuc3lub2xvZ3kuU3lub2xvZ3lJbWFnZVJlc291cmNlUmVzcG9uc2'
+    'UwAQ==');

@@ -8011,14 +8011,14 @@ final $typed_data.Uint8List playbackClientProfileDescriptor = $convert.base64Dec
     'bnNwb3J0cxgIIAMoDjIkLnN5bmN0di5jbGllbnQuUGxheWJhY2tMaXZlVHJhbnNwb3J0Qg26SA'
     'qSAQciBYIBAhABUhdzdXBwb3J0ZWRMaXZlVHJhbnNwb3J0cxInCg9wcm9maWxlX3ZlcnNpb24Y'
     'CSABKA1SDnByb2ZpbGVWZXJzaW9uElQKC2Vudmlyb25tZW50GAogASgOMiguc3luY3R2LmNsaW'
-    'VudC5QbGF5YmFja0NsaWVudEVudmlyb25tZW50Qgi6SAWCAQIQAVILZW52aXJvbm1lbnQSXwoS'
+    'VudC5QbGF5YmFja0NsaWVudEVudmlyb25tZW50Qgi6SAWCAQIQAVILZW52aXJvbm1lbnQSYAoS'
     'bWVkaWFfY2FwYWJpbGl0aWVzGAsgAygLMiYuc3luY3R2LmNsaWVudC5QbGF5YmFja01lZGlhQ2'
-    'FwYWJpbGl0eUIIukgFkgECEEBSEW1lZGlhQ2FwYWJpbGl0aWVzEj8KHHN1cHBvcnRzX2N1c3Rv'
-    'bV9odHRwX2hlYWRlcnMYDCABKAhSGXN1cHBvcnRzQ3VzdG9tSHR0cEhlYWRlcnMSNgoXc3VwcG'
-    '9ydHNfcHJvdmlkZXJfcHJveHkYDSABKAhSFXN1cHBvcnRzUHJvdmlkZXJQcm94eRI/ChxzdXBw'
-    'b3J0c19pbnNlY3VyZV9odHRwX21lZGlhGBQgASgIUhlzdXBwb3J0c0luc2VjdXJlSHR0cE1lZG'
-    'lhQhgKFl9tYXhfc3RyZWFtaW5nX2JpdHJhdGVCFQoTX21heF9hdWRpb19jaGFubmVsc0oECA4Q'
-    'FA==');
+    'FwYWJpbGl0eUIJukgGkgEDEIABUhFtZWRpYUNhcGFiaWxpdGllcxI/ChxzdXBwb3J0c19jdXN0'
+    'b21faHR0cF9oZWFkZXJzGAwgASgIUhlzdXBwb3J0c0N1c3RvbUh0dHBIZWFkZXJzEjYKF3N1cH'
+    'BvcnRzX3Byb3ZpZGVyX3Byb3h5GA0gASgIUhVzdXBwb3J0c1Byb3ZpZGVyUHJveHkSPwocc3Vw'
+    'cG9ydHNfaW5zZWN1cmVfaHR0cF9tZWRpYRgUIAEoCFIZc3VwcG9ydHNJbnNlY3VyZUh0dHBNZW'
+    'RpYUIYChZfbWF4X3N0cmVhbWluZ19iaXRyYXRlQhUKE19tYXhfYXVkaW9fY2hhbm5lbHNKBAgO'
+    'EBQ=');
 
 @$core.Deprecated('Use getPlaybackRequestDescriptor instead')
 const GetPlaybackRequest$json = {

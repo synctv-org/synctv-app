@@ -883,6 +883,233 @@ class EmbySubtitleResponse extends $pb.GeneratedMessage {
   $0.StreamChunk ensureChunk() => $_ensure(0);
 }
 
+class GetEmbyThumbnailResourceRequest extends $pb.GeneratedMessage {
+  factory GetEmbyThumbnailResourceRequest({
+    $core.String? itemId,
+    $core.String? serverId,
+    $core.String? credentialOwnerId,
+    $core.int? maxHeight,
+    $core.int? maxWidth,
+    $core.String? sig,
+    $core.String? uid,
+    $core.String? rid,
+    $fixnum.Int64? exp,
+  }) {
+    final result = GetEmbyThumbnailResourceRequest._();
+    if (itemId != null) result.itemId = itemId;
+    if (serverId != null) result.serverId = serverId;
+    if (credentialOwnerId != null) result.credentialOwnerId = credentialOwnerId;
+    if (maxHeight != null) result.maxHeight = maxHeight;
+    if (maxWidth != null) result.maxWidth = maxWidth;
+    if (sig != null) result.sig = sig;
+    if (uid != null) result.uid = uid;
+    if (rid != null) result.rid = rid;
+    if (exp != null) result.exp = exp;
+    return result;
+  }
+
+  GetEmbyThumbnailResourceRequest._();
+
+  factory GetEmbyThumbnailResourceRequest.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      GetEmbyThumbnailResourceRequest()..mergeFromBuffer(data, registry);
+  factory GetEmbyThumbnailResourceRequest.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      GetEmbyThumbnailResourceRequest()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'GetEmbyThumbnailResourceRequest',
+      package: const $pb.PackageName(
+          _omitMessageNames ? '' : 'synctv.playback_provider.emby'),
+      createEmptyInstance: GetEmbyThumbnailResourceRequest.$_createMessage)
+    ..aOS(1, _omitFieldNames ? '' : 'itemId')
+    ..aOS(2, _omitFieldNames ? '' : 'serverId')
+    ..aOS(3, _omitFieldNames ? '' : 'credentialOwnerId')
+    ..aI(4, _omitFieldNames ? '' : 'maxHeight', fieldType: $pb.PbFieldType.OU3)
+    ..aI(5, _omitFieldNames ? '' : 'maxWidth', fieldType: $pb.PbFieldType.OU3)
+    ..aOS(6, _omitFieldNames ? '' : 'sig')
+    ..aOS(7, _omitFieldNames ? '' : 'uid')
+    ..aOS(8, _omitFieldNames ? '' : 'rid')
+    ..aInt64(9, _omitFieldNames ? '' : 'exp')
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  GetEmbyThumbnailResourceRequest clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  GetEmbyThumbnailResourceRequest copyWith(
+          void Function(GetEmbyThumbnailResourceRequest) updates) =>
+      super.copyWith(
+              (message) => updates(message as GetEmbyThumbnailResourceRequest))
+          as GetEmbyThumbnailResourceRequest;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetEmbyThumbnailResourceRequest() / GetEmbyThumbnailResourceRequest.new instead')
+  static GetEmbyThumbnailResourceRequest create() =>
+      GetEmbyThumbnailResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetEmbyThumbnailResourceRequest._();
+  @$core.override
+  GetEmbyThumbnailResourceRequest createEmptyInstance() =>
+      GetEmbyThumbnailResourceRequest._();
+  @$core.pragma('dart2js:noInline')
+  static GetEmbyThumbnailResourceRequest getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<GetEmbyThumbnailResourceRequest>(
+          GetEmbyThumbnailResourceRequest.$_createMessage);
+  static GetEmbyThumbnailResourceRequest? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $core.String get itemId => $_getSZ(0);
+  @$pb.TagNumber(1)
+  set itemId($core.String value) => $_setString(0, value);
+  @$pb.TagNumber(1)
+  $core.bool hasItemId() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearItemId() => $_clearField(1);
+
+  @$pb.TagNumber(2)
+  $core.String get serverId => $_getSZ(1);
+  @$pb.TagNumber(2)
+  set serverId($core.String value) => $_setString(1, value);
+  @$pb.TagNumber(2)
+  $core.bool hasServerId() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearServerId() => $_clearField(2);
+
+  @$pb.TagNumber(3)
+  $core.String get credentialOwnerId => $_getSZ(2);
+  @$pb.TagNumber(3)
+  set credentialOwnerId($core.String value) => $_setString(2, value);
+  @$pb.TagNumber(3)
+  $core.bool hasCredentialOwnerId() => $_has(2);
+  @$pb.TagNumber(3)
+  void clearCredentialOwnerId() => $_clearField(3);
+
+  @$pb.TagNumber(4)
+  $core.int get maxHeight => $_getIZ(3);
+  @$pb.TagNumber(4)
+  set maxHeight($core.int value) => $_setUnsignedInt32(3, value);
+  @$pb.TagNumber(4)
+  $core.bool hasMaxHeight() => $_has(3);
+  @$pb.TagNumber(4)
+  void clearMaxHeight() => $_clearField(4);
+
+  @$pb.TagNumber(5)
+  $core.int get maxWidth => $_getIZ(4);
+  @$pb.TagNumber(5)
+  set maxWidth($core.int value) => $_setUnsignedInt32(4, value);
+  @$pb.TagNumber(5)
+  $core.bool hasMaxWidth() => $_has(4);
+  @$pb.TagNumber(5)
+  void clearMaxWidth() => $_clearField(5);
+
+  @$pb.TagNumber(6)
+  $core.String get sig => $_getSZ(5);
+  @$pb.TagNumber(6)
+  set sig($core.String value) => $_setString(5, value);
+  @$pb.TagNumber(6)
+  $core.bool hasSig() => $_has(5);
+  @$pb.TagNumber(6)
+  void clearSig() => $_clearField(6);
+
+  @$pb.TagNumber(7)
+  $core.String get uid => $_getSZ(6);
+  @$pb.TagNumber(7)
+  set uid($core.String value) => $_setString(6, value);
+  @$pb.TagNumber(7)
+  $core.bool hasUid() => $_has(6);
+  @$pb.TagNumber(7)
+  void clearUid() => $_clearField(7);
+
+  @$pb.TagNumber(8)
+  $core.String get rid => $_getSZ(7);
+  @$pb.TagNumber(8)
+  set rid($core.String value) => $_setString(7, value);
+  @$pb.TagNumber(8)
+  $core.bool hasRid() => $_has(7);
+  @$pb.TagNumber(8)
+  void clearRid() => $_clearField(8);
+
+  @$pb.TagNumber(9)
+  $fixnum.Int64 get exp => $_getI64(8);
+  @$pb.TagNumber(9)
+  set exp($fixnum.Int64 value) => $_setInt64(8, value);
+  @$pb.TagNumber(9)
+  $core.bool hasExp() => $_has(8);
+  @$pb.TagNumber(9)
+  void clearExp() => $_clearField(9);
+}
+
+class EmbyThumbnailResourceResponse extends $pb.GeneratedMessage {
+  factory EmbyThumbnailResourceResponse({
+    $0.StreamChunk? chunk,
+  }) {
+    final result = EmbyThumbnailResourceResponse._();
+    if (chunk != null) result.chunk = chunk;
+    return result;
+  }
+
+  EmbyThumbnailResourceResponse._();
+
+  factory EmbyThumbnailResourceResponse.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EmbyThumbnailResourceResponse()..mergeFromBuffer(data, registry);
+  factory EmbyThumbnailResourceResponse.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      EmbyThumbnailResourceResponse()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'EmbyThumbnailResourceResponse',
+      package: const $pb.PackageName(
+          _omitMessageNames ? '' : 'synctv.playback_provider.emby'),
+      createEmptyInstance: EmbyThumbnailResourceResponse.$_createMessage)
+    ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
+        subBuilder: $0.StreamChunk.$_createMessage)
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EmbyThumbnailResourceResponse clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  EmbyThumbnailResourceResponse copyWith(
+          void Function(EmbyThumbnailResourceResponse) updates) =>
+      super.copyWith(
+              (message) => updates(message as EmbyThumbnailResourceResponse))
+          as EmbyThumbnailResourceResponse;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use EmbyThumbnailResourceResponse() / EmbyThumbnailResourceResponse.new instead')
+  static EmbyThumbnailResourceResponse create() =>
+      EmbyThumbnailResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      EmbyThumbnailResourceResponse._();
+  @$core.override
+  EmbyThumbnailResourceResponse createEmptyInstance() =>
+      EmbyThumbnailResourceResponse._();
+  @$core.pragma('dart2js:noInline')
+  static EmbyThumbnailResourceResponse getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<EmbyThumbnailResourceResponse>(
+          EmbyThumbnailResourceResponse.$_createMessage);
+  static EmbyThumbnailResourceResponse? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $0.StreamChunk get chunk => $_getN(0);
+  @$pb.TagNumber(1)
+  set chunk($0.StreamChunk value) => $_setField(1, value);
+  @$pb.TagNumber(1)
+  $core.bool hasChunk() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearChunk() => $_clearField(1);
+  @$pb.TagNumber(1)
+  $0.StreamChunk ensureChunk() => $_ensure(0);
+}
+
 class EmbyPlaybackProviderServiceApi {
   final $pb.RpcClient _client;
 
@@ -916,6 +1143,14 @@ class EmbyPlaybackProviderServiceApi {
           $pb.ClientContext? ctx, GetEmbySubtitleRequest request) =>
       _client.invoke<EmbySubtitleResponse>(ctx, 'EmbyPlaybackProviderService',
           'GetSubtitle', request, EmbySubtitleResponse());
+  $async.Future<EmbyThumbnailResourceResponse> getThumbnailResource(
+          $pb.ClientContext? ctx, GetEmbyThumbnailResourceRequest request) =>
+      _client.invoke<EmbyThumbnailResourceResponse>(
+          ctx,
+          'EmbyPlaybackProviderService',
+          'GetThumbnailResource',
+          request,
+          EmbyThumbnailResourceResponse());
 }
 
 const $core.bool _omitFieldNames =

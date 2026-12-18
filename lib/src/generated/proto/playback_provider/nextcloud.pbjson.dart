@@ -230,6 +230,61 @@ final $typed_data.Uint8List nextcloudSubtitleResponseDescriptor =
         'ChlOZXh0Y2xvdWRTdWJ0aXRsZVJlc3BvbnNlEkIKBWNodW5rGAEgASgLMiwuc3luY3R2LnBsYX'
         'liYWNrX3Byb3ZpZGVyLmNvbW1vbi5TdHJlYW1DaHVua1IFY2h1bms=');
 
+@$core.Deprecated('Use getNextcloudPreviewResourceRequestDescriptor instead')
+const GetNextcloudPreviewResourceRequest$json = {
+  '1': 'GetNextcloudPreviewResourceRequest',
+  '2': [
+    {'1': 'server_id', '3': 1, '4': 1, '5': 9, '8': {}, '10': 'serverId'},
+    {
+      '1': 'credential_owner_id',
+      '3': 2,
+      '4': 1,
+      '5': 9,
+      '8': {},
+      '10': 'credentialOwnerId'
+    },
+    {'1': 'file_id', '3': 3, '4': 1, '5': 4, '8': {}, '10': 'fileId'},
+    {'1': 'width', '3': 4, '4': 1, '5': 13, '8': {}, '10': 'width'},
+    {'1': 'height', '3': 5, '4': 1, '5': 13, '8': {}, '10': 'height'},
+    {'1': 'crop', '3': 6, '4': 1, '5': 8, '10': 'crop'},
+    {'1': 'sig', '3': 7, '4': 1, '5': 9, '8': {}, '10': 'sig'},
+    {'1': 'uid', '3': 8, '4': 1, '5': 9, '8': {}, '10': 'uid'},
+    {'1': 'rid', '3': 9, '4': 1, '5': 9, '8': {}, '10': 'rid'},
+    {'1': 'exp', '3': 10, '4': 1, '5': 3, '10': 'exp'},
+  ],
+};
+
+/// Descriptor for `GetNextcloudPreviewResourceRequest`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List getNextcloudPreviewResourceRequestDescriptor = $convert.base64Decode(
+    'CiJHZXROZXh0Y2xvdWRQcmV2aWV3UmVzb3VyY2VSZXF1ZXN0EiQKCXNlcnZlcl9pZBgBIAEoCU'
+    'IHukgEcgIQAVIIc2VydmVySWQSNwoTY3JlZGVudGlhbF9vd25lcl9pZBgCIAEoCUIHukgEcgIQ'
+    'AVIRY3JlZGVudGlhbE93bmVySWQSIAoHZmlsZV9pZBgDIAEoBEIHukgEMgIgAFIGZmlsZUlkEi'
+    'AKBXdpZHRoGAQgASgNQgq6SAcqBRiAECgBUgV3aWR0aBIiCgZoZWlnaHQYBSABKA1CCrpIByoF'
+    'GIAQKAFSBmhlaWdodBISCgRjcm9wGAYgASgIUgRjcm9wEhkKA3NpZxgHIAEoCUIHukgEcgIQAV'
+    'IDc2lnEhkKA3VpZBgIIAEoCUIHukgEcgIQAVIDdWlkEhkKA3JpZBgJIAEoCUIHukgEcgIQAVID'
+    'cmlkEhAKA2V4cBgKIAEoA1IDZXhw');
+
+@$core.Deprecated('Use nextcloudPreviewResourceResponseDescriptor instead')
+const NextcloudPreviewResourceResponse$json = {
+  '1': 'NextcloudPreviewResourceResponse',
+  '2': [
+    {
+      '1': 'chunk',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.synctv.playback_provider.common.StreamChunk',
+      '10': 'chunk'
+    },
+  ],
+};
+
+/// Descriptor for `NextcloudPreviewResourceResponse`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List nextcloudPreviewResourceResponseDescriptor =
+    $convert.base64Decode(
+        'CiBOZXh0Y2xvdWRQcmV2aWV3UmVzb3VyY2VSZXNwb25zZRJCCgVjaHVuaxgBIAEoCzIsLnN5bm'
+        'N0di5wbGF5YmFja19wcm92aWRlci5jb21tb24uU3RyZWFtQ2h1bmtSBWNodW5r');
+
 const $core.Map<$core.String, $core.dynamic>
     NextcloudPlaybackProviderServiceBase$json = {
   '1': 'NextcloudPlaybackProviderService',
@@ -258,6 +313,14 @@ const $core.Map<$core.String, $core.dynamic>
       '3': '.synctv.playback_provider.nextcloud.NextcloudSubtitleResponse',
       '6': true
     },
+    {
+      '1': 'GetPreviewResource',
+      '2':
+          '.synctv.playback_provider.nextcloud.GetNextcloudPreviewResourceRequest',
+      '3':
+          '.synctv.playback_provider.nextcloud.NextcloudPreviewResourceResponse',
+      '6': true
+    },
   ],
 };
 
@@ -281,6 +344,10 @@ const $core.Map<$core.String, $core.Map<$core.String, $core.dynamic>>
       GetNextcloudSubtitleRequest$json,
   '.synctv.playback_provider.nextcloud.NextcloudSubtitleResponse':
       NextcloudSubtitleResponse$json,
+  '.synctv.playback_provider.nextcloud.GetNextcloudPreviewResourceRequest':
+      GetNextcloudPreviewResourceRequest$json,
+  '.synctv.playback_provider.nextcloud.NextcloudPreviewResourceResponse':
+      NextcloudPreviewResourceResponse$json,
 };
 
 /// Descriptor for `NextcloudPlaybackProviderService`. Decode as a `google.protobuf.ServiceDescriptorProto`.
@@ -296,4 +363,7 @@ final $typed_data.Uint8List nextcloudPlaybackProviderServiceDescriptor = $conver
     'dmlkZXIubmV4dGNsb3VkLk5leHRjbG91ZEhsc1Jlc291cmNlUmVzcG9uc2UwARKPAQoLR2V0U3'
     'VidGl0bGUSPy5zeW5jdHYucGxheWJhY2tfcHJvdmlkZXIubmV4dGNsb3VkLkdldE5leHRjbG91'
     'ZFN1YnRpdGxlUmVxdWVzdBo9LnN5bmN0di5wbGF5YmFja19wcm92aWRlci5uZXh0Y2xvdWQuTm'
-    'V4dGNsb3VkU3VidGl0bGVSZXNwb25zZTAB');
+    'V4dGNsb3VkU3VidGl0bGVSZXNwb25zZTABEqQBChJHZXRQcmV2aWV3UmVzb3VyY2USRi5zeW5j'
+    'dHYucGxheWJhY2tfcHJvdmlkZXIubmV4dGNsb3VkLkdldE5leHRjbG91ZFByZXZpZXdSZXNvdX'
+    'JjZVJlcXVlc3QaRC5zeW5jdHYucGxheWJhY2tfcHJvdmlkZXIubmV4dGNsb3VkLk5leHRjbG91'
+    'ZFByZXZpZXdSZXNvdXJjZVJlc3BvbnNlMAE=');

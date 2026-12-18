@@ -228,6 +228,60 @@ final $typed_data.Uint8List embySubtitleResponseDescriptor = $convert.base64Deco
     'ChRFbWJ5U3VidGl0bGVSZXNwb25zZRJCCgVjaHVuaxgBIAEoCzIsLnN5bmN0di5wbGF5YmFja1'
     '9wcm92aWRlci5jb21tb24uU3RyZWFtQ2h1bmtSBWNodW5r');
 
+@$core.Deprecated('Use getEmbyThumbnailResourceRequestDescriptor instead')
+const GetEmbyThumbnailResourceRequest$json = {
+  '1': 'GetEmbyThumbnailResourceRequest',
+  '2': [
+    {'1': 'item_id', '3': 1, '4': 1, '5': 9, '8': {}, '10': 'itemId'},
+    {'1': 'server_id', '3': 2, '4': 1, '5': 9, '8': {}, '10': 'serverId'},
+    {
+      '1': 'credential_owner_id',
+      '3': 3,
+      '4': 1,
+      '5': 9,
+      '8': {},
+      '10': 'credentialOwnerId'
+    },
+    {'1': 'max_height', '3': 4, '4': 1, '5': 13, '8': {}, '10': 'maxHeight'},
+    {'1': 'max_width', '3': 5, '4': 1, '5': 13, '8': {}, '10': 'maxWidth'},
+    {'1': 'sig', '3': 6, '4': 1, '5': 9, '8': {}, '10': 'sig'},
+    {'1': 'uid', '3': 7, '4': 1, '5': 9, '8': {}, '10': 'uid'},
+    {'1': 'rid', '3': 8, '4': 1, '5': 9, '8': {}, '10': 'rid'},
+    {'1': 'exp', '3': 9, '4': 1, '5': 3, '10': 'exp'},
+  ],
+};
+
+/// Descriptor for `GetEmbyThumbnailResourceRequest`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List getEmbyThumbnailResourceRequestDescriptor = $convert.base64Decode(
+    'Ch9HZXRFbWJ5VGh1bWJuYWlsUmVzb3VyY2VSZXF1ZXN0EiAKB2l0ZW1faWQYASABKAlCB7pIBH'
+    'ICEAFSBml0ZW1JZBIkCglzZXJ2ZXJfaWQYAiABKAlCB7pIBHICEAFSCHNlcnZlcklkEjcKE2Ny'
+    'ZWRlbnRpYWxfb3duZXJfaWQYAyABKAlCB7pIBHICEAFSEWNyZWRlbnRpYWxPd25lcklkEikKCm'
+    '1heF9oZWlnaHQYBCABKA1CCrpIByoFGIAPKAFSCW1heEhlaWdodBIlCgltYXhfd2lkdGgYBSAB'
+    'KA1CCLpIBSoDGIAPUghtYXhXaWR0aBIZCgNzaWcYBiABKAlCB7pIBHICEAFSA3NpZxIZCgN1aW'
+    'QYByABKAlCB7pIBHICEAFSA3VpZBIZCgNyaWQYCCABKAlCB7pIBHICEAFSA3JpZBIQCgNleHAY'
+    'CSABKANSA2V4cA==');
+
+@$core.Deprecated('Use embyThumbnailResourceResponseDescriptor instead')
+const EmbyThumbnailResourceResponse$json = {
+  '1': 'EmbyThumbnailResourceResponse',
+  '2': [
+    {
+      '1': 'chunk',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.synctv.playback_provider.common.StreamChunk',
+      '10': 'chunk'
+    },
+  ],
+};
+
+/// Descriptor for `EmbyThumbnailResourceResponse`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List embyThumbnailResourceResponseDescriptor =
+    $convert.base64Decode(
+        'Ch1FbWJ5VGh1bWJuYWlsUmVzb3VyY2VSZXNwb25zZRJCCgVjaHVuaxgBIAEoCzIsLnN5bmN0di'
+        '5wbGF5YmFja19wcm92aWRlci5jb21tb24uU3RyZWFtQ2h1bmtSBWNodW5r');
+
 const $core.Map<$core.String, $core.dynamic>
     EmbyPlaybackProviderServiceBase$json = {
   '1': 'EmbyPlaybackProviderService',
@@ -256,6 +310,12 @@ const $core.Map<$core.String, $core.dynamic>
       '3': '.synctv.playback_provider.emby.EmbySubtitleResponse',
       '6': true
     },
+    {
+      '1': 'GetThumbnailResource',
+      '2': '.synctv.playback_provider.emby.GetEmbyThumbnailResourceRequest',
+      '3': '.synctv.playback_provider.emby.EmbyThumbnailResourceResponse',
+      '6': true
+    },
   ],
 };
 
@@ -279,6 +339,10 @@ const $core.Map<$core.String, $core.Map<$core.String, $core.dynamic>>
       GetEmbySubtitleRequest$json,
   '.synctv.playback_provider.emby.EmbySubtitleResponse':
       EmbySubtitleResponse$json,
+  '.synctv.playback_provider.emby.GetEmbyThumbnailResourceRequest':
+      GetEmbyThumbnailResourceRequest$json,
+  '.synctv.playback_provider.emby.EmbyThumbnailResourceResponse':
+      EmbyThumbnailResourceResponse$json,
 };
 
 /// Descriptor for `EmbyPlaybackProviderService`. Decode as a `google.protobuf.ServiceDescriptorProto`.
@@ -293,4 +357,6 @@ final $typed_data.Uint8List embyPlaybackProviderServiceDescriptor = $convert.bas
     'F5YmFja19wcm92aWRlci5lbWJ5LkVtYnlIbHNSZXNvdXJjZVJlc3BvbnNlMAESewoLR2V0U3Vi'
     'dGl0bGUSNS5zeW5jdHYucGxheWJhY2tfcHJvdmlkZXIuZW1ieS5HZXRFbWJ5U3VidGl0bGVSZX'
     'F1ZXN0GjMuc3luY3R2LnBsYXliYWNrX3Byb3ZpZGVyLmVtYnkuRW1ieVN1YnRpdGxlUmVzcG9u'
-    'c2UwAQ==');
+    'c2UwARKWAQoUR2V0VGh1bWJuYWlsUmVzb3VyY2USPi5zeW5jdHYucGxheWJhY2tfcHJvdmlkZX'
+    'IuZW1ieS5HZXRFbWJ5VGh1bWJuYWlsUmVzb3VyY2VSZXF1ZXN0Gjwuc3luY3R2LnBsYXliYWNr'
+    'X3Byb3ZpZGVyLmVtYnkuRW1ieVRodW1ibmFpbFJlc291cmNlUmVzcG9uc2UwAQ==');

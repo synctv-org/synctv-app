@@ -266,6 +266,58 @@ final $typed_data.Uint8List qnapThumbnailResponseDescriptor = $convert.base64Dec
     'ChVRbmFwVGh1bWJuYWlsUmVzcG9uc2USQgoFY2h1bmsYASABKAsyLC5zeW5jdHYucGxheWJhY2'
     'tfcHJvdmlkZXIuY29tbW9uLlN0cmVhbUNodW5rUgVjaHVuaw==');
 
+@$core.Deprecated('Use getQnapThumbnailResourceRequestDescriptor instead')
+const GetQnapThumbnailResourceRequest$json = {
+  '1': 'GetQnapThumbnailResourceRequest',
+  '2': [
+    {'1': 'server_id', '3': 1, '4': 1, '5': 9, '8': {}, '10': 'serverId'},
+    {
+      '1': 'credential_owner_id',
+      '3': 2,
+      '4': 1,
+      '5': 9,
+      '8': {},
+      '10': 'credentialOwnerId'
+    },
+    {'1': 'path', '3': 3, '4': 1, '5': 9, '8': {}, '10': 'path'},
+    {'1': 'size', '3': 4, '4': 1, '5': 13, '8': {}, '10': 'size'},
+    {'1': 'sig', '3': 5, '4': 1, '5': 9, '8': {}, '10': 'sig'},
+    {'1': 'uid', '3': 6, '4': 1, '5': 9, '8': {}, '10': 'uid'},
+    {'1': 'rid', '3': 7, '4': 1, '5': 9, '8': {}, '10': 'rid'},
+    {'1': 'exp', '3': 8, '4': 1, '5': 3, '10': 'exp'},
+  ],
+};
+
+/// Descriptor for `GetQnapThumbnailResourceRequest`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List getQnapThumbnailResourceRequestDescriptor = $convert.base64Decode(
+    'Ch9HZXRRbmFwVGh1bWJuYWlsUmVzb3VyY2VSZXF1ZXN0EiQKCXNlcnZlcl9pZBgBIAEoCUIHuk'
+    'gEcgIQAVIIc2VydmVySWQSNwoTY3JlZGVudGlhbF9vd25lcl9pZBgCIAEoCUIHukgEcgIQAVIR'
+    'Y3JlZGVudGlhbE93bmVySWQSGwoEcGF0aBgDIAEoCUIHukgEcgIQAVIEcGF0aBIeCgRzaXplGA'
+    'QgASgNQgq6SAcqBRiABSgBUgRzaXplEhkKA3NpZxgFIAEoCUIHukgEcgIQAVIDc2lnEhkKA3Vp'
+    'ZBgGIAEoCUIHukgEcgIQAVIDdWlkEhkKA3JpZBgHIAEoCUIHukgEcgIQAVIDcmlkEhAKA2V4cB'
+    'gIIAEoA1IDZXhw');
+
+@$core.Deprecated('Use qnapThumbnailResourceResponseDescriptor instead')
+const QnapThumbnailResourceResponse$json = {
+  '1': 'QnapThumbnailResourceResponse',
+  '2': [
+    {
+      '1': 'chunk',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.synctv.playback_provider.common.StreamChunk',
+      '10': 'chunk'
+    },
+  ],
+};
+
+/// Descriptor for `QnapThumbnailResourceResponse`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List qnapThumbnailResourceResponseDescriptor =
+    $convert.base64Decode(
+        'Ch1RbmFwVGh1bWJuYWlsUmVzb3VyY2VSZXNwb25zZRJCCgVjaHVuaxgBIAEoCzIsLnN5bmN0di'
+        '5wbGF5YmFja19wcm92aWRlci5jb21tb24uU3RyZWFtQ2h1bmtSBWNodW5r');
+
 const $core.Map<$core.String, $core.dynamic>
     QnapPlaybackProviderServiceBase$json = {
   '1': 'QnapPlaybackProviderService',
@@ -300,6 +352,12 @@ const $core.Map<$core.String, $core.dynamic>
       '3': '.synctv.playback_provider.qnap.QnapThumbnailResponse',
       '6': true
     },
+    {
+      '1': 'GetThumbnailResource',
+      '2': '.synctv.playback_provider.qnap.GetQnapThumbnailResourceRequest',
+      '3': '.synctv.playback_provider.qnap.QnapThumbnailResourceResponse',
+      '6': true
+    },
   ],
 };
 
@@ -327,6 +385,10 @@ const $core.Map<$core.String, $core.Map<$core.String, $core.dynamic>>
       GetQnapThumbnailRequest$json,
   '.synctv.playback_provider.qnap.QnapThumbnailResponse':
       QnapThumbnailResponse$json,
+  '.synctv.playback_provider.qnap.GetQnapThumbnailResourceRequest':
+      GetQnapThumbnailResourceRequest$json,
+  '.synctv.playback_provider.qnap.QnapThumbnailResourceResponse':
+      QnapThumbnailResourceResponse$json,
 };
 
 /// Descriptor for `QnapPlaybackProviderService`. Decode as a `google.protobuf.ServiceDescriptorProto`.
@@ -343,4 +405,6 @@ final $typed_data.Uint8List qnapPlaybackProviderServiceDescriptor = $convert.bas
     '5jdHYucGxheWJhY2tfcHJvdmlkZXIucW5hcC5RbmFwU3VidGl0bGVSZXNwb25zZTABEn4KDEdl'
     'dFRodW1ibmFpbBI2LnN5bmN0di5wbGF5YmFja19wcm92aWRlci5xbmFwLkdldFFuYXBUaHVtYm'
     '5haWxSZXF1ZXN0GjQuc3luY3R2LnBsYXliYWNrX3Byb3ZpZGVyLnFuYXAuUW5hcFRodW1ibmFp'
-    'bFJlc3BvbnNlMAE=');
+    'bFJlc3BvbnNlMAESlgEKFEdldFRodW1ibmFpbFJlc291cmNlEj4uc3luY3R2LnBsYXliYWNrX3'
+    'Byb3ZpZGVyLnFuYXAuR2V0UW5hcFRodW1ibmFpbFJlc291cmNlUmVxdWVzdBo8LnN5bmN0di5w'
+    'bGF5YmFja19wcm92aWRlci5xbmFwLlFuYXBUaHVtYm5haWxSZXNvdXJjZVJlc3BvbnNlMAE=');

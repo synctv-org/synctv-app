@@ -103,6 +103,15 @@ const StreamChunk$json = {
       '10': 'location',
       '17': true
     },
+    {
+      '1': 'content_encoding',
+      '3': 13,
+      '4': 1,
+      '5': 9,
+      '9': 10,
+      '10': 'contentEncoding',
+      '17': true
+    },
   ],
   '8': [
     {'1': '_content_type'},
@@ -115,6 +124,7 @@ const StreamChunk$json = {
     {'1': '_expires'},
     {'1': '_content_disposition'},
     {'1': '_location'},
+    {'1': '_content_encoding'},
   ],
 };
 
@@ -128,7 +138,8 @@ final $typed_data.Uint8List streamChunkDescriptor = $convert.base64Decode(
     'ABKAlIBVIEZXRhZ4gBARIoCg1sYXN0X21vZGlmaWVkGAkgASgJSAZSDGxhc3RNb2RpZmllZIgB'
     'ARIdCgdleHBpcmVzGAogASgJSAdSB2V4cGlyZXOIAQESNAoTY29udGVudF9kaXNwb3NpdGlvbh'
     'gLIAEoCUgIUhJjb250ZW50RGlzcG9zaXRpb26IAQESHwoIbG9jYXRpb24YDCABKAlICVIIbG9j'
-    'YXRpb26IAQFCDwoNX2NvbnRlbnRfdHlwZUIRCg9fY29udGVudF9sZW5ndGhCEAoOX2NvbnRlbn'
-    'RfcmFuZ2VCEAoOX2FjY2VwdF9yYW5nZXNCEAoOX2NhY2hlX2NvbnRyb2xCBwoFX2V0YWdCEAoO'
-    'X2xhc3RfbW9kaWZpZWRCCgoIX2V4cGlyZXNCFgoUX2NvbnRlbnRfZGlzcG9zaXRpb25CCwoJX2'
-    'xvY2F0aW9u');
+    'YXRpb26IAQESLgoQY29udGVudF9lbmNvZGluZxgNIAEoCUgKUg9jb250ZW50RW5jb2RpbmeIAQ'
+    'FCDwoNX2NvbnRlbnRfdHlwZUIRCg9fY29udGVudF9sZW5ndGhCEAoOX2NvbnRlbnRfcmFuZ2VC'
+    'EAoOX2FjY2VwdF9yYW5nZXNCEAoOX2NhY2hlX2NvbnRyb2xCBwoFX2V0YWdCEAoOX2xhc3RfbW'
+    '9kaWZpZWRCCgoIX2V4cGlyZXNCFgoUX2NvbnRlbnRfZGlzcG9zaXRpb25CCwoJX2xvY2F0aW9u'
+    'QhMKEV9jb250ZW50X2VuY29kaW5n');

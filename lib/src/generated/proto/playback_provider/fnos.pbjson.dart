@@ -191,6 +191,58 @@ final $typed_data.Uint8List fnosThumbnailResponseDescriptor = $convert.base64Dec
     'ChVGbm9zVGh1bWJuYWlsUmVzcG9uc2USQgoFY2h1bmsYASABKAsyLC5zeW5jdHYucGxheWJhY2'
     'tfcHJvdmlkZXIuY29tbW9uLlN0cmVhbUNodW5rUgVjaHVuaw==');
 
+@$core.Deprecated('Use getFnosImageResourceRequestDescriptor instead')
+const GetFnosImageResourceRequest$json = {
+  '1': 'GetFnosImageResourceRequest',
+  '2': [
+    {'1': 'server_id', '3': 1, '4': 1, '5': 9, '8': {}, '10': 'serverId'},
+    {
+      '1': 'credential_owner_id',
+      '3': 2,
+      '4': 1,
+      '5': 9,
+      '8': {},
+      '10': 'credentialOwnerId'
+    },
+    {'1': 'image_path', '3': 3, '4': 1, '5': 9, '8': {}, '10': 'imagePath'},
+    {'1': 'width', '3': 4, '4': 1, '5': 13, '8': {}, '10': 'width'},
+    {'1': 'sig', '3': 5, '4': 1, '5': 9, '8': {}, '10': 'sig'},
+    {'1': 'uid', '3': 6, '4': 1, '5': 9, '8': {}, '10': 'uid'},
+    {'1': 'rid', '3': 7, '4': 1, '5': 9, '8': {}, '10': 'rid'},
+    {'1': 'exp', '3': 8, '4': 1, '5': 3, '10': 'exp'},
+  ],
+};
+
+/// Descriptor for `GetFnosImageResourceRequest`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List getFnosImageResourceRequestDescriptor = $convert.base64Decode(
+    'ChtHZXRGbm9zSW1hZ2VSZXNvdXJjZVJlcXVlc3QSJAoJc2VydmVyX2lkGAEgASgJQge6SARyAh'
+    'ABUghzZXJ2ZXJJZBI3ChNjcmVkZW50aWFsX293bmVyX2lkGAIgASgJQge6SARyAhABUhFjcmVk'
+    'ZW50aWFsT3duZXJJZBImCgppbWFnZV9wYXRoGAMgASgJQge6SARyAhABUglpbWFnZVBhdGgSIA'
+    'oFd2lkdGgYBCABKA1CCrpIByoFGIAPKAFSBXdpZHRoEhkKA3NpZxgFIAEoCUIHukgEcgIQAVID'
+    'c2lnEhkKA3VpZBgGIAEoCUIHukgEcgIQAVIDdWlkEhkKA3JpZBgHIAEoCUIHukgEcgIQAVIDcm'
+    'lkEhAKA2V4cBgIIAEoA1IDZXhw');
+
+@$core.Deprecated('Use fnosImageResourceResponseDescriptor instead')
+const FnosImageResourceResponse$json = {
+  '1': 'FnosImageResourceResponse',
+  '2': [
+    {
+      '1': 'chunk',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.synctv.playback_provider.common.StreamChunk',
+      '10': 'chunk'
+    },
+  ],
+};
+
+/// Descriptor for `FnosImageResourceResponse`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List fnosImageResourceResponseDescriptor =
+    $convert.base64Decode(
+        'ChlGbm9zSW1hZ2VSZXNvdXJjZVJlc3BvbnNlEkIKBWNodW5rGAEgASgLMiwuc3luY3R2LnBsYX'
+        'liYWNrX3Byb3ZpZGVyLmNvbW1vbi5TdHJlYW1DaHVua1IFY2h1bms=');
+
 const $core.Map<$core.String, $core.dynamic>
     FnosPlaybackProviderServiceBase$json = {
   '1': 'FnosPlaybackProviderService',
@@ -219,6 +271,12 @@ const $core.Map<$core.String, $core.dynamic>
       '3': '.synctv.playback_provider.fnos.FnosThumbnailResponse',
       '6': true
     },
+    {
+      '1': 'GetImageResource',
+      '2': '.synctv.playback_provider.fnos.GetFnosImageResourceRequest',
+      '3': '.synctv.playback_provider.fnos.FnosImageResourceResponse',
+      '6': true
+    },
   ],
 };
 
@@ -242,6 +300,10 @@ const $core.Map<$core.String, $core.Map<$core.String, $core.dynamic>>
       GetFnosThumbnailRequest$json,
   '.synctv.playback_provider.fnos.FnosThumbnailResponse':
       FnosThumbnailResponse$json,
+  '.synctv.playback_provider.fnos.GetFnosImageResourceRequest':
+      GetFnosImageResourceRequest$json,
+  '.synctv.playback_provider.fnos.FnosImageResourceResponse':
+      FnosImageResourceResponse$json,
 };
 
 /// Descriptor for `FnosPlaybackProviderService`. Decode as a `google.protobuf.ServiceDescriptorProto`.
@@ -255,4 +317,7 @@ final $typed_data.Uint8List fnosPlaybackProviderServiceDescriptor = $convert.bas
     'YnRpdGxlUmVxdWVzdBozLnN5bmN0di5wbGF5YmFja19wcm92aWRlci5mbm9zLkZub3NTdWJ0aX'
     'RsZVJlc3BvbnNlMAESfgoMR2V0VGh1bWJuYWlsEjYuc3luY3R2LnBsYXliYWNrX3Byb3ZpZGVy'
     'LmZub3MuR2V0Rm5vc1RodW1ibmFpbFJlcXVlc3QaNC5zeW5jdHYucGxheWJhY2tfcHJvdmlkZX'
-    'IuZm5vcy5Gbm9zVGh1bWJuYWlsUmVzcG9uc2UwAQ==');
+    'IuZm5vcy5Gbm9zVGh1bWJuYWlsUmVzcG9uc2UwARKKAQoQR2V0SW1hZ2VSZXNvdXJjZRI6LnN5'
+    'bmN0di5wbGF5YmFja19wcm92aWRlci5mbm9zLkdldEZub3NJbWFnZVJlc291cmNlUmVxdWVzdB'
+    'o4LnN5bmN0di5wbGF5YmFja19wcm92aWRlci5mbm9zLkZub3NJbWFnZVJlc291cmNlUmVzcG9u'
+    'c2UwAQ==');
