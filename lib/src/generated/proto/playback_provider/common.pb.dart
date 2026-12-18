@@ -31,6 +31,7 @@ class StreamChunk extends $pb.GeneratedMessage {
     $core.String? expires,
     $core.String? contentDisposition,
     $core.String? location,
+    $core.String? contentEncoding,
   }) {
     final result = StreamChunk._();
     if (data != null) result.data = data;
@@ -46,6 +47,7 @@ class StreamChunk extends $pb.GeneratedMessage {
     if (contentDisposition != null)
       result.contentDisposition = contentDisposition;
     if (location != null) result.location = location;
+    if (contentEncoding != null) result.contentEncoding = contentEncoding;
     return result;
   }
 
@@ -78,6 +80,7 @@ class StreamChunk extends $pb.GeneratedMessage {
     ..aOS(10, _omitFieldNames ? '' : 'expires')
     ..aOS(11, _omitFieldNames ? '' : 'contentDisposition')
     ..aOS(12, _omitFieldNames ? '' : 'location')
+    ..aOS(13, _omitFieldNames ? '' : 'contentEncoding')
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -209,6 +212,15 @@ class StreamChunk extends $pb.GeneratedMessage {
   $core.bool hasLocation() => $_has(11);
   @$pb.TagNumber(12)
   void clearLocation() => $_clearField(12);
+
+  @$pb.TagNumber(13)
+  $core.String get contentEncoding => $_getSZ(12);
+  @$pb.TagNumber(13)
+  set contentEncoding($core.String value) => $_setString(12, value);
+  @$pb.TagNumber(13)
+  $core.bool hasContentEncoding() => $_has(12);
+  @$pb.TagNumber(13)
+  void clearContentEncoding() => $_clearField(13);
 }
 
 const $core.bool _omitFieldNames =

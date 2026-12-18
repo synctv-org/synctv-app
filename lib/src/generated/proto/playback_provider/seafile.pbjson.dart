@@ -230,6 +230,67 @@ final $typed_data.Uint8List seafileSubtitleResponseDescriptor =
         'ChdTZWFmaWxlU3VidGl0bGVSZXNwb25zZRJCCgVjaHVuaxgBIAEoCzIsLnN5bmN0di5wbGF5Ym'
         'Fja19wcm92aWRlci5jb21tb24uU3RyZWFtQ2h1bmtSBWNodW5r');
 
+@$core.Deprecated('Use getSeafileThumbnailResourceRequestDescriptor instead')
+const GetSeafileThumbnailResourceRequest$json = {
+  '1': 'GetSeafileThumbnailResourceRequest',
+  '2': [
+    {'1': 'server_id', '3': 1, '4': 1, '5': 9, '8': {}, '10': 'serverId'},
+    {
+      '1': 'credential_owner_id',
+      '3': 2,
+      '4': 1,
+      '5': 9,
+      '8': {},
+      '10': 'credentialOwnerId'
+    },
+    {
+      '1': 'repository_id',
+      '3': 3,
+      '4': 1,
+      '5': 9,
+      '8': {},
+      '10': 'repositoryId'
+    },
+    {'1': 'path', '3': 4, '4': 1, '5': 9, '8': {}, '10': 'path'},
+    {'1': 'size', '3': 5, '4': 1, '5': 13, '8': {}, '10': 'size'},
+    {'1': 'sig', '3': 6, '4': 1, '5': 9, '8': {}, '10': 'sig'},
+    {'1': 'uid', '3': 7, '4': 1, '5': 9, '8': {}, '10': 'uid'},
+    {'1': 'rid', '3': 8, '4': 1, '5': 9, '8': {}, '10': 'rid'},
+    {'1': 'exp', '3': 9, '4': 1, '5': 3, '10': 'exp'},
+  ],
+};
+
+/// Descriptor for `GetSeafileThumbnailResourceRequest`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List getSeafileThumbnailResourceRequestDescriptor = $convert.base64Decode(
+    'CiJHZXRTZWFmaWxlVGh1bWJuYWlsUmVzb3VyY2VSZXF1ZXN0EiQKCXNlcnZlcl9pZBgBIAEoCU'
+    'IHukgEcgIQAVIIc2VydmVySWQSNwoTY3JlZGVudGlhbF9vd25lcl9pZBgCIAEoCUIHukgEcgIQ'
+    'AVIRY3JlZGVudGlhbE93bmVySWQSLAoNcmVwb3NpdG9yeV9pZBgDIAEoCUIHukgEcgIQAVIMcm'
+    'Vwb3NpdG9yeUlkEhsKBHBhdGgYBCABKAlCB7pIBHICEAFSBHBhdGgSHgoEc2l6ZRgFIAEoDUIK'
+    'ukgHKgUYgBAoIFIEc2l6ZRIZCgNzaWcYBiABKAlCB7pIBHICEAFSA3NpZxIZCgN1aWQYByABKA'
+    'lCB7pIBHICEAFSA3VpZBIZCgNyaWQYCCABKAlCB7pIBHICEAFSA3JpZBIQCgNleHAYCSABKANS'
+    'A2V4cA==');
+
+@$core.Deprecated('Use seafileThumbnailResourceResponseDescriptor instead')
+const SeafileThumbnailResourceResponse$json = {
+  '1': 'SeafileThumbnailResourceResponse',
+  '2': [
+    {
+      '1': 'chunk',
+      '3': 1,
+      '4': 1,
+      '5': 11,
+      '6': '.synctv.playback_provider.common.StreamChunk',
+      '10': 'chunk'
+    },
+  ],
+};
+
+/// Descriptor for `SeafileThumbnailResourceResponse`. Decode as a `google.protobuf.DescriptorProto`.
+final $typed_data.Uint8List seafileThumbnailResourceResponseDescriptor =
+    $convert.base64Decode(
+        'CiBTZWFmaWxlVGh1bWJuYWlsUmVzb3VyY2VSZXNwb25zZRJCCgVjaHVuaxgBIAEoCzIsLnN5bm'
+        'N0di5wbGF5YmFja19wcm92aWRlci5jb21tb24uU3RyZWFtQ2h1bmtSBWNodW5r');
+
 const $core.Map<$core.String, $core.dynamic>
     SeafilePlaybackProviderServiceBase$json = {
   '1': 'SeafilePlaybackProviderService',
@@ -258,6 +319,13 @@ const $core.Map<$core.String, $core.dynamic>
       '3': '.synctv.playback_provider.seafile.SeafileSubtitleResponse',
       '6': true
     },
+    {
+      '1': 'GetThumbnailResource',
+      '2':
+          '.synctv.playback_provider.seafile.GetSeafileThumbnailResourceRequest',
+      '3': '.synctv.playback_provider.seafile.SeafileThumbnailResourceResponse',
+      '6': true
+    },
   ],
 };
 
@@ -281,6 +349,10 @@ const $core.Map<$core.String, $core.Map<$core.String, $core.dynamic>>
       GetSeafileSubtitleRequest$json,
   '.synctv.playback_provider.seafile.SeafileSubtitleResponse':
       SeafileSubtitleResponse$json,
+  '.synctv.playback_provider.seafile.GetSeafileThumbnailResourceRequest':
+      GetSeafileThumbnailResourceRequest$json,
+  '.synctv.playback_provider.seafile.SeafileThumbnailResourceResponse':
+      SeafileThumbnailResourceResponse$json,
 };
 
 /// Descriptor for `SeafilePlaybackProviderService`. Decode as a `google.protobuf.ServiceDescriptorProto`.
@@ -295,4 +367,7 @@ final $typed_data.Uint8List seafilePlaybackProviderServiceDescriptor = $convert.
     '91cmNlUmVxdWVzdBo8LnN5bmN0di5wbGF5YmFja19wcm92aWRlci5zZWFmaWxlLlNlYWZpbGVI'
     'bHNSZXNvdXJjZVJlc3BvbnNlMAEShwEKC0dldFN1YnRpdGxlEjsuc3luY3R2LnBsYXliYWNrX3'
     'Byb3ZpZGVyLnNlYWZpbGUuR2V0U2VhZmlsZVN1YnRpdGxlUmVxdWVzdBo5LnN5bmN0di5wbGF5'
-    'YmFja19wcm92aWRlci5zZWFmaWxlLlNlYWZpbGVTdWJ0aXRsZVJlc3BvbnNlMAE=');
+    'YmFja19wcm92aWRlci5zZWFmaWxlLlNlYWZpbGVTdWJ0aXRsZVJlc3BvbnNlMAESogEKFEdldF'
+    'RodW1ibmFpbFJlc291cmNlEkQuc3luY3R2LnBsYXliYWNrX3Byb3ZpZGVyLnNlYWZpbGUuR2V0'
+    'U2VhZmlsZVRodW1ibmFpbFJlc291cmNlUmVxdWVzdBpCLnN5bmN0di5wbGF5YmFja19wcm92aW'
+    'Rlci5zZWFmaWxlLlNlYWZpbGVUaHVtYm5haWxSZXNvdXJjZVJlc3BvbnNlMAE=');

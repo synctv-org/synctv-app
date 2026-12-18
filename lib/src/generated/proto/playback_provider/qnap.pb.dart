@@ -1063,6 +1063,221 @@ class QnapThumbnailResponse extends $pb.GeneratedMessage {
   $0.StreamChunk ensureChunk() => $_ensure(0);
 }
 
+class GetQnapThumbnailResourceRequest extends $pb.GeneratedMessage {
+  factory GetQnapThumbnailResourceRequest({
+    $core.String? serverId,
+    $core.String? credentialOwnerId,
+    $core.String? path,
+    $core.int? size,
+    $core.String? sig,
+    $core.String? uid,
+    $core.String? rid,
+    $fixnum.Int64? exp,
+  }) {
+    final result = GetQnapThumbnailResourceRequest._();
+    if (serverId != null) result.serverId = serverId;
+    if (credentialOwnerId != null) result.credentialOwnerId = credentialOwnerId;
+    if (path != null) result.path = path;
+    if (size != null) result.size = size;
+    if (sig != null) result.sig = sig;
+    if (uid != null) result.uid = uid;
+    if (rid != null) result.rid = rid;
+    if (exp != null) result.exp = exp;
+    return result;
+  }
+
+  GetQnapThumbnailResourceRequest._();
+
+  factory GetQnapThumbnailResourceRequest.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      GetQnapThumbnailResourceRequest()..mergeFromBuffer(data, registry);
+  factory GetQnapThumbnailResourceRequest.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      GetQnapThumbnailResourceRequest()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'GetQnapThumbnailResourceRequest',
+      package: const $pb.PackageName(
+          _omitMessageNames ? '' : 'synctv.playback_provider.qnap'),
+      createEmptyInstance: GetQnapThumbnailResourceRequest.$_createMessage)
+    ..aOS(1, _omitFieldNames ? '' : 'serverId')
+    ..aOS(2, _omitFieldNames ? '' : 'credentialOwnerId')
+    ..aOS(3, _omitFieldNames ? '' : 'path')
+    ..aI(4, _omitFieldNames ? '' : 'size', fieldType: $pb.PbFieldType.OU3)
+    ..aOS(5, _omitFieldNames ? '' : 'sig')
+    ..aOS(6, _omitFieldNames ? '' : 'uid')
+    ..aOS(7, _omitFieldNames ? '' : 'rid')
+    ..aInt64(8, _omitFieldNames ? '' : 'exp')
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  GetQnapThumbnailResourceRequest clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  GetQnapThumbnailResourceRequest copyWith(
+          void Function(GetQnapThumbnailResourceRequest) updates) =>
+      super.copyWith(
+              (message) => updates(message as GetQnapThumbnailResourceRequest))
+          as GetQnapThumbnailResourceRequest;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetQnapThumbnailResourceRequest() / GetQnapThumbnailResourceRequest.new instead')
+  static GetQnapThumbnailResourceRequest create() =>
+      GetQnapThumbnailResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetQnapThumbnailResourceRequest._();
+  @$core.override
+  GetQnapThumbnailResourceRequest createEmptyInstance() =>
+      GetQnapThumbnailResourceRequest._();
+  @$core.pragma('dart2js:noInline')
+  static GetQnapThumbnailResourceRequest getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<GetQnapThumbnailResourceRequest>(
+          GetQnapThumbnailResourceRequest.$_createMessage);
+  static GetQnapThumbnailResourceRequest? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $core.String get serverId => $_getSZ(0);
+  @$pb.TagNumber(1)
+  set serverId($core.String value) => $_setString(0, value);
+  @$pb.TagNumber(1)
+  $core.bool hasServerId() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearServerId() => $_clearField(1);
+
+  @$pb.TagNumber(2)
+  $core.String get credentialOwnerId => $_getSZ(1);
+  @$pb.TagNumber(2)
+  set credentialOwnerId($core.String value) => $_setString(1, value);
+  @$pb.TagNumber(2)
+  $core.bool hasCredentialOwnerId() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearCredentialOwnerId() => $_clearField(2);
+
+  @$pb.TagNumber(3)
+  $core.String get path => $_getSZ(2);
+  @$pb.TagNumber(3)
+  set path($core.String value) => $_setString(2, value);
+  @$pb.TagNumber(3)
+  $core.bool hasPath() => $_has(2);
+  @$pb.TagNumber(3)
+  void clearPath() => $_clearField(3);
+
+  @$pb.TagNumber(4)
+  $core.int get size => $_getIZ(3);
+  @$pb.TagNumber(4)
+  set size($core.int value) => $_setUnsignedInt32(3, value);
+  @$pb.TagNumber(4)
+  $core.bool hasSize() => $_has(3);
+  @$pb.TagNumber(4)
+  void clearSize() => $_clearField(4);
+
+  @$pb.TagNumber(5)
+  $core.String get sig => $_getSZ(4);
+  @$pb.TagNumber(5)
+  set sig($core.String value) => $_setString(4, value);
+  @$pb.TagNumber(5)
+  $core.bool hasSig() => $_has(4);
+  @$pb.TagNumber(5)
+  void clearSig() => $_clearField(5);
+
+  @$pb.TagNumber(6)
+  $core.String get uid => $_getSZ(5);
+  @$pb.TagNumber(6)
+  set uid($core.String value) => $_setString(5, value);
+  @$pb.TagNumber(6)
+  $core.bool hasUid() => $_has(5);
+  @$pb.TagNumber(6)
+  void clearUid() => $_clearField(6);
+
+  @$pb.TagNumber(7)
+  $core.String get rid => $_getSZ(6);
+  @$pb.TagNumber(7)
+  set rid($core.String value) => $_setString(6, value);
+  @$pb.TagNumber(7)
+  $core.bool hasRid() => $_has(6);
+  @$pb.TagNumber(7)
+  void clearRid() => $_clearField(7);
+
+  @$pb.TagNumber(8)
+  $fixnum.Int64 get exp => $_getI64(7);
+  @$pb.TagNumber(8)
+  set exp($fixnum.Int64 value) => $_setInt64(7, value);
+  @$pb.TagNumber(8)
+  $core.bool hasExp() => $_has(7);
+  @$pb.TagNumber(8)
+  void clearExp() => $_clearField(8);
+}
+
+class QnapThumbnailResourceResponse extends $pb.GeneratedMessage {
+  factory QnapThumbnailResourceResponse({
+    $0.StreamChunk? chunk,
+  }) {
+    final result = QnapThumbnailResourceResponse._();
+    if (chunk != null) result.chunk = chunk;
+    return result;
+  }
+
+  QnapThumbnailResourceResponse._();
+
+  factory QnapThumbnailResourceResponse.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      QnapThumbnailResourceResponse()..mergeFromBuffer(data, registry);
+  factory QnapThumbnailResourceResponse.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      QnapThumbnailResourceResponse()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'QnapThumbnailResourceResponse',
+      package: const $pb.PackageName(
+          _omitMessageNames ? '' : 'synctv.playback_provider.qnap'),
+      createEmptyInstance: QnapThumbnailResourceResponse.$_createMessage)
+    ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
+        subBuilder: $0.StreamChunk.$_createMessage)
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  QnapThumbnailResourceResponse clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  QnapThumbnailResourceResponse copyWith(
+          void Function(QnapThumbnailResourceResponse) updates) =>
+      super.copyWith(
+              (message) => updates(message as QnapThumbnailResourceResponse))
+          as QnapThumbnailResourceResponse;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use QnapThumbnailResourceResponse() / QnapThumbnailResourceResponse.new instead')
+  static QnapThumbnailResourceResponse create() =>
+      QnapThumbnailResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      QnapThumbnailResourceResponse._();
+  @$core.override
+  QnapThumbnailResourceResponse createEmptyInstance() =>
+      QnapThumbnailResourceResponse._();
+  @$core.pragma('dart2js:noInline')
+  static QnapThumbnailResourceResponse getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<QnapThumbnailResourceResponse>(
+          QnapThumbnailResourceResponse.$_createMessage);
+  static QnapThumbnailResourceResponse? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $0.StreamChunk get chunk => $_getN(0);
+  @$pb.TagNumber(1)
+  set chunk($0.StreamChunk value) => $_setField(1, value);
+  @$pb.TagNumber(1)
+  $core.bool hasChunk() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearChunk() => $_clearField(1);
+  @$pb.TagNumber(1)
+  $0.StreamChunk ensureChunk() => $_ensure(0);
+}
+
 class QnapPlaybackProviderServiceApi {
   final $pb.RpcClient _client;
 
@@ -1096,6 +1311,14 @@ class QnapPlaybackProviderServiceApi {
           $pb.ClientContext? ctx, GetQnapThumbnailRequest request) =>
       _client.invoke<QnapThumbnailResponse>(ctx, 'QnapPlaybackProviderService',
           'GetThumbnail', request, QnapThumbnailResponse());
+  $async.Future<QnapThumbnailResourceResponse> getThumbnailResource(
+          $pb.ClientContext? ctx, GetQnapThumbnailResourceRequest request) =>
+      _client.invoke<QnapThumbnailResourceResponse>(
+          ctx,
+          'QnapPlaybackProviderService',
+          'GetThumbnailResource',
+          request,
+          QnapThumbnailResourceResponse());
 }
 
 const $core.bool _omitFieldNames =

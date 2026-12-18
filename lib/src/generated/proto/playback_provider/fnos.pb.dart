@@ -810,6 +810,219 @@ class FnosThumbnailResponse extends $pb.GeneratedMessage {
   $0.StreamChunk ensureChunk() => $_ensure(0);
 }
 
+class GetFnosImageResourceRequest extends $pb.GeneratedMessage {
+  factory GetFnosImageResourceRequest({
+    $core.String? serverId,
+    $core.String? credentialOwnerId,
+    $core.String? imagePath,
+    $core.int? width,
+    $core.String? sig,
+    $core.String? uid,
+    $core.String? rid,
+    $fixnum.Int64? exp,
+  }) {
+    final result = GetFnosImageResourceRequest._();
+    if (serverId != null) result.serverId = serverId;
+    if (credentialOwnerId != null) result.credentialOwnerId = credentialOwnerId;
+    if (imagePath != null) result.imagePath = imagePath;
+    if (width != null) result.width = width;
+    if (sig != null) result.sig = sig;
+    if (uid != null) result.uid = uid;
+    if (rid != null) result.rid = rid;
+    if (exp != null) result.exp = exp;
+    return result;
+  }
+
+  GetFnosImageResourceRequest._();
+
+  factory GetFnosImageResourceRequest.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      GetFnosImageResourceRequest()..mergeFromBuffer(data, registry);
+  factory GetFnosImageResourceRequest.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      GetFnosImageResourceRequest()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'GetFnosImageResourceRequest',
+      package: const $pb.PackageName(
+          _omitMessageNames ? '' : 'synctv.playback_provider.fnos'),
+      createEmptyInstance: GetFnosImageResourceRequest.$_createMessage)
+    ..aOS(1, _omitFieldNames ? '' : 'serverId')
+    ..aOS(2, _omitFieldNames ? '' : 'credentialOwnerId')
+    ..aOS(3, _omitFieldNames ? '' : 'imagePath')
+    ..aI(4, _omitFieldNames ? '' : 'width', fieldType: $pb.PbFieldType.OU3)
+    ..aOS(5, _omitFieldNames ? '' : 'sig')
+    ..aOS(6, _omitFieldNames ? '' : 'uid')
+    ..aOS(7, _omitFieldNames ? '' : 'rid')
+    ..aInt64(8, _omitFieldNames ? '' : 'exp')
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  GetFnosImageResourceRequest clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  GetFnosImageResourceRequest copyWith(
+          void Function(GetFnosImageResourceRequest) updates) =>
+      super.copyWith(
+              (message) => updates(message as GetFnosImageResourceRequest))
+          as GetFnosImageResourceRequest;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use GetFnosImageResourceRequest() / GetFnosImageResourceRequest.new instead')
+  static GetFnosImageResourceRequest create() =>
+      GetFnosImageResourceRequest._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      GetFnosImageResourceRequest._();
+  @$core.override
+  GetFnosImageResourceRequest createEmptyInstance() =>
+      GetFnosImageResourceRequest._();
+  @$core.pragma('dart2js:noInline')
+  static GetFnosImageResourceRequest getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<GetFnosImageResourceRequest>(
+          GetFnosImageResourceRequest.$_createMessage);
+  static GetFnosImageResourceRequest? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $core.String get serverId => $_getSZ(0);
+  @$pb.TagNumber(1)
+  set serverId($core.String value) => $_setString(0, value);
+  @$pb.TagNumber(1)
+  $core.bool hasServerId() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearServerId() => $_clearField(1);
+
+  @$pb.TagNumber(2)
+  $core.String get credentialOwnerId => $_getSZ(1);
+  @$pb.TagNumber(2)
+  set credentialOwnerId($core.String value) => $_setString(1, value);
+  @$pb.TagNumber(2)
+  $core.bool hasCredentialOwnerId() => $_has(1);
+  @$pb.TagNumber(2)
+  void clearCredentialOwnerId() => $_clearField(2);
+
+  @$pb.TagNumber(3)
+  $core.String get imagePath => $_getSZ(2);
+  @$pb.TagNumber(3)
+  set imagePath($core.String value) => $_setString(2, value);
+  @$pb.TagNumber(3)
+  $core.bool hasImagePath() => $_has(2);
+  @$pb.TagNumber(3)
+  void clearImagePath() => $_clearField(3);
+
+  @$pb.TagNumber(4)
+  $core.int get width => $_getIZ(3);
+  @$pb.TagNumber(4)
+  set width($core.int value) => $_setUnsignedInt32(3, value);
+  @$pb.TagNumber(4)
+  $core.bool hasWidth() => $_has(3);
+  @$pb.TagNumber(4)
+  void clearWidth() => $_clearField(4);
+
+  @$pb.TagNumber(5)
+  $core.String get sig => $_getSZ(4);
+  @$pb.TagNumber(5)
+  set sig($core.String value) => $_setString(4, value);
+  @$pb.TagNumber(5)
+  $core.bool hasSig() => $_has(4);
+  @$pb.TagNumber(5)
+  void clearSig() => $_clearField(5);
+
+  @$pb.TagNumber(6)
+  $core.String get uid => $_getSZ(5);
+  @$pb.TagNumber(6)
+  set uid($core.String value) => $_setString(5, value);
+  @$pb.TagNumber(6)
+  $core.bool hasUid() => $_has(5);
+  @$pb.TagNumber(6)
+  void clearUid() => $_clearField(6);
+
+  @$pb.TagNumber(7)
+  $core.String get rid => $_getSZ(6);
+  @$pb.TagNumber(7)
+  set rid($core.String value) => $_setString(6, value);
+  @$pb.TagNumber(7)
+  $core.bool hasRid() => $_has(6);
+  @$pb.TagNumber(7)
+  void clearRid() => $_clearField(7);
+
+  @$pb.TagNumber(8)
+  $fixnum.Int64 get exp => $_getI64(7);
+  @$pb.TagNumber(8)
+  set exp($fixnum.Int64 value) => $_setInt64(7, value);
+  @$pb.TagNumber(8)
+  $core.bool hasExp() => $_has(7);
+  @$pb.TagNumber(8)
+  void clearExp() => $_clearField(8);
+}
+
+class FnosImageResourceResponse extends $pb.GeneratedMessage {
+  factory FnosImageResourceResponse({
+    $0.StreamChunk? chunk,
+  }) {
+    final result = FnosImageResourceResponse._();
+    if (chunk != null) result.chunk = chunk;
+    return result;
+  }
+
+  FnosImageResourceResponse._();
+
+  factory FnosImageResourceResponse.fromBuffer($core.List<$core.int> data,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      FnosImageResourceResponse()..mergeFromBuffer(data, registry);
+  factory FnosImageResourceResponse.fromJson($core.String json,
+          [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
+      FnosImageResourceResponse()..mergeFromJson(json, registry);
+
+  static final $pb.BuilderInfo _i = $pb.BuilderInfo(
+      _omitMessageNames ? '' : 'FnosImageResourceResponse',
+      package: const $pb.PackageName(
+          _omitMessageNames ? '' : 'synctv.playback_provider.fnos'),
+      createEmptyInstance: FnosImageResourceResponse.$_createMessage)
+    ..aOM<$0.StreamChunk>(1, _omitFieldNames ? '' : 'chunk',
+        subBuilder: $0.StreamChunk.$_createMessage)
+    ..hasRequiredFields = false;
+
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  FnosImageResourceResponse clone() => deepCopy();
+  @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
+  FnosImageResourceResponse copyWith(
+          void Function(FnosImageResourceResponse) updates) =>
+      super.copyWith((message) => updates(message as FnosImageResourceResponse))
+          as FnosImageResourceResponse;
+
+  @$core.override
+  $pb.BuilderInfo get info_ => _i;
+
+  @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use FnosImageResourceResponse() / FnosImageResourceResponse.new instead')
+  static FnosImageResourceResponse create() => FnosImageResourceResponse._();
+  static $pb.GeneratedMessage $_createMessage() =>
+      FnosImageResourceResponse._();
+  @$core.override
+  FnosImageResourceResponse createEmptyInstance() =>
+      FnosImageResourceResponse._();
+  @$core.pragma('dart2js:noInline')
+  static FnosImageResourceResponse getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<FnosImageResourceResponse>(
+          FnosImageResourceResponse.$_createMessage);
+  static FnosImageResourceResponse? _defaultInstance;
+
+  @$pb.TagNumber(1)
+  $0.StreamChunk get chunk => $_getN(0);
+  @$pb.TagNumber(1)
+  set chunk($0.StreamChunk value) => $_setField(1, value);
+  @$pb.TagNumber(1)
+  $core.bool hasChunk() => $_has(0);
+  @$pb.TagNumber(1)
+  void clearChunk() => $_clearField(1);
+  @$pb.TagNumber(1)
+  $0.StreamChunk ensureChunk() => $_ensure(0);
+}
+
 class FnosPlaybackProviderServiceApi {
   final $pb.RpcClient _client;
 
@@ -831,6 +1044,14 @@ class FnosPlaybackProviderServiceApi {
           $pb.ClientContext? ctx, GetFnosThumbnailRequest request) =>
       _client.invoke<FnosThumbnailResponse>(ctx, 'FnosPlaybackProviderService',
           'GetThumbnail', request, FnosThumbnailResponse());
+  $async.Future<FnosImageResourceResponse> getImageResource(
+          $pb.ClientContext? ctx, GetFnosImageResourceRequest request) =>
+      _client.invoke<FnosImageResourceResponse>(
+          ctx,
+          'FnosPlaybackProviderService',
+          'GetImageResource',
+          request,
+          FnosImageResourceResponse());
 }
 
 const $core.bool _omitFieldNames =

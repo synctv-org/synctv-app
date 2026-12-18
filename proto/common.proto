@@ -28,11 +28,6 @@ enum RoomMemberRole {
   ROOM_MEMBER_ROLE_GUEST = 4;
 }
 
-enum MemberStatus {
-  MEMBER_STATUS_UNSPECIFIED = 0;
-  MEMBER_STATUS_ACTIVE = 1;
-}
-
 // Room lifecycle status. Banned state is tracked via is_banned.
 enum RoomStatus {
   ROOM_STATUS_UNSPECIFIED = 0;
@@ -59,17 +54,6 @@ enum RoomPasswordPolicy {
   ROOM_PASSWORD_POLICY_OPTIONAL = 1;
   ROOM_PASSWORD_POLICY_REQUIRED = 2;
   ROOM_PASSWORD_POLICY_FORBIDDEN = 3;
-}
-
-// Error codes for ErrorMessage
-enum ErrorCode {
-  ERROR_CODE_UNSPECIFIED = 0;
-  ERROR_CODE_UNAUTHORIZED = 1;
-  ERROR_CODE_FORBIDDEN = 2;
-  ERROR_CODE_NOT_FOUND = 3;
-  ERROR_CODE_RATE_LIMITED = 4;
-  ERROR_CODE_VALIDATION_FAILED = 5;
-  ERROR_CODE_INTERNAL = 6;
 }
 
 // ==================== Shared Types ====================

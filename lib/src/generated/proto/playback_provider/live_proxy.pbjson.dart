@@ -27,6 +27,7 @@ const GetLiveProxyFlvStreamRequest$json = {
     {'1': 'rid', '3': 4, '4': 1, '5': 9, '8': {}, '10': 'rid'},
     {'1': 'exp', '3': 5, '4': 1, '5': 3, '10': 'exp'},
     {'1': 'head', '3': 6, '4': 1, '5': 8, '10': 'head'},
+    {'1': 'rung', '3': 7, '4': 1, '5': 9, '10': 'rung'},
   ],
 };
 
@@ -35,7 +36,7 @@ final $typed_data.Uint8List getLiveProxyFlvStreamRequestDescriptor = $convert.ba
     'ChxHZXRMaXZlUHJveHlGbHZTdHJlYW1SZXF1ZXN0EiEKB3ZlcnNpb24YASABKAlCB7pIBHICEA'
     'FSB3ZlcnNpb24SGQoDc2lnGAIgASgJQge6SARyAhABUgNzaWcSGQoDdWlkGAMgASgJQge6SARy'
     'AhABUgN1aWQSGQoDcmlkGAQgASgJQge6SARyAhABUgNyaWQSEAoDZXhwGAUgASgDUgNleHASEg'
-    'oEaGVhZBgGIAEoCFIEaGVhZA==');
+    'oEaGVhZBgGIAEoCFIEaGVhZBISCgRydW5nGAcgASgJUgRydW5n');
 
 @$core.Deprecated('Use liveProxyFlvStreamResponseDescriptor instead')
 const LiveProxyFlvStreamResponse$json = {
@@ -67,6 +68,7 @@ const GetLiveProxyHlsMasterRequest$json = {
     {'1': 'uid', '3': 3, '4': 1, '5': 9, '8': {}, '10': 'uid'},
     {'1': 'rid', '3': 4, '4': 1, '5': 9, '8': {}, '10': 'rid'},
     {'1': 'exp', '3': 5, '4': 1, '5': 3, '10': 'exp'},
+    {'1': 'rung', '3': 6, '4': 1, '5': 9, '10': 'rung'},
   ],
 };
 
@@ -74,7 +76,8 @@ const GetLiveProxyHlsMasterRequest$json = {
 final $typed_data.Uint8List getLiveProxyHlsMasterRequestDescriptor = $convert.base64Decode(
     'ChxHZXRMaXZlUHJveHlIbHNNYXN0ZXJSZXF1ZXN0EiEKB3ZlcnNpb24YASABKAlCB7pIBHICEA'
     'FSB3ZlcnNpb24SGQoDc2lnGAIgASgJQge6SARyAhABUgNzaWcSGQoDdWlkGAMgASgJQge6SARy'
-    'AhABUgN1aWQSGQoDcmlkGAQgASgJQge6SARyAhABUgNyaWQSEAoDZXhwGAUgASgDUgNleHA=');
+    'AhABUgN1aWQSGQoDcmlkGAQgASgJQge6SARyAhABUgNyaWQSEAoDZXhwGAUgASgDUgNleHASEg'
+    'oEcnVuZxgGIAEoCVIEcnVuZw==');
 
 @$core.Deprecated('Use liveProxyHlsMasterResponseDescriptor instead')
 const LiveProxyHlsMasterResponse$json = {
@@ -114,16 +117,17 @@ const GetLiveProxyHlsPlaylistRequest$json = {
     {'1': 'uid', '3': 4, '4': 1, '5': 9, '8': {}, '10': 'uid'},
     {'1': 'rid', '3': 5, '4': 1, '5': 9, '8': {}, '10': 'rid'},
     {'1': 'exp', '3': 6, '4': 1, '5': 3, '10': 'exp'},
+    {'1': 'rung', '3': 7, '4': 1, '5': 9, '10': 'rung'},
   ],
 };
 
 /// Descriptor for `GetLiveProxyHlsPlaylistRequest`. Decode as a `google.protobuf.DescriptorProto`.
-final $typed_data.Uint8List getLiveProxyHlsPlaylistRequestDescriptor =
-    $convert.base64Decode(
-        'Ch5HZXRMaXZlUHJveHlIbHNQbGF5bGlzdFJlcXVlc3QSIQoHdmVyc2lvbhgBIAEoCUIHukgEcg'
-        'IQAVIHdmVyc2lvbhIsCg1nZW5lcmF0aW9uX2lkGAIgASgJQge6SARyAhABUgxnZW5lcmF0aW9u'
-        'SWQSGQoDc2lnGAMgASgJQge6SARyAhABUgNzaWcSGQoDdWlkGAQgASgJQge6SARyAhABUgN1aW'
-        'QSGQoDcmlkGAUgASgJQge6SARyAhABUgNyaWQSEAoDZXhwGAYgASgDUgNleHA=');
+final $typed_data.Uint8List getLiveProxyHlsPlaylistRequestDescriptor = $convert.base64Decode(
+    'Ch5HZXRMaXZlUHJveHlIbHNQbGF5bGlzdFJlcXVlc3QSIQoHdmVyc2lvbhgBIAEoCUIHukgEcg'
+    'IQAVIHdmVyc2lvbhIsCg1nZW5lcmF0aW9uX2lkGAIgASgJQge6SARyAhABUgxnZW5lcmF0aW9u'
+    'SWQSGQoDc2lnGAMgASgJQge6SARyAhABUgNzaWcSGQoDdWlkGAQgASgJQge6SARyAhABUgN1aW'
+    'QSGQoDcmlkGAUgASgJQge6SARyAhABUgNyaWQSEAoDZXhwGAYgASgDUgNleHASEgoEcnVuZxgH'
+    'IAEoCVIEcnVuZw==');
 
 @$core.Deprecated('Use liveProxyHlsPlaylistResponseDescriptor instead')
 const LiveProxyHlsPlaylistResponse$json = {
@@ -166,6 +170,7 @@ const GetLiveProxyHlsSegmentRequest$json = {
     {'1': 'exp', '3': 7, '4': 1, '5': 3, '10': 'exp'},
     {'1': 'range', '3': 8, '4': 1, '5': 9, '9': 0, '10': 'range', '17': true},
     {'1': 'head', '3': 9, '4': 1, '5': 8, '10': 'head'},
+    {'1': 'rung', '3': 10, '4': 1, '5': 9, '10': 'rung'},
   ],
   '8': [
     {'1': '_range'},
@@ -179,7 +184,7 @@ final $typed_data.Uint8List getLiveProxyHlsSegmentRequestDescriptor = $convert.b
     'ZBIqCgxzZWdtZW50X25hbWUYAyABKAlCB7pIBHICEAFSC3NlZ21lbnROYW1lEhkKA3NpZxgEIA'
     'EoCUIHukgEcgIQAVIDc2lnEhkKA3VpZBgFIAEoCUIHukgEcgIQAVIDdWlkEhkKA3JpZBgGIAEo'
     'CUIHukgEcgIQAVIDcmlkEhAKA2V4cBgHIAEoA1IDZXhwEhkKBXJhbmdlGAggASgJSABSBXJhbm'
-    'dliAEBEhIKBGhlYWQYCSABKAhSBGhlYWRCCAoGX3Jhbmdl');
+    'dliAEBEhIKBGhlYWQYCSABKAhSBGhlYWQSEgoEcnVuZxgKIAEoCVIEcnVuZ0IICgZfcmFuZ2U=');
 
 @$core.Deprecated('Use liveProxyHlsSegmentResponseDescriptor instead')
 const LiveProxyHlsSegmentResponse$json = {

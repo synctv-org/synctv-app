@@ -27,6 +27,7 @@ const GetRtmpFlvStreamRequest$json = {
     {'1': 'rid', '3': 4, '4': 1, '5': 9, '8': {}, '10': 'rid'},
     {'1': 'exp', '3': 5, '4': 1, '5': 3, '10': 'exp'},
     {'1': 'head', '3': 6, '4': 1, '5': 8, '10': 'head'},
+    {'1': 'rung', '3': 7, '4': 1, '5': 9, '10': 'rung'},
   ],
 };
 
@@ -35,7 +36,7 @@ final $typed_data.Uint8List getRtmpFlvStreamRequestDescriptor = $convert.base64D
     'ChdHZXRSdG1wRmx2U3RyZWFtUmVxdWVzdBIhCgd2ZXJzaW9uGAEgASgJQge6SARyAhABUgd2ZX'
     'JzaW9uEhkKA3NpZxgCIAEoCUIHukgEcgIQAVIDc2lnEhkKA3VpZBgDIAEoCUIHukgEcgIQAVID'
     'dWlkEhkKA3JpZBgEIAEoCUIHukgEcgIQAVIDcmlkEhAKA2V4cBgFIAEoA1IDZXhwEhIKBGhlYW'
-    'QYBiABKAhSBGhlYWQ=');
+    'QYBiABKAhSBGhlYWQSEgoEcnVuZxgHIAEoCVIEcnVuZw==');
 
 @$core.Deprecated('Use rtmpFlvStreamResponseDescriptor instead')
 const RtmpFlvStreamResponse$json = {
@@ -66,6 +67,7 @@ const GetRtmpHlsMasterRequest$json = {
     {'1': 'uid', '3': 3, '4': 1, '5': 9, '8': {}, '10': 'uid'},
     {'1': 'rid', '3': 4, '4': 1, '5': 9, '8': {}, '10': 'rid'},
     {'1': 'exp', '3': 5, '4': 1, '5': 3, '10': 'exp'},
+    {'1': 'rung', '3': 6, '4': 1, '5': 9, '10': 'rung'},
   ],
 };
 
@@ -73,7 +75,8 @@ const GetRtmpHlsMasterRequest$json = {
 final $typed_data.Uint8List getRtmpHlsMasterRequestDescriptor = $convert.base64Decode(
     'ChdHZXRSdG1wSGxzTWFzdGVyUmVxdWVzdBIhCgd2ZXJzaW9uGAEgASgJQge6SARyAhABUgd2ZX'
     'JzaW9uEhkKA3NpZxgCIAEoCUIHukgEcgIQAVIDc2lnEhkKA3VpZBgDIAEoCUIHukgEcgIQAVID'
-    'dWlkEhkKA3JpZBgEIAEoCUIHukgEcgIQAVIDcmlkEhAKA2V4cBgFIAEoA1IDZXhw');
+    'dWlkEhkKA3JpZBgEIAEoCUIHukgEcgIQAVIDcmlkEhAKA2V4cBgFIAEoA1IDZXhwEhIKBHJ1bm'
+    'cYBiABKAlSBHJ1bmc=');
 
 @$core.Deprecated('Use rtmpHlsMasterResponseDescriptor instead')
 const RtmpHlsMasterResponse$json = {
@@ -112,6 +115,7 @@ const GetRtmpHlsPlaylistRequest$json = {
     {'1': 'uid', '3': 4, '4': 1, '5': 9, '8': {}, '10': 'uid'},
     {'1': 'rid', '3': 5, '4': 1, '5': 9, '8': {}, '10': 'rid'},
     {'1': 'exp', '3': 6, '4': 1, '5': 3, '10': 'exp'},
+    {'1': 'rung', '3': 7, '4': 1, '5': 9, '10': 'rung'},
   ],
 };
 
@@ -120,7 +124,8 @@ final $typed_data.Uint8List getRtmpHlsPlaylistRequestDescriptor = $convert.base6
     'ChlHZXRSdG1wSGxzUGxheWxpc3RSZXF1ZXN0EiEKB3ZlcnNpb24YASABKAlCB7pIBHICEAFSB3'
     'ZlcnNpb24SLAoNZ2VuZXJhdGlvbl9pZBgCIAEoCUIHukgEcgIQAVIMZ2VuZXJhdGlvbklkEhkK'
     'A3NpZxgDIAEoCUIHukgEcgIQAVIDc2lnEhkKA3VpZBgEIAEoCUIHukgEcgIQAVIDdWlkEhkKA3'
-    'JpZBgFIAEoCUIHukgEcgIQAVIDcmlkEhAKA2V4cBgGIAEoA1IDZXhw');
+    'JpZBgFIAEoCUIHukgEcgIQAVIDcmlkEhAKA2V4cBgGIAEoA1IDZXhwEhIKBHJ1bmcYByABKAlS'
+    'BHJ1bmc=');
 
 @$core.Deprecated('Use rtmpHlsPlaylistResponseDescriptor instead')
 const RtmpHlsPlaylistResponse$json = {
@@ -163,6 +168,7 @@ const GetRtmpHlsSegmentRequest$json = {
     {'1': 'exp', '3': 7, '4': 1, '5': 3, '10': 'exp'},
     {'1': 'range', '3': 8, '4': 1, '5': 9, '9': 0, '10': 'range', '17': true},
     {'1': 'head', '3': 9, '4': 1, '5': 8, '10': 'head'},
+    {'1': 'rung', '3': 10, '4': 1, '5': 9, '10': 'rung'},
   ],
   '8': [
     {'1': '_range'},
@@ -176,7 +182,7 @@ final $typed_data.Uint8List getRtmpHlsSegmentRequestDescriptor = $convert.base64
     'c2VnbWVudF9uYW1lGAMgASgJQge6SARyAhABUgtzZWdtZW50TmFtZRIZCgNzaWcYBCABKAlCB7'
     'pIBHICEAFSA3NpZxIZCgN1aWQYBSABKAlCB7pIBHICEAFSA3VpZBIZCgNyaWQYBiABKAlCB7pI'
     'BHICEAFSA3JpZBIQCgNleHAYByABKANSA2V4cBIZCgVyYW5nZRgIIAEoCUgAUgVyYW5nZYgBAR'
-    'ISCgRoZWFkGAkgASgIUgRoZWFkQggKBl9yYW5nZQ==');
+    'ISCgRoZWFkGAkgASgIUgRoZWFkEhIKBHJ1bmcYCiABKAlSBHJ1bmdCCAoGX3Jhbmdl');
 
 @$core.Deprecated('Use rtmpHlsSegmentResponseDescriptor instead')
 const RtmpHlsSegmentResponse$json = {
